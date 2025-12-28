@@ -319,6 +319,95 @@ curl -s https://raw.githubusercontent.com/Ringmast4r/OUI-Master-Database/main/LI
 
 ---
 
+## Static API for Embedded Devices
+
+**Perfect for ESP32, Raspberry Pi, and other IoT devices!**
+
+The database is available as 256 small JSON files, optimized for memory-constrained devices:
+
+### API Structure
+```
+https://dagnazty.github.io/OUI-Master-Database/api/
+├── index.json          # Metadata and available prefixes
+├── 00.json             # All OUIs starting with 00:XX:XX (~50KB)
+├── 3C.json             # All OUIs starting with 3C:XX:XX
+├── ...
+└── FF.json             # All OUIs starting with FF:XX:XX
+```
+
+### How It Works
+1. Take the first 2 characters of the MAC address (first byte)
+2. Fetch that prefix file (e.g., `3C.json` for MAC `3C:D9:2B:...`)
+3. Look up the full OUI in the JSON response
+
+### Response Format
+```json
+{
+  "3C:D9:2B": {
+    "m": "Hewlett Packard",
+    "s": "HP",
+    "t": "Computer",
+    "c": "US"
+  }
+}
+```
+
+**Fields:** `m` = manufacturer, `s` = short_name, `t` = device_type, `c` = country
+
+### ESP32 Example
+```cpp
+#include <HTTPClient.h>
+#include <ArduinoJson.h>
+
+const char* API_BASE = "https://dagnazty.github.io/OUI-Master-Database/api/";
+
+String lookupMAC(String mac) {
+  String prefix = mac.substring(0, 2);  // First 2 hex chars
+  String oui = mac.substring(0, 8);     // XX:XX:XX format
+  
+  HTTPClient http;
+  http.begin(String(API_BASE) + prefix + ".json");
+  
+  if (http.GET() == 200) {
+    DynamicJsonDocument doc(65536);
+    deserializeJson(doc, http.getString());
+    return doc[oui]["m"].as<String>();
+  }
+  return "Unknown";
+}
+```
+
+### Raspberry Pi Example (Python)
+```python
+import requests
+
+API_BASE = "https://dagnazty.github.io/OUI-Master-Database/api/"
+
+def lookup_mac(mac):
+    clean = mac.replace(":", "").replace("-", "").upper()
+    prefix = clean[:2]
+    oui = f"{clean[0:2]}:{clean[2:4]}:{clean[4:6]}"
+    
+    response = requests.get(f"{API_BASE}{prefix}.json")
+    data = response.json()
+    
+    if oui in data:
+        return data[oui]["m"]
+    return "Unknown"
+```
+
+### Benefits
+| Feature | Benefit |
+|---------|---------|
+| **256 files** | Only fetch what you need (~30-80KB each) |
+| **Compact keys** | Minimized JSON for faster parsing |
+| **CDN cached** | Fast global access via GitHub Pages |
+| **No auth** | Simple GET requests, no API keys |
+
+**Full examples with caching and error handling:** See [examples/](examples/)
+
+---
+
 ## Update Schedule
 
 **Recommended:** Run monthly to stay current with new OUI assignments.

@@ -7780,6 +7780,7 @@ D0:2C:39,"Cisco Systems, Inc",MA-L,Cisco,Router,2025-12-19,"80 West Tasman Drive
 80:BF:21,"vivo Mobile Communication Co., Ltd.",MA-L,,Phone,2025-12-23,"No.1, vivo Road, Chang'an Dongguan Guangdong CN 523860 ",IEEE
 D0:B3:24,"Apple, Inc.",MA-L,,Phone,2025-12-23,"1 Infinite Loop Cupertino CA US 95014",IEEE
 18:69:45,"TP-Link Systems Inc.",MA-L,,Router,2025-12-24,"10 Mauchly  Irvine CA US 92618",IEEE
+48:76:96,"Huaan Zhongyun Co., Ltd.",MA-L,,,2025-12-26,"Room 201, 2nd Floor, Building A, No. 128 Qiming Road, Yinzhou District, Ningbo City Ningbo Ningbo  CN 315100 ",IEEE
 00:01:30,"Extreme Networks Headquarters",MA-L,ExtremeNetwo,Switch,2000-09-08,"2121 RDU Center Drive  Morrisville NC US 27560",IEEE+Wireshark+Nmap
 FC:0A:81,"Extreme Networks Headquarters",MA-L,ExtremeNetwo,Switch,2011-11-17,"2121 RDU Center Drive  Morrisville NC US 27560",IEEE+Wireshark+Nmap
 00:74:9C,"Ruijie Networks Co.,LTD",MA-L,RuijieNetwor,,2016-05-26,"19# Building,Star-net Science Plaza,Juyuanzhou, 618 Jinshan Road Fuzhou Fujian CN 350002 ",IEEE+Wireshark+Nmap
@@ -30927,6 +30928,8 @@ C0:A4:B9,"Sichuan AI-Link Technology Co., Ltd.",MA-L,SichuanAILin,,2025-12-19,"A
 C4:49:1B,"Apple, Inc.",MA-L,,Phone,2025-12-23,"1 Infinite Loop Cupertino CA US 95014",IEEE
 80:47:15,"Apple, Inc.",MA-L,,Phone,2025-12-23,"1 Infinite Loop Cupertino CA US 95014",IEEE
 7C:D1:AD,"Apple, Inc.",MA-L,,Phone,2025-12-23,"1 Infinite Loop Cupertino CA US 95014",IEEE
+08:02:99,"HC Corporation",MA-L,,,2025-12-26,"1201, 12th F, Seongnam Woolim Lion’s Valley 1Bldg, 27, Dunchen-Daero 457beon-gil, Jungwon-gu Seongnam Gyengido KR 13219 ",IEEE
+80:77:86,"IEEE Registration Authority",MA-L,,,2025-12-27,"445 Hoes Lane Piscataway NJ US 08554",IEEE
 C8:5C:E2,"IEEE Registration Authority",MA-L,,,2023-07-19,"445 Hoes Lane Piscataway NJ US 08554",IEEE+Nmap
 DC:EE:14,"ADT Technology",MA-L,ADTTechnolog,,2023-07-19,"Room 325, 3rd Floor, Building F, Xinmao Science and Technology Park, Huayuan Industrial Zone Tianjin Tianjin CN 300384 ",IEEE+Wireshark+Nmap
 10:FF:E0,"Giga-Byte Technology Co.,Ltd.",MA-L,GigaByteTech,Computer,2023-07-20,"Pin-Jen City, Taoyuan, Taiwan, R.O.C. Pin-Jen Taoyuan TW 324 ",IEEE+Wireshark+Nmap
@@ -38626,6 +38629,8 @@ AC:40:1E,"vivo Mobile Communication Co., Ltd.",MA-L,,Phone,2025-12-23,"No.1, viv
 80:1D:39,"Apple, Inc.",MA-L,,Phone,2025-12-23,"1 Infinite Loop Cupertino CA US 95014",IEEE
 CC:72:2A,"Apple, Inc.",MA-L,,Phone,2025-12-23,"1 Infinite Loop Cupertino CA US 95014",IEEE
 58:D8:12,"TP-Link Systems Inc.",MA-L,,Router,2025-12-24,"10 Mauchly  Irvine CA US 92618",IEEE
+64:D4:F0,"NETVUE，INC.",MA-L,,,2025-12-26,"1055 East Colorado Boulevard 5th Floor Pasadena CA US 91106",IEEE
+14:AE:E0,"ETHERNEXION NETWORKS PTE. LTD.",MA-L,,,2025-12-26,"7500A BEACH ROAD#04-307 THE PLAZA  SINGAPORE SINGAPORE SG 199591",IEEE
 C8:5C:E2:7,"SYNERGY SYSTEMS AND SOLUTIONS",MA-M,,,2023-07-19,"A1526, GREEN FIELDS COLONY Faridabad HARYANA IN 121001 ",IEEE
 74:1A:E0:9,"Private",MA-M,,,2017-07-16,"",IEEE
 C8:5C:E2:A,"San Telequip (P) Ltd.",MA-M,,,2023-07-19,"504 505 Deron Heights, Baner Road, Baner Pune Maharashtra IN 411045 ",IEEE
@@ -39890,6 +39895,7 @@ B4:AB:F3:B,"Vissonic Electronics Limited",MA-M,,,2025-12-18,"Room 402, Building 
 B4:AB:F3:8,"Stravik Technologies LLC",MA-M,,,2025-12-17,"447 Sutter St Ste 405 San Francisco CA US 94108",IEEE
 60:15:9F:E,"MaiaSpace",MA-M,,,2025-12-24,"BATIMENT A37 ARIANEGROUP,  FORET DE VERNON Vernon  FR 27200 ",IEEE
 60:15:9F:6,"SHENZHEN DAERXIN TECHNOLOGY CO.,LTD",MA-M,,,2025-12-24,"1st Building West 3 /f, Daerxun Technolgy Parks, No.29 pingxin North Road,Pinghu,Longgang shenzhen guangdong CN 518111 ",IEEE
+80:77:86:2,"Wintec Co., Ltd",MA-M,,,2025-12-26,"16F.-3, No.716, Zhongzheng Rd., New Taipei City  Zhonghe Dist TW 235603 ",IEEE
 B8:4C:87:3,"Shenzhen Link-all Technology Co., Ltd",MA-M,,,2023-07-15,"Floor 5th, Block 9th, Sunny Industrial Zone, Xili Town, Nanshan District, Shenzhen, China  Shenzhen Guangdong CN 518108 ",IEEE
 B8:4C:87:C,"SOND",MA-M,,,2023-07-13,"1295 Beacon St, Unit #899 Brookline  US 02446 ",IEEE
 B8:4C:87:B,"Beijing Yunji Technology Co., Ltd.",MA-M,,,2023-07-13,"Floor 7?Hailong Mansion?No.1 Zhongguancun Avenue,Haidian District,Beijing Beijing  CN 100080 ",IEEE
@@ -46114,67 +46120,67 @@ B4:AB:F3:5,"Shenzhen Quanzhixin Information Technology Co.,Ltd",MA-M,,,2025-12-1
 8C:1F:64:45:A,"Inspur Digital Enterprise Technology Co., Ltd.",MA-S,,Server,2025-05-20,"No.1036 Langchao Road Jinan Shandong CN 250101",IEEE
 8C:1F:64:DD:2,"SHIELD-CCTV CO.,LTD.",MA-S,,,2025-05-21,"1F., No. 80. Gong'an St. Pingtung City  TW 900026 ",IEEE
 8C:1F:64:87:5,"EPC Power Corporation",MA-S,,,2025-04-12,"13250 Gregg St suite a-2    Poway CA US 92064",IEEE
-8C:1F:64:FF:B,"Taicang T&W Electronics",MA-S,,,2025-06-04,"89# Jiang Nan RD Suzhou Jiangsu CN 215412",IEEE
 8C:1F:64:A5:D,"Shenzhen zhushida Technology lnformation Co.,Ltd",MA-S,,,2021-12-25,"701, Building D, Zone B, Junxing Industrial Zone, Junxing Industrial Zone, Oyster Road, Zhancheng Community, Fuhai Street, SHENZHEN Bao'an District CN 518000 ",IEEE
 8C:1F:64:23:1,"Shenzhen zhushida Technology lnformation Co.,Ltd",MA-S,,,2025-06-06,"701, Building D, Zone B, Junxing Industrial Zone, Junxing Industrial Zone, Oyster Road, Zhancheng Community, Fuhai Street, SHENZHEN Bao'an District CN 518000 ",IEEE
-8C:1F:64:20:A,"Oriux",MA-S,,,2025-06-13,"5825 N. Sam Houston Pkwy W Suite 220 Houston TX 77086 United S Houston TX US 77086",IEEE
+8C:1F:64:FF:B,"Taicang T&W Electronics",MA-S,,,2025-06-04,"89# Jiang Nan RD Suzhou Jiangsu CN 215412",IEEE
 8C:1F:64:5A:1,"Breas Medical AB",MA-S,,Medical,2025-06-12,"Företagsvägen 1 Mölnlycke  SE SE-435 33",IEEE
+8C:1F:64:20:A,"Oriux",MA-S,,,2025-06-13,"5825 N. Sam Houston Pkwy W Suite 220 Houston TX 77086 United S Houston TX US 77086",IEEE
 8C:1F:64:85:A,"ENBIK Technology Co., Ltd",MA-S,,,2025-06-19,"2F., No.542, Sec. 1, Minsheng N. Rd., Taoyuan City Taoyuan City TW 333016 ",IEEE
+8C:1F:64:62:7,"ibg Prüfcomputer GmbH",MA-S,,,2025-06-24,"Pretzfelder Str. 27 Ebermannstadt  DE 91320",IEEE
 8C:1F:64:DC:4,"Amazon Robotics MTAC Matrix NPI",MA-S,,,2025-06-26,"50 Otis Street Westborough MA US 01581",IEEE
+8C:1F:64:31:6,"Potter Electric Signal Co. LLC",MA-S,,,2022-03-29,"1609 Park 370 Place Hazelwood MO US 63042",IEEE
 8C:1F:64:3D:7,"Eiden Co.,Ltd.",MA-S,,,2025-06-26,"2-7-1 kurigi,asao-ku,kawasaki-shi kanagawa  JP 215-0033 ",IEEE
 8C:1F:64:C0:9,"S.E.I. CO.,LTD.",MA-S,,,2025-06-28,"59 Nirayama Tada Izunokuni Shizuoka JP 4102133",IEEE
-8C:1F:64:62:7,"ibg Prüfcomputer GmbH",MA-S,,,2025-06-24,"Pretzfelder Str. 27 Ebermannstadt  DE 91320",IEEE
-8C:1F:64:31:6,"Potter Electric Signal Co. LLC",MA-S,,,2022-03-29,"1609 Park 370 Place Hazelwood MO US 63042",IEEE
 8C:1F:64:D8:A,"Boon Arthur Engineering Pte Ltd",MA-S,,Smart Home,2025-07-02,"629 Aljunied Road #06-06 Cititech Industrial Building Singapore  SG 389838",IEEE
 8C:1F:64:49:7,"Primalucelab S.p.A.",MA-S,,,2025-07-03,"Via Roveredo 20/B Pordenone PN IT 33170",IEEE
 8C:1F:64:00:6,"DUNASYS INGENIERIE",MA-S,,,2025-07-09,"10 RUE DE PENTHIEVRE PARIS  FR 75008",IEEE
 8C:1F:64:C7:4,"Nippon Techno Lab Inc",MA-S,,,2025-07-09,"PMO Hanzomon,2-1 Kojimachi,Chiyoda-ku Chiyoda-ku Tokyo  JP 102-0083 ",IEEE
-70:B3:D5:9B:1,"Aplex Technology Inc.",MA-S,,Media Player,2016-07-03,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
-70:B3:D5:F0:0,"Aplex Technology Inc.",MA-S,,Media Player,2015-05-17,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
 70:B3:D5:98:6,"Aplex Technology Inc.",MA-S,,Media Player,2014-05-18,"15F-1, No.186, Jian Yi Road Zhonghe District New Taipei City 235 TW  - ",IEEE
 70:B3:D5:60:5,"Aplex Technology Inc.",MA-S,,Media Player,2015-09-27,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
+70:B3:D5:F0:0,"Aplex Technology Inc.",MA-S,,Media Player,2015-05-17,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
 70:B3:D5:2E:E,"Aplex Technology Inc.",MA-S,,Media Player,2015-03-29,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
+70:B3:D5:9B:1,"Aplex Technology Inc.",MA-S,,Media Player,2016-07-03,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
 8C:1F:64:8B:1,"Viewpixel Pvt. Ltd.",MA-S,,,2025-07-24,"Plot-22 & 23 ,G/F KH, NO-27/24, MOHIT NAGAR Kakrola,New Delhi, South West Dehli, NEW DEHLI Dehli IN 110078 ",IEEE
 8C:1F:64:6E:9,"SHENZHEN sunforest Co.LTD",MA-S,,,2025-07-31,"Room 1717, Building 2, Jiaxin Huihuang Times Building, Zhongkang Road, Meidu Community, Meilin Street, Futian District, Shenzhen 深圳 GUANGDONG CN 518000 ",IEEE
 8C:1F:64:37:B,"MITSUBISHI ELECTRIC INDIA PVT. LTD.",MA-S,,,2025-07-30,"Plot No B-3, Talegaon Industrial Area, Phase-II, Badhalwadi MIDC, Talegoan,, Pune Maharashtra IN 410507 ",IEEE
 8C:1F:64:CC:F,"Tiptop Platform P. Ltd",MA-S,,,2025-07-30,"A-3 Sardar Patel Marg Jaipur Rajasthan IN 302001",IEEE
-8C:1F:64:F2:0,"Thermaco Incorporated",MA-S,,,2025-08-12,"646 GREENSBORO ST ASHEBORO NC US 27203-4739",IEEE
 8C:1F:64:8D:B,"Taesung Media",MA-S,,,2025-08-11,"Room 20, 306, Dalseo-daero 109-gil Dalseo-gu Daegu  KR 42709 ",IEEE
-8C:1F:64:02:3,"Omnilink Tecnologia S/A",MA-S,,,2025-08-22,"Alameda Tocantins, 350, Edificio West Corp, 13° andar, Alphaville Industrial Barueri SP BR 06455-020 ",IEEE
+8C:1F:64:F2:0,"Thermaco Incorporated",MA-S,,,2025-08-12,"646 GREENSBORO ST ASHEBORO NC US 27203-4739",IEEE
 8C:1F:64:50:8,"Kite Rise Technologies GmbH",MA-S,,,2025-08-18,"Kaerntner Strasse 355B/1.OG Graz  AT 8054",IEEE
-8C:1F:64:F8:0,"Vinfast Trading and Production JSC",MA-S,,,2025-08-28,"Dinh Vu - Cat Hai Economic Zone, Cai Hai Island, Cat Hai Sepcial Administrative Zone Hai Phong Hai Phong VN 180000 ",IEEE
+8C:1F:64:02:3,"Omnilink Tecnologia S/A",MA-S,,,2025-08-22,"Alameda Tocantins, 350, Edificio West Corp, 13° andar, Alphaville Industrial Barueri SP BR 06455-020 ",IEEE
 8C:1F:64:37:A,"GETQCALL",MA-S,,,2025-08-27,"23 Lorraine Drive  North York  ON CA M2N6Z6",IEEE
+8C:1F:64:F8:0,"Vinfast Trading and Production JSC",MA-S,,,2025-08-28,"Dinh Vu - Cat Hai Economic Zone, Cai Hai Island, Cat Hai Sepcial Administrative Zone Hai Phong Hai Phong VN 180000 ",IEEE
 8C:1F:64:1F:A,"YDIIT Co., Ltd.",MA-S,,,2025-08-28,"#3010, U-Tower, 120, Heungdeokjungang-ro, Giheung-gu, Yongin Gyeonggi KR 16950 ",IEEE
-8C:1F:64:68:9,"AUREKA SMART LIVING W.L.L",MA-S,,,2025-09-03,"Office 22, Bldg 288C, Avenue 16, Hidd Hidd  BH 0111 ",IEEE
 8C:1F:64:CD:7,"Embedded Designs Services India Pvt Ltd",MA-S,,,2025-09-03,"Unit No. 1119-20, 11th Floor, Tower 5, 12th Avenue, RPS Infinia, Faridabad, Haryana Faridabad Haryana IN 121001 ",IEEE
 8C:1F:64:0A:2,"BEST",MA-S,,,2025-09-03,"16, Deogyang-daero 1556beon-gil, Yeongtong-gu, ,  E-dong 1401ho, South Korea 수원 Gyeonggi-do KR 16690 ",IEEE
-8C:1F:64:17:A,"Sichuan ZhikongLingxin Technology Co., Ltd.",MA-S,,,2025-09-10,"No. 22, 5th Floor, Unit 1, Building 3, No.666 Guandong 1st Street, Chengdu Hightech Zone, China (Sichuan) Pilot Free Trade Zone. Chengdu Sichuan CN 610095 ",IEEE
+8C:1F:64:68:9,"AUREKA SMART LIVING W.L.L",MA-S,,,2025-09-03,"Office 22, Bldg 288C, Avenue 16, Hidd Hidd  BH 0111 ",IEEE
 8C:1F:64:DB:8,"Beijing Dangong Technology Co., Ltd",MA-S,,,2025-09-05,"Room 3018, Building B, Hongfu International Innovation Center, Hongfu Technology Park, Beiqing Road, Changping District, Beijing Beijing Beijing CN 100084 ",IEEE
 8C:1F:64:CC:9,"Benchmark Electronics BV",MA-S,,,2025-09-10,"Lelyweg 10 Almelo Overijssel NL 7602 EA",IEEE
-8C:1F:64:34:A,"Raspberry Pi (Trading) Ltd",MA-S,,IoT,2025-09-16,"Maurice Wilkes Building, St Johns Innovation Park Cambridge Cambridgeshire GB CB4 0DS ",IEEE
+8C:1F:64:17:A,"Sichuan ZhikongLingxin Technology Co., Ltd.",MA-S,,,2025-09-10,"No. 22, 5th Floor, Unit 1, Building 3, No.666 Guandong 1st Street, Chengdu Hightech Zone, China (Sichuan) Pilot Free Trade Zone. Chengdu Sichuan CN 610095 ",IEEE
 8C:1F:64:E2:A,"WHITEBOX TECHNOLOGY HONG KONG LTD",MA-S,,,2025-09-11,"UNIT B 11/F, Yam Tze Commercial Building, 23 Thomson Road Wan Chai Hong Kong HK Hong Kong ",IEEE
+8C:1F:64:34:A,"Raspberry Pi (Trading) Ltd",MA-S,,IoT,2025-09-16,"Maurice Wilkes Building, St Johns Innovation Park Cambridge Cambridgeshire GB CB4 0DS ",IEEE
 8C:1F:64:85:9,"Invader Technologies Pvt Ltd",MA-S,,,2025-09-19,"4th Floor, Landmark TowerPlot No -2, Ashok Marg, Silokhra, South City Part 1  Gurgaon Haryana IN 122001 ",IEEE
 8C:1F:64:9C:4,"Indra Heera Network Private Limited",MA-S,,,2025-09-29,"Narayan Colony, Old Police Line, Arrah Bhojpur Bihar IN 802301 ",IEEE
 8C:1F:64:C7:0,"INVIXIUM ACCESS INC",MA-S,,,2025-10-01,"111 Gordon Baker Road, Suite #300 Toronto Ontario CA M2H 3R1 ",IEEE
-8C:1F:64:9D:1,"Televic Rail GmbH",MA-S,,,2025-10-11,"Teltowkanalstr.1 Berlin  DE 12247",IEEE
 8C:1F:64:8C:8,"Potter Electric Signal Co. LLC",MA-S,,,2025-10-07,"1609 Park 370 Place Hazelwood MO US 63042",IEEE
+8C:1F:64:9D:1,"Televic Rail GmbH",MA-S,,,2025-10-11,"Teltowkanalstr.1 Berlin  DE 12247",IEEE
 8C:1F:64:7C:C,"Kuntu Technology Limited Liability Compant",MA-S,,,2025-10-21,"Presnensky vet municipal district,Presnenskaya emb., 12,room. 10/45 Moscow Select State RU 123112 ",IEEE
-8C:1F:64:96:F,"VORTIX NETWORKS",MA-S,,,2025-10-30,"3230 E Imperial Hwy, Suite 300 Brea CA US 92821 ",IEEE
 8C:1F:64:78:3,"VMA GmbH",MA-S,,,2025-10-28,"Graefinauer Strasse 2 Ilmenau  DE 98693",IEEE
+8C:1F:64:96:F,"VORTIX NETWORKS",MA-S,,,2025-10-30,"3230 E Imperial Hwy, Suite 300 Brea CA US 92821 ",IEEE
 8C:1F:64:6D:A,"浙江红谱科技有限公司",MA-S,,,2025-11-07,"紫宣路18号西投绿城·浙谷深蓝中心7号楼7楼红谱科技 杭州市 浙江省 CN 310030",IEEE
 8C:1F:64:43:E,"Syrma SGS Technology",MA-S,,,2025-11-05,"MEPTZ , TAMBARAM  Chennai Tamil Nadu IN 600045 ",IEEE
 8C:1F:64:DB:4,"MB connect line GmbH",MA-S,,,2025-11-13,"Winnettener Strasse 6 Dinkelsbuehl Bavaria DE 91550",IEEE
 8C:1F:64:60:B,"eumig industrie-TV GmbH.",MA-S,,TV,2025-11-12,"Gewerbeparkstrasse 9 Anif Salzburg AT 5081",IEEE
-8C:1F:64:2D:6,"TECHTUIT CO.,LTD.",MA-S,,,2025-11-15,"1-4-28,MITA,26F MITA KOKUSAIBLDG, MINATO-KU TOKYO JP 108-0073 ",IEEE
-8C:1F:64:DC:1,"SEGRON Automation, s.r.o.",MA-S,,,2025-11-19,"Tomasikova 19 Bratislava  SK 82101",IEEE
 8C:1F:64:7F:6,"Abbott Diagnostics Technologies AS",MA-S,,Industrial,2025-11-20,"P. O.  Box 6863 Rodeløkka Oslo Oslo NO 0504",IEEE
-8C:1F:64:3C:7,"RESMED PTY LTD",MA-S,,,2025-11-24,"1 Elizabeth Macarthur Drive, Bella Vista NSW 2153 Australia NSW  AT 2153 ",IEEE
+8C:1F:64:DC:1,"SEGRON Automation, s.r.o.",MA-S,,,2025-11-19,"Tomasikova 19 Bratislava  SK 82101",IEEE
+8C:1F:64:2D:6,"TECHTUIT CO.,LTD.",MA-S,,,2025-11-15,"1-4-28,MITA,26F MITA KOKUSAIBLDG, MINATO-KU TOKYO JP 108-0073 ",IEEE
 8C:1F:64:71:0,"Zengar Institute Inc",MA-S,,,2025-11-21,"1007 Fort St, 4th FL Victoria BC CA V8V 3K5 ",IEEE
+8C:1F:64:3C:7,"RESMED PTY LTD",MA-S,,,2025-11-24,"1 Elizabeth Macarthur Drive, Bella Vista NSW 2153 Australia NSW  AT 2153 ",IEEE
 8C:1F:64:C9:D,"Creating Cloud Technology Co.,Ltd.,CT-CLOUD",MA-S,,,2025-12-04,"Rm. 3, 16F., No. 925, Sec. 4, Taiwan Blvd., Xitun Dist. Taichung City  TW 407 ",IEEE
 8C:1F:64:1C:4,"EDGX bv",MA-S,,,2025-12-05,"Moutstraat 54 Gent Oost-Vlaanderen BE 9000",IEEE
+8C:1F:64:73:4,"ZKTECO EUROPE",MA-S,,,2025-12-17,"CARRETERA DE FUENCARRAL 44 ALCOBENDAS MADRID ES 28108",IEEE
 8C:1F:64:18:A,"Network Rail",MA-S,,,2025-12-17,"The Quadrant, Elder Gate Milton Keynes Buckinghamshire GB MK9 1EN ",IEEE
 8C:1F:64:8F:7,"BORMANN EDV und Zubehoer",MA-S,,,2025-12-17,"Lohwaldstr. 53 Neusaess Bayern DE 85356",IEEE
-8C:1F:64:73:4,"ZKTECO EUROPE",MA-S,,,2025-12-17,"CARRETERA DE FUENCARRAL 44 ALCOBENDAS MADRID ES 28108",IEEE
 8C:1F:64:6C:4,"inmediQ GmbH",MA-S,,,2025-12-20,"Gebrüder-Freitag-Str. 1 Butzbach Hessen DE 35510",IEEE
 8C:1F:64:A9:8,"Jacobs Technology, Inc.",MA-S,,,2023-07-14,"7765 Old Telegraph Road Severn MD US 21144",IEEE
 8C:1F:64:4A:9,"Martec Marine S.p.a.",MA-S,,,2023-07-14,"Via dell'industria 1/3 Vignate Milano IT 20052",IEEE
@@ -47470,23 +47476,23 @@ B4:AB:F3:5,"Shenzhen Quanzhixin Information Technology Co.,Ltd",MA-M,,,2025-12-1
 8C:1F:64:87:C,"ENA Solution",MA-S,,,2025-05-13,"#200, 622 5th ave s.w. Calgary AB CA T2P0M6 ",IEEE
 8C:1F:64:F0:3,"Faust ApS",MA-S,,,2025-05-17,"Vester Fjordvej 2 Storvorde  DK 9280",IEEE
 8C:1F:64:14:A,"Richie Ltd",MA-S,,,2025-05-20,"Jääkärinkatu 4 LT 1 Helsinki  FI 00150",IEEE
-8C:1F:64:E0:5,"Mitsubishi Electric System & Service Co., Ltd.",MA-S,,,2025-05-23,"1-26-43 Yada, Higashi-ku, Nagoya Aichi JP 461-0040 ",IEEE
 8C:1F:64:88:8,"NARI TECH Co., Ltd",MA-S,,,2025-03-06,"947, Hanam-daero Hanam-si Gyeonggi-do KR 12982 ",IEEE
+8C:1F:64:E0:5,"Mitsubishi Electric System & Service Co., Ltd.",MA-S,,,2025-05-23,"1-26-43 Yada, Higashi-ku, Nagoya Aichi JP 461-0040 ",IEEE
 8C:1F:64:2A:3,"NSK Co.,Ltd.",MA-S,,,2025-06-06,"1-10-15 Daiko,Higashi-ku Nagoya-shi Aichi JP 4610043 ",IEEE
 8C:1F:64:B4:1,"STATE GRID INTELLIGENCE TECHNOLOGY CO.,LTD.",MA-S,,,2025-06-10,"No. 715 Kexing Road, High tech Zone, Jinan , Shandong Province, China  Jinan Shandong CN 250101 ",IEEE
 8C:1F:64:60:7,"Nanjing Aotong Intelligent Technology Co.,Ltd",MA-S,,,2025-06-10,"No. 9 Mozhou East Road, Jiangning Development Zone, Nanjing City, Jiangsu Province, China  Nanjing Jiangsu CN 211106 ",IEEE
 8C:1F:64:29:7,"IGEMA GmbH",MA-S,,,2025-06-12,"Antwerpener Str. 1 Muenster North Rhine-Westphalia DE 48163",IEEE
-8C:1F:64:D9:5,"TECZZ LLC",MA-S,,,2025-06-20,"17 Forest Avenue Suite 017 Fond Du Lac WI US 54935",IEEE
 8C:1F:64:F8:C,"BK LAB",MA-S,,,2025-06-14,"#1309, Daeryung Technotown 15, Simin-daero 401, Dongan-gu Anyang-si Gyonggi-do KR 14057 ",IEEE
+8C:1F:64:D9:5,"TECZZ LLC",MA-S,,,2025-06-20,"17 Forest Avenue Suite 017 Fond Du Lac WI US 54935",IEEE
 8C:1F:64:57:B,"Potter Electric Signal Co. LLC",MA-S,,,2021-10-02,"1609 Park 370 Place Hazelwood MO US 63042",IEEE
-8C:1F:64:8F:E,"Potter Electric Signal Co. LLC",MA-S,,,2024-08-09,"5757 Phantom Drive Hazelwood MO US 63042",IEEE
 8C:1F:64:44:2,"Potter Electric Signal Co. LLC",MA-S,,,2024-05-21,"1609 Park 370 Place Hazelwood MO US 63043",IEEE
+8C:1F:64:8F:E,"Potter Electric Signal Co. LLC",MA-S,,,2024-08-09,"5757 Phantom Drive Hazelwood MO US 63042",IEEE
 8C:1F:64:07:2,"Eyecloud, Inc",MA-S,,,2025-06-24,"171 Branham Ln, Ste 10-243 San Jose CA US 95136 ",IEEE
 70:B3:D5:49:E,"CAPTEMP, Lda",MA-S,,,2015-11-29,"Rua Dr. José António Varela Pinto, 1A Pombal Zona industrial da Formiga PT 3100-513 ",IEEE
 8C:1F:64:16:F,"Codasip s.r.o.",MA-S,,,2025-07-03,"Šumavská 416/15, 602 00 Brno-Královo Pole Brno  CZ 60200 ",IEEE
 8C:1F:64:45:E,"Hangzhou Zhongchuan Digital Equipment Co., Ltd.",MA-S,,,2025-07-03,"Building 1, 5th Floor, Zone 1, Zhuantang Science and Technology Economic Block 8, Zhuantang Street, Xihu District, Hangzhou, Zhejiang, China. Hangzhou  CN 310024 ",IEEE
-8C:1F:64:1A:8,"Private",MA-S,,,2025-07-03,"",IEEE
 8C:1F:64:19:9,"Shenzhen Arctec Innovation Technology Co.,Ltd",MA-S,,,2025-07-08,"Room711-713, Yuefu Square, No.481, Fenghuang Street, Guangming Area Shenzhen Guangdong CN 518107 ",IEEE
+8C:1F:64:1A:8,"Private",MA-S,,,2025-07-03,"",IEEE
 70:B3:D5:4B:7,"Aplex Technology Inc.",MA-S,,Media Player,2016-02-21,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
 70:B3:D5:BF:E,"Aplex Technology Inc.",MA-S,,Media Player,2015-11-29,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
 70:B3:D5:18:B,"Aplex Technology Inc.",MA-S,,Media Player,2014-09-28,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
@@ -47504,33 +47510,33 @@ B4:AB:F3:5,"Shenzhen Quanzhixin Information Technology Co.,Ltd",MA-M,,,2025-12-1
 8C:1F:64:12:3,"GeneSys Elektronik GmbH",MA-S,,VoIP,2025-08-08,"Maria-und-Georg-Dietrich-Str. 6 Offenburg  DE 77652",IEEE
 8C:1F:64:7F:9,"COPELION INTERNATIONAL INC",MA-S,,,2025-08-08,"9 F., No. 202, Sec. 2, Yanping N. Rd., Datong Dist. Taipei City  TW 103606 ",IEEE
 8C:1F:64:DA:4,"Foenix Coding Ltd",MA-S,,,2025-08-22,"The Barns - Hilltop Farm Lyne Lane Chertsey Surrey GB KT16 0AW",IEEE
-8C:1F:64:70:A,"YUYAMA MFG Co.,Ltd",MA-S,,,2025-08-26,"1-4-30 MEISHINGUCHI,TOYONAKA OSAKA JP 561-0841 ",IEEE
-8C:1F:64:A6:4,"Vigor Electric Corp.",MA-S,,,2025-08-27,"No.116, Xingzhong Rd., Danshui Dist., New Taipei City 25152, Taiwan (R.O.C.) Danshui Dist. New Taipei City TW 25152 ",IEEE
 8C:1F:64:7C:1,"Rail Telematics Corp",MA-S,,,2025-08-28,"494 6th Ave S Jacksonville Beach  US 32250",IEEE
+8C:1F:64:A6:4,"Vigor Electric Corp.",MA-S,,,2025-08-27,"No.116, Xingzhong Rd., Danshui Dist., New Taipei City 25152, Taiwan (R.O.C.) Danshui Dist. New Taipei City TW 25152 ",IEEE
+8C:1F:64:70:A,"YUYAMA MFG Co.,Ltd",MA-S,,,2025-08-26,"1-4-30 MEISHINGUCHI,TOYONAKA OSAKA JP 561-0841 ",IEEE
 8C:1F:64:8D:2,"Sonic Italia",MA-S,,,2025-08-28,"Viale A. De Gasperi 76 Rho Lombardia IT 20017",IEEE
 8C:1F:64:E2:6,"HyperSilicon Co.,Ltd",MA-S,,,2025-09-03,"Room A11-A12，Yankuang Xinda Building,NO.66 Danshan Road，Xishan Ditrict Wuxi Jiangsu CN 214105 ",IEEE
 8C:1F:64:B1:A,"Panoramic Power",MA-S,,,2025-09-08,"Atir Yeda 15 Kfar Sava  IL 4464312",IEEE
 8C:1F:64:B3:0,"Fujian ONETHING Technology Co.,Ltd.",MA-S,,,2025-09-12,"Room B1017, 10th Floor, Building 17, Innovation Park Phase II, No. 7, Wulongjiang Middle Avenue, Shangjie Town, Minhou County, Fujian Province Fujian  CN 350100 ",IEEE
 8C:1F:64:43:F,"beespace Technologies Limited",MA-S,,,2025-09-12,"11-12 Edgewater Road, Suite 1, Formation Works, Edgewater Business Park Belfast   GB BT39JQ ",IEEE
 8C:1F:64:78:B,"SENSO2ME NV",MA-S,,,2025-09-12,"Coebergerstraat 49A Antwerp Antwerp BE 2018",IEEE
+8C:1F:64:DF:F,"VINGLOOP TECHNOLOGY LTD",MA-S,,,2025-09-11,"UNIT 910.9/F.TOWER 1 CHEUNGSHA WAN PLAZA 833 CHEUNG SHA WAN RD CHEUNG SHA WAN Hong Kong  HK 000000",IEEE
 8C:1F:64:C4:6,"Inex Technologies",MA-S,,,2025-09-15,"155 Willowbrook Blvd., Suite 130 Wayne NJ US 07470 ",IEEE
 8C:1F:64:1F:F,"ReCar LLC DBA Slate Auto",MA-S,,,2025-09-15,"2716 Daley Dr. Troy MI US 48083",IEEE
-8C:1F:64:DF:F,"VINGLOOP TECHNOLOGY LTD",MA-S,,,2025-09-11,"UNIT 910.9/F.TOWER 1 CHEUNGSHA WAN PLAZA 833 CHEUNG SHA WAN RD CHEUNG SHA WAN Hong Kong  HK 000000",IEEE
 8C:1F:64:96:1,"JMV BHARAT PRIVATE LIMITED",MA-S,,,2025-09-17,"W 50, SECTOR 11, NOIDA, GAUTAM BUDDHA NAGAR NOIDA UTTAR PRADESH IN 201301 ",IEEE
 8C:1F:64:B8:C,"Chipset Communication Co.,Ltd.",MA-S,,,2025-09-17,"5F-3, No. 130, Jian Kang Rd.,  Zhonghe Dist., New Taipei City TW 235 ",IEEE
 8C:1F:64:B2:5,"Thermo Fisher Scientific (Asheville) LLC",MA-S,,,2025-09-17,"275 Aiken Rd Asheville NC US 28804",IEEE
 8C:1F:64:93:F,"TEMCOLINE",MA-S,,Storage,2025-10-01,"(1228~1225) 34, Gasan digital 2-ro, Geumcheon-gu, Seoul, R,O,K Zip 08592 Geumcheon-gu, Seoul Select State KR 08592 ",IEEE
-8C:1F:64:E2:7,"Eurotronic Technology GmbH",MA-S,,,2025-09-22,"Südweg 1 Steinau  DE 36396",IEEE
 8C:1F:64:23:3,"TCL OPERATIONS POLSKA SP. Z O.O.",MA-S,,Phone,2025-09-23,"ul. MICKIEWICZA, 31/41, 96-300, ZYRARDOW, POLAN ZYRARDOW  PL 96-300 ",IEEE
+8C:1F:64:E2:7,"Eurotronic Technology GmbH",MA-S,,,2025-09-22,"Südweg 1 Steinau  DE 36396",IEEE
 8C:1F:64:A2:8,"Monnit Corporation",MA-S,,,2025-09-27,"3400 S West Temple S Salt Lake UT US 84115",IEEE
 8C:1F:64:6E:0,"KMtronic LTD",MA-S,,,2025-10-01,"Knit Boris I str 44 Gorna Oriahovitsa VT BG 5100",IEEE
 00:1B:C5:03:C,"Xiphos Systems Corp.",MA-S,,,2013-03-31,"3981 St-Laurent Suite 500 Montreal QC CA H2W 1Y5",IEEE
 8C:1F:64:59:D,"CommBox Pty Ltd",MA-S,,,2025-10-20,"32A/6 Jubilee Ave Warriewood NSW AU 2102",IEEE
 8C:1F:64:EB:8,"Power Electronics Espana, S.L.",MA-S,,,2025-10-21,"Ctra. CV-35, Salida 30 Parcela M-13. Pla de Carrases B LIRIA, Valencia Valencia ES 46160 ",IEEE
 70:B3:D5:1D:7,"BAE Systems",MA-S,,,2016-08-28,"Waterside House, 170 Priestley Road, Surrey Research Park Guildford Surrey GB GU2 7RQ ",IEEE
-8C:1F:64:A9:5,"Sentek Pty Ltd",MA-S,,,2025-10-28,"77 Magill Road Stepney SA AU 5069",IEEE
 8C:1F:64:F4:8,"FIBERNET LTD",MA-S,,,2025-10-28,"9 Hakidma st. Hi-Tech City Park, Yokneam Non-US/Canada IL 2069206 ",IEEE
 8C:1F:64:4C:C,"Carestream Healthcare International Company Limited",MA-S,,,2025-10-23,"Building 7, No.1510 Chuanqiao Road, China (Shanghai) Pilot Free Trade Zone Shanghai Shanghai CN 201206 ",IEEE
+8C:1F:64:A9:5,"Sentek Pty Ltd",MA-S,,,2025-10-28,"77 Magill Road Stepney SA AU 5069",IEEE
 8C:1F:64:B1:E,"Aidhom",MA-S,,,2025-10-28,"Avenue de la résistance 188 Soumagne Liège BE 4630",IEEE
 8C:1F:64:50:7,"IDNEO TECHNOLOGIES,S.A.U.",MA-S,,,2025-11-04,"GRAN VÍA CARLOS III , 98 .PLANTA 5 Barcelona Barcelona ES 08028 ",IEEE
 8C:1F:64:4A:3,"ID Quantique SA",MA-S,,,2025-11-07,"Rue Eugène-Marziano 25 Acacias_geneva Geneva CH 1227",IEEE
@@ -47540,16 +47546,16 @@ B4:AB:F3:5,"Shenzhen Quanzhixin Information Technology Co.,Ltd",MA-M,,,2025-12-1
 8C:1F:64:A1:0,"ZJU-Hangzhou Global Scientific and Technological Innovation Center",MA-S,,,2025-11-11,"No. 733 Jianshesan Road,  Xiaoshan District, Hangzhou Hangzhou Zhejiang CN 311200 ",IEEE
 8C:1F:64:5C:F,"YUYAMA MFG Co.,Ltd",MA-S,,,2025-11-21,"1-4-30 MEISHINGUCHI,TOYONAKA OSAKA JP 561-0841 ",IEEE
 8C:1F:64:F2:1,"nanoTRONIX Computing Inc.",MA-S,,,2025-11-18,"1, Wood Road Wilmington DE US  19806 ",IEEE
-8C:1F:64:E9:1,"RADIC Technologies, Inc.",MA-S,,,2025-11-18,"1625 The Alameda, Suite 708 SAN JOSE  US 95126 ",IEEE
-8C:1F:64:02:A,"DEUTA Werke GmbH",MA-S,,,2025-11-26,"ET Bergisch Gladbach NRW DE 51465",IEEE
 8C:1F:64:D5:5,"Fairwinds Technologies",MA-S,,,2025-11-22,"6165 Guardian Gateway, Suites A-C  Aberdeen Proving Ground MD US 21005 ",IEEE
-8C:1F:64:BE:A,"Microchip Technologies Inc",MA-S,,IoT,2025-11-29,"2355 W Chandler Blvd Chandler AZ US 85224-6199",IEEE
+8C:1F:64:E9:1,"RADIC Technologies, Inc.",MA-S,,,2025-11-18,"1625 The Alameda, Suite 708 SAN JOSE  US 95126 ",IEEE
 8C:1F:64:9A:D,"Potter Electric Signal Co. LLC",MA-S,,,2025-12-03,"1609 Park 370 Place Hazelwood MO US 63043",IEEE
+8C:1F:64:BE:A,"Microchip Technologies Inc",MA-S,,IoT,2025-11-29,"2355 W Chandler Blvd Chandler AZ US 85224-6199",IEEE
+8C:1F:64:02:A,"DEUTA Werke GmbH",MA-S,,,2025-11-26,"ET Bergisch Gladbach NRW DE 51465",IEEE
 8C:1F:64:1E:9,"RC Systems",MA-S,,,2025-12-04,"13009 FM 1764 Santa Fe TX US 77510",IEEE
 8C:1F:64:AA:C,"CDR SRL",MA-S,,,2025-12-10,"Via degli Artigiani, 6 Ginestra Fiorentina Florence/Italy IT 50055 ",IEEE
+8C:1F:64:E5:0,"INVENTIA Sp. z o.o.",MA-S,,,2025-12-15,"Poleczki 23 Warszawa Mazowieckie PL 02-822",IEEE
 8C:1F:64:3D:F,"LimeSoft Co., Ltd.",MA-S,,,2025-12-10,"40 Imi-ro,  A-816 Uiwang-si Gyeonggi-do KR 16006 ",IEEE
 8C:1F:64:6C:1,"Gogo BA",MA-S,,,2025-08-20,"105 Edgeview Drive Broomfield CO US 80021",IEEE
-8C:1F:64:E5:0,"INVENTIA Sp. z o.o.",MA-S,,,2025-12-15,"Poleczki 23 Warszawa Mazowieckie PL 02-822",IEEE
 8C:1F:64:F1:E,"Engage Technologies",MA-S,,,2025-12-17,"7041 Boone Avenue North Brooklyn Park MN US 55428",IEEE
 8C:1F:64:E6:F,"Vision Systems Safety Tech",MA-S,,,2023-07-13,"5 Chemin de Chiradie Brignais  FR 69530",IEEE
 70:B3:D5:11:9,"YPP Corporation",MA-S,,,2015-08-30,"24 Geumchon-gu Seoul KR 153-802",IEEE
@@ -48841,42 +48847,42 @@ B4:AB:F3:5,"Shenzhen Quanzhixin Information Technology Co.,Ltd",MA-M,,,2025-12-1
 8C:1F:64:52:6,"CAITRON GmbH",MA-S,,,2025-05-28,"Gewerbepark Edelweiss 4 Weissensberg  DE 88138",IEEE
 8C:1F:64:50:6,"UrbanChain Group Co., Ltd",MA-S,,,2025-05-28,"1-2-32, Tsurumai, Showa-ku, Nagoya-shi, Aichi, Japan nagoya  JP 466-0064 ",IEEE
 8C:1F:64:C3:6,"ODTech Co., Ltd.",MA-S,,,2025-05-31,"87, Wanjusandan 5-ro, Bongdong-eup Wanju_gun Jeonbuk-do KR 55322 ",IEEE
-8C:1F:64:7D:0,"Tecsys do Brasil Industrial Ltda",MA-S,,,2025-06-11,"Rua Oros, 146 Sao Jose dos Campos SP BR 12237150 ",IEEE
 8C:1F:64:59:5,"Inspinia Technology s.r.o.",MA-S,,,2025-06-06,"Paleckeho 493 Holesov  CZ 76901",IEEE
 8C:1F:64:CB:1,"Xi’an Sunway Communication Co., Ltd.",MA-S,,,2025-06-12," Room 12003,20F,Unit 1 Building 6,Gaoke Shang du Moka, zhang ba 5 Road,High-Tech Zone Xi’an  CN 710000 ",IEEE
+8C:1F:64:7D:0,"Tecsys do Brasil Industrial Ltda",MA-S,,,2025-06-11,"Rua Oros, 146 Sao Jose dos Campos SP BR 12237150 ",IEEE
 8C:1F:64:37:D,"Season Electronics Ltd",MA-S,,,2025-06-11,"600 Nest Business Park  Havant Hampshire GB PO9 5TL",IEEE
-8C:1F:64:5E:D,"DEUTA Werke GmbH",MA-S,,,2025-06-14,"ET Bergisch Gladbach NRW DE 51465",IEEE
-8C:1F:64:1F:9,"TelecomWadi",MA-S,,,2025-06-19,"First Al Sheikh Zayed, Giza Governorate 3244530  Giza  EG 3244530 ",IEEE
 8C:1F:64:3F:2,"SURYA ELECTRONICS",MA-S,,,2025-06-20,"Plot no115 ALEAP Industrial Estate Gajularamaram village, Quthubullapur Mandal HYDERABAD Telangana IN 500055 ",IEEE
+8C:1F:64:1F:9,"TelecomWadi",MA-S,,,2025-06-19,"First Al Sheikh Zayed, Giza Governorate 3244530  Giza  EG 3244530 ",IEEE
 8C:1F:64:06:3,"Efftronics Systems (P) Ltd",MA-S,,,2025-06-18,"Plot No.4, IT Park, Auto Nagar Mangalagiri Andhra Pradesh IN 520010 ",IEEE
-8C:1F:64:F6:9,"SUS Corporation",MA-S,,,2025-06-20,"6F, S-patio Bldg. 14-25 Minami-cho, Suruga-ku, Shizuoka city, Shizuoka JP 422-8067 ",IEEE
 8C:1F:64:96:B,"Vantageo Private Limited",MA-S,,,2025-06-18,"617, Lodha Supremus II, Wagle Estate, Thane, Mumbai Maharastra IN 400604 ",IEEE
+8C:1F:64:5E:D,"DEUTA Werke GmbH",MA-S,,,2025-06-14,"ET Bergisch Gladbach NRW DE 51465",IEEE
 8C:1F:64:27:7,"Shenzhen Angstrom Excellence Technology Co., Ltd",MA-S,,,2025-03-01,"Angstrom Excellence Building, No. 1310,Guanguang Road,Longhua District Shenzhen Guangdong CN 518110 ",IEEE
 8C:1F:64:FE:0,"Potter Electric Signal Co. LLC",MA-S,,,2021-05-19,"1609 Park 370 Place Hazelwood MO US 63042",IEEE
 8C:1F:64:6A:D,"Potter Electric Signal Co. LLC",MA-S,,,2021-08-19,"5757 Phantom Drive Hazelwood MO US 63042",IEEE
-8C:1F:64:96:5,"Potter Electric Signal Co. LLC",MA-S,,,2025-02-13,"5757 Phantom Drive Hazelwood MO US 63042",IEEE
 8C:1F:64:3E:B,"Samwell International Inc",MA-S,,,2025-06-24,"No. 317-1, Sec.2, An Kang Rd., Hsintien Dist New Taipei City  TW 231 ",IEEE
+8C:1F:64:96:5,"Potter Electric Signal Co. LLC",MA-S,,,2025-02-13,"5757 Phantom Drive Hazelwood MO US 63042",IEEE
 8C:1F:64:EB:B,"Potter Electric Signal Co. LLC",MA-S,,,2025-05-17,"5757 Phantom Drive Hazelwood MO US 63042",IEEE
 8C:1F:64:81:B,"Potter Electric Signal Co. LLC",MA-S,,,2025-06-25,"5757 Phantom Drive Hazelwood MO US 63042",IEEE
+8C:1F:64:F6:9,"SUS Corporation",MA-S,,,2025-06-20,"6F, S-patio Bldg. 14-25 Minami-cho, Suruga-ku, Shizuoka city, Shizuoka JP 422-8067 ",IEEE
 8C:1F:64:ED:7,"CS-Tech s.r.o.",MA-S,,,2025-07-03,"Lazenska Usti nad Orlici Czech Republic CZ 56201",IEEE
-8C:1F:64:FE:E,"Leap Info Systems Pvt. Ltd.",MA-S,,,2025-07-10,"301 Melinkeri, Plot no.4, Survey No.149/1A, ITI Road, Parihar Chowk, Aundh, Pune – 411007  Pune Maharashtra IN 411007 ",IEEE
 8C:1F:64:CA:0,"SARV WEBS PRIVATE LIMITED",MA-S,,,2025-07-08,"IT-10,EPIP RIICO INDUSTRIAL AREA SITAPURA JAIPUR 302022 JAIPUR RAJASTHAN IN 302022 ",IEEE
-8C:1F:64:DD:3,"CHUGOKU ELECTRICAL INSTRUMENTS Co.,LTD.",MA-S,,,2025-07-10,"2-4-6,Tsurue,Fuchu-cho,Aki-gun, Hiroshima Japan JP 735-0008 ",IEEE
 8C:1F:64:D8:D,"Wi-Tronix, LLC",MA-S,,,2025-07-09,"631 E Boughton Rd, Suite 240 Bolingbrook IL US 60440 ",IEEE
+70:B3:D5:F5:7,"Aplex Technology Inc.",MA-S,,Media Player,2015-08-30,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
 8C:1F:64:24:E,"YUYAMA MFG Co.,Ltd",MA-S,,,2025-07-11,"1-4-30 MEISHINGUCHI,TOYONAKA OSAKA JP 561-0841 ",IEEE
 70:B3:D5:65:A,"Aplex Technology Inc.",MA-S,,Media Player,2014-08-31,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
 70:B3:D5:7C:E,"Aplex Technology Inc.",MA-S,,Media Player,2014-12-21,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
-70:B3:D5:F5:7,"Aplex Technology Inc.",MA-S,,Media Player,2015-08-30,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
-8C:1F:64:B9:6,"Observable Space",MA-S,,,2025-07-11,"2228 cotner ave Los Angeles CA US 90064",IEEE
 70:B3:D5:90:6,"Aplex Technology Inc.",MA-S,,Media Player,2016-04-17,"15F-1, No.186, Jian Yi Road Zhonghe District New Taipei City 235 TW  - ",IEEE
-8C:1F:64:1F:C,"Yu Heng Electric CO. TD",MA-S,,,2025-07-15,"No. 8, Gongye 2nd Road, Renwu District,  Kaohiung  City  Taiwan  CN 814  ",IEEE
-8C:1F:64:CD:0,"REO AG",MA-S,,,2025-07-22,"Brühlerstr. 100 Solingen  DE 42657",IEEE
-8C:1F:64:A2:0,"Intenseye Inc.",MA-S,,,2025-07-17,"1250 Broadway Suite 401 New York NY US 10001",IEEE
+8C:1F:64:B9:6,"Observable Space",MA-S,,,2025-07-11,"2228 cotner ave Los Angeles CA US 90064",IEEE
+8C:1F:64:DD:3,"CHUGOKU ELECTRICAL INSTRUMENTS Co.,LTD.",MA-S,,,2025-07-10,"2-4-6,Tsurue,Fuchu-cho,Aki-gun, Hiroshima Japan JP 735-0008 ",IEEE
+8C:1F:64:FE:E,"Leap Info Systems Pvt. Ltd.",MA-S,,,2025-07-10,"301 Melinkeri, Plot no.4, Survey No.149/1A, ITI Road, Parihar Chowk, Aundh, Pune – 411007  Pune Maharashtra IN 411007 ",IEEE
 8C:1F:64:76:1,"BOE Smart IoT Technology Co.,Ltd",MA-S,,,2025-07-15,"3rd Floor, Building 1, No. 12 West Ring Middle Road, Beijing Economic and Technological Development Zone Beijing Beijing CN 100176 ",IEEE
+8C:1F:64:1F:C,"Yu Heng Electric CO. TD",MA-S,,,2025-07-15,"No. 8, Gongye 2nd Road, Renwu District,  Kaohiung  City  Taiwan  CN 814  ",IEEE
 8C:1F:64:74:1,"TRATON AB",MA-S,,,2025-07-15,"Lärlingsvägen 3 Södertälje  SE 15165",IEEE
 8C:1F:64:ED:0,"Shanghai Jupper Technology Co.Ltd",MA-S,,,2025-07-18,"Room511,building D10, Lane 3188, Xiupu road, Pudong New District Shanghai  CN 201315 ",IEEE
 8C:1F:64:4A:4,"Potter Electric Signal Co. LLC",MA-S,,,2025-07-19,"1609 Park 370 Place Hazelwood MO US 63042",IEEE
+8C:1F:64:A2:0,"Intenseye Inc.",MA-S,,,2025-07-17,"1250 Broadway Suite 401 New York NY US 10001",IEEE
 8C:1F:64:6D:1,"Smith meter Inc",MA-S,,,2025-07-19,"1602 Wagner Ave Erie  US 16510",IEEE
+8C:1F:64:CD:0,"REO AG",MA-S,,,2025-07-22,"Brühlerstr. 100 Solingen  DE 42657",IEEE
 8C:1F:64:FB:6,"Racelogic Ltd",MA-S,,,2025-07-24,"Unit 10-11 Osier Way, Swan Business Centre Buckingham  GB MK18 1TB ",IEEE
 8C:1F:64:C9:9,"Vinfast Trading and Production JSC",MA-S,,,2025-07-22,"Dinh Vu - Cat Hai Economic Zone, Cai Hai Island, Cat Hai Sepcial Administrative Zone Hai Phong Hai Phong VN 180000 ",IEEE
 8C:1F:64:45:9,"GreenTally LLC",MA-S,,,2025-07-25,"15 Beaver Drive Saint Louis MO US 63141",IEEE
@@ -48886,49 +48892,50 @@ B4:AB:F3:5,"Shenzhen Quanzhixin Information Technology Co.,Ltd",MA-M,,,2025-12-1
 8C:1F:64:4B:2,"GV Technology Co.,Ltd.",MA-S,,,2025-08-06,"Registered/Production Add: Room 302A, Tower B, Huizhi Building, No.9 XueQing Road, Haidian District, Beijing Beijing  CN 100085 ",IEEE
 8C:1F:64:D7:1,"Computech International",MA-S,,,2025-08-01,"110 Crossways Park Drive Woodbury NY US 11797",IEEE
 8C:1F:64:FA:0,"Pneumax Spa",MA-S,,,2025-08-08,"via cascina barbellina, 10 Lurano Bergamo IT 24050 ",IEEE
-8C:1F:64:9A:3,"Fortus",MA-S,,,2025-08-13,"32 Lavery Avenue Dublin Dublin IE D12 A611",IEEE
-8C:1F:64:69:0,"Potter Electric Signal Co. LLC",MA-S,,,2025-08-21,"1609 Park 370 Place Hazelwood MO US 63042",IEEE
 8C:1F:64:75:0,"Coral Infratel Pvt Ltd",MA-S,,,2025-08-18,"First Floor, 144 Subhash  Nagar Rohtak Haryana IN 124001 ",IEEE
+8C:1F:64:9A:3,"Fortus",MA-S,,,2025-08-13,"32 Lavery Avenue Dublin Dublin IE D12 A611",IEEE
 8C:1F:64:A2:F,"AMC Europe Kft.",MA-S,,,2025-08-18,"Csiri utca 13 Törökbálint  HU 2045",IEEE
 8C:1F:64:69:D,"Bots Unlimited LLC",MA-S,,,2025-08-22,"5817 La Colonia San Antonio TX US 78218",IEEE
+8C:1F:64:69:0,"Potter Electric Signal Co. LLC",MA-S,,,2025-08-21,"1609 Park 370 Place Hazelwood MO US 63042",IEEE
 8C:1F:64:EC:2,"HARBIN DIGITAL ECONOMY DEVELOPMENT CO.,LTD",MA-S,,,2025-08-27,"No. 22, Binhe Avenue, Pingfang District Harbin Heilongjiang CN 150060 ",IEEE
 8C:1F:64:54:6,"DEUTA Werke GmbH",MA-S,,,2025-09-05,"ET Bergisch Gladbach NRW DE 51465",IEEE
 8C:1F:64:07:8,"Salience Labs",MA-S,,,2025-09-05,"100 Park Drive Abingdon-on-Thames Oxfordshire GB OX14 4RY",IEEE
 8C:1F:64:84:3,"Image Soft Oy",MA-S,,,2025-09-03,"Valimotie 13A HELSINKI  FI 00380",IEEE
-8C:1F:64:94:4,"BRS Sistemas Eletrônicos",MA-S,,,2025-09-17,"Rua Capistrano de Abreu, 68 Canoas RS BR 92120130 ",IEEE
 8C:1F:64:B7:E,"Maven Pet Inc",MA-S,,,2025-09-17,"800 N King Street Suite 304 2873 Wilmington  Wilmington DE US 19801",IEEE
-8C:1F:64:75:E,"YONNET BILISIM YAZ. EGT. VE DAN. HIZ. TIC. A.S.",MA-S,,,2025-09-26,"CUMHURIYET MAH. ISTANBUL  TR 34870",IEEE
+8C:1F:64:94:4,"BRS Sistemas Eletrônicos",MA-S,,,2025-09-17,"Rua Capistrano de Abreu, 68 Canoas RS BR 92120130 ",IEEE
 8C:1F:64:FA:9,"FaceLabs.AI DBA PropTech.AI",MA-S,,,2025-09-22,"575 Madison Ave Suite 1603B New York NY US 10022",IEEE
 8C:1F:64:EC:0,"VOOST analytics",MA-S,,,2025-09-22,"Alsulymanya Pr. Mamdouh St. Riyadh Riyadh Al Riyadh SA 11391",IEEE
+8C:1F:64:75:E,"YONNET BILISIM YAZ. EGT. VE DAN. HIZ. TIC. A.S.",MA-S,,,2025-09-26,"CUMHURIYET MAH. ISTANBUL  TR 34870",IEEE
 8C:1F:64:6A:7,"MobileMustHave",MA-S,,,2025-10-01,"63 Key Road Suite 3-1011 Keene NH US 03431",IEEE
 8C:1F:64:CE:9,"Landis+Gyr Equipamentos de Medição Ltda",MA-S,,,2025-10-06,"Hasdrubal Bellegard, 400, CIC Curitiba Paraná BR 81460-120 ",IEEE
+8C:1F:64:65:2,"TOKYO INTERPHONE CO.,LTD.",MA-S,,,2025-10-06,"8F, JS Shibuya Building 3-8-10 Shibuya, Shibuya-ku TOKYO  JP 150-0002 ",IEEE
 8C:1F:64:44:8,"Förster-Technik GmbH",MA-S,,,2025-10-13,"Gerwigstrasse 25 Engen BadenWürtemberg DE 78234",IEEE
 8C:1F:64:28:5,"Smart Tech Inc",MA-S,,,2025-10-13,"1712 Pioneer Ave Cheyenne WY US 82001",IEEE
-8C:1F:64:65:2,"TOKYO INTERPHONE CO.,LTD.",MA-S,,,2025-10-06,"8F, JS Shibuya Building 3-8-10 Shibuya, Shibuya-ku TOKYO  JP 150-0002 ",IEEE
-8C:1F:64:65:A,"YUYAMA MFG Co.,Ltd",MA-S,,,2025-10-21,"1-4-30 MEISHINGUCHI,TOYONAKA OSAKA JP 561-0841 ",IEEE
-8C:1F:64:62:F,"Pro Design Electronic GmbH",MA-S,,,2025-10-21,"Albert-Mayer-Straße 14-16 Bruckmuehl Bavaria DE 83052",IEEE
 8C:1F:64:78:4,"MAYSUN CORPORATION",MA-S,,,2025-10-21,"966-2 Gokanjima Fuji-shi Shizuoka-ken JP 416-0946",IEEE
+8C:1F:64:62:F,"Pro Design Electronic GmbH",MA-S,,,2025-10-21,"Albert-Mayer-Straße 14-16 Bruckmuehl Bavaria DE 83052",IEEE
+8C:1F:64:65:A,"YUYAMA MFG Co.,Ltd",MA-S,,,2025-10-21,"1-4-30 MEISHINGUCHI,TOYONAKA OSAKA JP 561-0841 ",IEEE
 8C:1F:64:BA:4,"Buckeye Mountain",MA-S,,,2025-10-30,"3631 Brookwall DrSuite 101 Akron OH US 44333",IEEE
 8C:1F:64:64:D,"NEWONE CO.,LTD.",MA-S,,,2025-11-12,"21 seodun-ro,gwonseon-gu suwon-si gyeonggi-do KR 16623 ",IEEE
 8C:1F:64:02:D,"Shenzhen Tezesk Energy Technology Co.,LTD",MA-S,,,2025-11-20,"12AB, Building AB, New Energy Building, No.2239 Nanhai Avenue, Nanguang Community, Nanshan Subdistrict  Shenzhen Guangdong CN 518067 ",IEEE
 8C:1F:64:44:7,"MARVAUS TECHNOLOGIES PRIVATE LIMITED",MA-S,,,2025-11-20,"P-6095 Devender Vihar Sector 56 Gurugram Haryana IN 122011",IEEE
 8C:1F:64:F3:7,"Polarity Inc",MA-S,,Wearable,2025-11-20,"11294 Sunrise Park Dr RANCHO CORDOVA CA US 95742-6599",IEEE
-8C:1F:64:ED:C,"Infosoft Digital Design and Services P L",MA-S,,,2025-11-25,"484, SECTOR-8 ,IMT MANESER,GURGAONMANESER GURGAON Haryana IN 122050 ",IEEE
 8C:1F:64:17:8,"Attack do Brasil Ind Com Apar de Som LTDA",MA-S,,,2025-11-22,"AV AYRTON SENNA DA SILVA, 400 – PQ INDL ZONA OESTE Apucarana Parana BR 86803-570 ",IEEE
+8C:1F:64:15:6,"Grinn Sp. z o.o.",MA-S,,,2025-12-02,"Strzegomska 140A Wrocław  PL 54-429",IEEE
+8C:1F:64:ED:C,"Infosoft Digital Design and Services P L",MA-S,,,2025-11-25,"484, SECTOR-8 ,IMT MANESER,GURGAONMANESER GURGAON Haryana IN 122050 ",IEEE
 8C:1F:64:39:F,"Guangzhou Beizeng Information Technology Co.,Ltd",MA-S,,,2025-11-25,"Room 714, Building D3, No. 197, Shuixi Road, Huangpu District, Guangzhou City, China Guangzhou  CN 510530 ",IEEE
 8C:1F:64:09:A,"SHINETECH ELECTRONICS CO., LTD.",MA-S,,,2025-12-01,"No. 169, Anji St., Zuoying Dist., Kaohsiung City 81358, Taiwan Kaohsiung City  TW 81358 ",IEEE
-8C:1F:64:15:6,"Grinn Sp. z o.o.",MA-S,,,2025-12-02,"Strzegomska 140A Wrocław  PL 54-429",IEEE
-8C:1F:64:D1:4,"ANADOLU TRAFİK KONTROL SİS.TAŞ.SAN.VE TİC. LTD.ŞTİ",MA-S,,,2025-12-04,"İVEDİKKÖY MAH. 1563.CAD NO:13/1 ANKARA ANKARA TR 06180",IEEE
 8C:1F:64:1A:C,"Unitron Systems b.v.",MA-S,,,2025-12-02,"SCHANSESTRAAT 7 IJzendijke  NL 4515 RN",IEEE
+8C:1F:64:D1:4,"ANADOLU TRAFİK KONTROL SİS.TAŞ.SAN.VE TİC. LTD.ŞTİ",MA-S,,,2025-12-04,"İVEDİKKÖY MAH. 1563.CAD NO:13/1 ANKARA ANKARA TR 06180",IEEE
 8C:1F:64:B5:0,"Kinemetrics, Inc.",MA-S,,,2025-12-04,"222 Vista Avenue Pasadena CA US 91107",IEEE
-8C:1F:64:31:D,"Tech Mobility Aps",MA-S,,,2025-12-09,"Lille Frederikslund 2 Holte  DK 2840",IEEE
-8C:1F:64:D2:2,"Nine Fives LLC",MA-S,,,2025-12-10,"522 W RIVERSIDE AVE Spokane WA US 99201",IEEE
 8C:1F:64:1E:E,"Kneron (Taiwan) Co., Ltd.",MA-S,,,2025-12-12,"12F-1., No.386, Sec. 6, Nanjing E. Rd., Neihu Dist.,  Taipei City  TW 11470 ",IEEE
-8C:1F:64:7A:9,"FemtoTools AG",MA-S,,,2025-12-12,"Furtbachstrasse 4 Buchs Zurich CH 8107",IEEE
-8C:1F:64:45:8,"AooGee Controls Co., LTD.",MA-S,,,2025-12-15,"Siming District office building 14, Fu Lian Xiamen Fujian CN 361000 ",IEEE
 8C:1F:64:60:6,"NodOn SAS",MA-S,,,2025-12-11,"121 rue des Hêtres Saint Cyr en Val Loiret FR 45590",IEEE
+8C:1F:64:D2:2,"Nine Fives LLC",MA-S,,,2025-12-10,"522 W RIVERSIDE AVE Spokane WA US 99201",IEEE
+8C:1F:64:7A:9,"FemtoTools AG",MA-S,,,2025-12-12,"Furtbachstrasse 4 Buchs Zurich CH 8107",IEEE
+8C:1F:64:31:D,"Tech Mobility Aps",MA-S,,,2025-12-09,"Lille Frederikslund 2 Holte  DK 2840",IEEE
+8C:1F:64:45:8,"AooGee Controls Co., LTD.",MA-S,,,2025-12-15,"Siming District office building 14, Fu Lian Xiamen Fujian CN 361000 ",IEEE
 8C:1F:64:49:A,"Sigmann Elektronik GmbH",MA-S,,,2025-12-16,"Hauptstrasse 53 Hueffenhardt  DE 74928",IEEE
 8C:1F:64:52:8,"Luxshare Electronic Technology (KunShan) Ltd",MA-S,,,2025-12-22,"No. 699 Jinshang Road, Jinxi Town, Kunshan City, Jiangsu Province Kunshan  Jiangsu CN 215300 ",IEEE
+8C:1F:64:C8:4,"Luceor",MA-S,,,2025-12-26,"3 Rue Michael Faraday Montigny-le-Bretonneux  FR 78180",IEEE
 8C:1F:64:82:B,"Flow Power",MA-S,,,2023-07-14,"Suite 2, Level 3, 18 - 20 York St Sydney  AU 2000 ",IEEE
 8C:1F:64:5A:7,"RCH SPA",MA-S,,,2023-07-06,"Via Cendon 39 Silea  IT 31057",IEEE
 8C:1F:64:04:9,"NUANCES ORG",MA-S,,,2023-07-08,"92 AVENUE DE WAGRAM PARIS  FR 75017",IEEE
@@ -50230,8 +50237,8 @@ B4:AB:F3:5,"Shenzhen Quanzhixin Information Technology Co.,Ltd",MA-M,,,2025-12-1
 8C:1F:64:3E:D,"The Exploration Company",MA-S,,,2025-05-08,"1322 Space Park Drive, Suite C-201D Houston TX US 77058 ",IEEE
 8C:1F:64:AB:3,"VELVU TECHNOLOGIES PRIVATE LIMITED",MA-S,,,2025-05-06,"F-2, RIICO INDUSTRIAL AREA, BINDAYAKA JAIPUR RAJASTHAN IN 302012 ",IEEE
 8C:1F:64:4D:F,"EMRI",MA-S,,,2025-05-21,"Meterbuen 27C Skovlunde  DK 2740",IEEE
-8C:1F:64:87:0,"Chengdu Xiuwei TechnologyDevelopment Co., Ltd",MA-S,,,2025-05-24,"10th Floor, Building 10, No. 8 Guangfu Road, Qingyang District Chengdu City Please Select CN 610073 ",IEEE
 8C:1F:64:B1:F,"wincker international enterprise co., ltd",MA-S,,,2025-05-22,"1FL No. 345 Yen Shou St., Taipei, Taiwan Taipei  TW 10577 ",IEEE
+8C:1F:64:87:0,"Chengdu Xiuwei TechnologyDevelopment Co., Ltd",MA-S,,,2025-05-24,"10th Floor, Building 10, No. 8 Guangfu Road, Qingyang District Chengdu City Please Select CN 610073 ",IEEE
 8C:1F:64:FF:5,"IQ Tools LLC",MA-S,,,2025-05-24,"Zemlyanoy Val, 64, building 2 Moscow Moscow RU 109004 ",IEEE
 8C:1F:64:2E:4,"Vision Systems Safety Tech",MA-S,,,2025-06-05,"5 Chemin de Chiradie Brignais  FR 69530",IEEE
 8C:1F:64:85:F,"NEC Asia Pacific Pte Ltd",MA-S,,,2025-06-05,"80 Bendemeer Road #05-01 Singapore Singapore SG 339949",IEEE
@@ -50247,17 +50254,17 @@ B4:AB:F3:5,"Shenzhen Quanzhixin Information Technology Co.,Ltd",MA-M,,,2025-12-1
 70:B3:D5:C2:1,"Aplex Technology Inc.",MA-S,,Media Player,2015-04-26,"15F-1, No.186, Jian Yi Road Zhonghe District New Taipei City 235 TW  - ",IEEE
 70:B3:D5:B3:3,"Aplex Technology Inc.",MA-S,,Media Player,2014-04-13,"15F-1, No.186, Jian Yi Road Zhonghe District New Taipei City 235 TW  - ",IEEE
 70:B3:D5:10:6,"Aplex Technology Inc.",MA-S,,Media Player,2016-05-15,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
-8C:1F:64:42:D,"Jemac Sweden AB",MA-S,,,2025-07-15,"Trångsundsvägen 20A Kalmar  SE 39356",IEEE
 8C:1F:64:53:3,"Boeing India Private Limited",MA-S,,,2025-07-11,"Plot No: 55-B,56,57,59  Hitech-Defence and Aerospace park, Aerospace Sector, Unachur Village, Yelahanka Taluk, Bangaloe North Bengaluru Karnataka IN 562149 ",IEEE
+8C:1F:64:42:D,"Jemac Sweden AB",MA-S,,,2025-07-15,"Trångsundsvägen 20A Kalmar  SE 39356",IEEE
 70:B3:D5:3D:9,"Aplex Technology Inc.",MA-S,,Media Player,2014-08-10,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
 70:B3:D5:E7:C,"Aplex Technology Inc.",MA-S,,Media Player,2014-11-16,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
 70:B3:D5:52:8,"Aplex Technology Inc.",MA-S,,Media Player,2016-02-21,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
 70:B3:D5:66:6,"Aplex Technology Inc.",MA-S,,Media Player,2016-07-31,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
 8C:1F:64:A4:5,"U -MEI-DAH INT'L ENTERPRISE CO.,LTD.",MA-S,,,2025-07-17,"11F., No. 365, Fude 3rd Rd., Xizhi Dist., New Taipei City 221011 , Taiwan (R.O.C.) New Taipei City  TW 221011 ",IEEE
 8C:1F:64:C3:1,"Ambarella Inc.",MA-S,,,2025-07-28,"Santa Clara office 3101 Jay Street Santa Clara CA US 95054",IEEE
+8C:1F:64:A9:D,"Aegex Technologies LLC Magyarországi Fióktelepe",MA-S,,,2025-08-01,"Tildy Zoltán utca Pécs Baranya HU 7632",IEEE
 8C:1F:64:6A:6,"Q (Cue), Inc.",MA-S,,,2025-08-01,"Abba Hillel Silver Rd 21 Ramat Gan  IL 5252213",IEEE
 8C:1F:64:1D:5,"Beijing Diwei Shuangxing Communication Technology Co., Ltd.",MA-S,,,2025-08-01,"3rd Floor, Building 19, Guanghua Pioneer Park, No. 18, Anningzhuang East Road, Beijing Haidian District CN 100085 ",IEEE
-8C:1F:64:A9:D,"Aegex Technologies LLC Magyarországi Fióktelepe",MA-S,,,2025-08-01,"Tildy Zoltán utca Pécs Baranya HU 7632",IEEE
 8C:1F:64:4F:2,"Automation Displays Inc.",MA-S,,,2025-08-12,"3533 White Ave Eau Claire WI US 54703",IEEE
 8C:1F:64:71:9,"delResearch, LLC",MA-S,,,2025-08-15,"128 Route 6A Sandwich MA US 02563",IEEE
 8C:1F:64:91:6,"Sept-S",MA-S,,,2025-08-20,"364  rue jean Monnet  Crolles   FR 38920",IEEE
@@ -50267,31 +50274,32 @@ B4:AB:F3:5,"Shenzhen Quanzhixin Information Technology Co.,Ltd",MA-M,,,2025-12-1
 8C:1F:64:BF:7,"Intellicon Private Limited",MA-S,,,2025-09-03,"Plot No. E-14,14/1,15,15/1,16,16/1/2,16/1/3, Sector - 26, GIDC Electronic Zone, Gandhinagar-382028, India Gandhinagar Gujarat IN 382028 ",IEEE
 8C:1F:64:29:A,"Power Electronics Espana, S.L.",MA-S,,,2025-09-08,"C/ Leonardo Da Vinci, 24-26  Paterna Valencia ES 46980 ",IEEE
 8C:1F:64:9A:7,"Nihon Bouhan Camera Inc",MA-S,,Camera,2025-09-05,"7F Daiichikosan Bldg ,3-14-10,Ginza Chuou-ku Tokyo JP 104-0061 ",IEEE
+8C:1F:64:0D:0,"Lumiplan-Duhamel",MA-S,,,2025-09-13,"215 rue Guynemer Le versoud  FR 38420",IEEE
 8C:1F:64:B8:0,"Private",MA-S,,,2025-09-08,"",IEEE
 8C:1F:64:30:5,"VivoKey Technologies Inc.",MA-S,,Phone,2025-09-17,"336 36th Street # 366 Bellingham WA US 98225",IEEE
-8C:1F:64:0D:0,"Lumiplan-Duhamel",MA-S,,,2025-09-13,"215 rue Guynemer Le versoud  FR 38420",IEEE
 8C:1F:64:34:8,"Breas Medical AB",MA-S,,Medical,2025-09-23,"Företagsvägen 1 Mölnlycke  SE SE-435 33",IEEE
 8C:1F:64:49:1,"Phospec Industries Inc.",MA-S,,,2025-09-26,"47 West Cedar Place SW Calgary Alberta CA T3H 5T9",IEEE
-8C:1F:64:29:C,"Thales Nederland BV",MA-S,,,2025-10-03,"Haaksbergerstraat 49 Hengelo Overijssel NL 7554PA",IEEE
 00:1B:C5:0C:6,"CyanConnode",MA-S,,,2013-11-10,"Suite 2, Ground Floor, The Jeffreys Building, Cowley Road Milton Cambridge GB CB4 0DS ",IEEE
+8C:1F:64:29:C,"Thales Nederland BV",MA-S,,,2025-10-03,"Haaksbergerstraat 49 Hengelo Overijssel NL 7554PA",IEEE
 8C:1F:64:0B:5,"SMC Gateway",MA-S,,,2025-10-18,"78 HIGH BEECHES BANSTEAD  GB SM7 1NW",IEEE
 8C:1F:64:9C:5,"Pacton Technologies Pty Ltd",MA-S,,,2025-10-30,"G03, 190  Reynolds Road Doncaster East Victoria AU 3109 ",IEEE
 8C:1F:64:3F:6,"ANTARA TECHNOLOGIES",MA-S,,,2025-10-31,"Sr.No. 250, F.NO.B34, BHAKTI SHAKTI, GOLANDE ESTATE, LINK ROAD, CHINCHWAD PUNE MAHARASHTRA IN 411033 ",IEEE
 8C:1F:64:B4:4,"Samkyung MS",MA-S,,,2025-11-13,"3rd Floor, 94 Sanbon-ro  Gunpo-si Gyeonggi-do KR 15847 ",IEEE
 8C:1F:64:F9:9,"Sysinno Technology Inc.",MA-S,,,2025-11-13,"17F-7, No.27, Guanxin Rd., East Dist. Hsinchu  TW 300 ",IEEE
-8C:1F:64:84:0,"InfoMac Sp. z o.o. Sp.k.",MA-S,,,2025-11-24,"UL. WOJSKA POLSKIEGO 6 Szczecinek zachodniopomorskie PL 78-400",IEEE
-8C:1F:64:B3:1,"RSC",MA-S,,,2025-11-25,"36 27th Street, Umm Suqeim 3 Dubai Dubai AE 00000 ",IEEE
 8C:1F:64:1A:E,"Bounce Imaging",MA-S,,,2025-11-18,"247 Cayuga Rd., Suite 15e Cheektowaga NY US 14225 ",IEEE
+8C:1F:64:84:0,"InfoMac Sp. z o.o. Sp.k.",MA-S,,,2025-11-24,"UL. WOJSKA POLSKIEGO 6 Szczecinek zachodniopomorskie PL 78-400",IEEE
 8C:1F:64:1E:A,"Asteelflash Design Solutions Hamburg GmbH",MA-S,,,2025-11-26,"Meiendorfer Straße 205c Hamburg  DE 22145",IEEE
-8C:1F:64:C3:4,"Chengdu Xinyuandi Technology Co., Ltd.",MA-S,,,2025-11-28,"No. 7, Tianxianqiao North Road, Jinjiang District, Chengdu, Sichuan Province, China Chengdu  CN 610021 ",IEEE
+8C:1F:64:B3:1,"RSC",MA-S,,,2025-11-25,"36 27th Street, Umm Suqeim 3 Dubai Dubai AE 00000 ",IEEE
 70:B3:D5:0C:D,"AML Oceanographic",MA-S,,,2015-01-18,"121 ILSLEY AVE UNIT 112 DARTMOUTH NS CA  B3B 1S4",IEEE
-8C:1F:64:A0:C,"Produkcija studio C.P.G d.o.o.",MA-S,,,2025-12-03,"Svetice 23 Zagreb Zagreb HR 10000",IEEE
+8C:1F:64:C3:4,"Chengdu Xinyuandi Technology Co., Ltd.",MA-S,,,2025-11-28,"No. 7, Tianxianqiao North Road, Jinjiang District, Chengdu, Sichuan Province, China Chengdu  CN 610021 ",IEEE
 8C:1F:64:83:5,"ADETEC SAS",MA-S,,,2025-12-02,"596 avenue Antoine Laurent Lavoisier ZA Laprade Saint Germain Laprade  FR 43700",IEEE
 8C:1F:64:86:1,"AvioNova (Chengdu) Technology Company Limited",MA-S,,,2025-12-09,"Room 705, 7th Floor, Unit 1, Building 1, Intellectual Property Financial Tower, No. 20 Jitai Road, Hi-Tech Zone Chengdu  SiChuan CN 610000 ",IEEE
+8C:1F:64:A0:C,"Produkcija studio C.P.G d.o.o.",MA-S,,,2025-12-03,"Svetice 23 Zagreb Zagreb HR 10000",IEEE
 8C:1F:64:A0:9,"Raycon",MA-S,,,2025-12-17,"1115 Broadway, Suite 12 New York NY US 10010 ",IEEE
 8C:1F:64:E9:D,"Zhuhai Lonl electric Co., Ltd.",MA-S,,,2025-12-22,"2nd floor, building B3, nanfang software park, xiangzhou district zhuhai Guangdong CN 519000 ",IEEE
 8C:1F:64:7F:E,"Shenzhen Konvison Technology Co.,Ltd.",MA-S,,,2025-12-22,"5th Floor, Building No. 1,  Honghui Industrial Zone, Liuxian 3rd Road, Bao'an District Shenzhen Guangdong CN 518000 ",IEEE
 8C:1F:64:EB:4,"1Finity Inc.",MA-S,,,2025-12-24,"4-1-1 Kamikodanaka, Nakahara-ku Kawasaki-shi Kanagawa JP 211-8588 ",IEEE
+8C:1F:64:BD:0,"Mesa Labs, Inc.",MA-S,,,2025-12-26,"12100 West 6th Ave. Lakewood CO US 80228",IEEE
 8C:1F:64:D6:3,"Mobileye",MA-S,,,2023-07-20,"13 Hartom st. Jerusalem  IL 91450",IEEE
 8C:1F:64:3C:8,"BTG Instruments AB",MA-S,,,2023-07-06,"Industrigatan 1-3 Saffle Varmland SE 66132",IEEE
 70:B3:D5:90:E,"Maytronics Ltd.",MA-S,,,2018-01-14,"Kibbutz Yizrael Kibbutz Yizrael  IL 1935000",IEEE
@@ -51574,26 +51582,26 @@ B4:AB:F3:5,"Shenzhen Quanzhixin Information Technology Co.,Ltd",MA-M,,,2025-12-1
 8C:1F:64:1D:4,"Integer.pl S.A.",MA-S,,,2025-05-10,"Wielicka 28 Krakow  PL 30-552",IEEE
 8C:1F:64:57:E,"Guoqing (shangdong) Information Technology Co.,Ltd",MA-S,,,2025-05-22,"Floor 12, Building C, Big Data Industrial Base, High-Tech Zone  Jinan Shandong CN 250101 ",IEEE
 8C:1F:64:C7:5,"Abbott Diagnostics Technologies AS",MA-S,,Industrial,2025-05-23,"P. O.  Box 6863 Rodeløkka Oslo Oslo NO 0504",IEEE
-8C:1F:64:41:5,"OnAsset Intelligence",MA-S,,,2025-05-22,"8407 Sterling Street Irving TX US 75063",IEEE
+8C:1F:64:68:E,"Oriental Electronics, Inc.",MA-S,,,2025-05-29,"2-4-1 Tanabe-Chuo Kyo-Tanabe Kyoto JP 610-0334",IEEE
 8C:1F:64:C1:9,"OOO Mig Trading",MA-S,,,2025-05-24,"B-r Kronshtadtsky, 7a Moscow  RU 125212 ",IEEE
 8C:1F:64:7C:4,"MB connect line GmbH",MA-S,,,2025-05-29,"Winnettener Strasse 6 Dinkelsbuehl Bavaria DE 91550",IEEE
-8C:1F:64:68:E,"Oriental Electronics, Inc.",MA-S,,,2025-05-29,"2-4-1 Tanabe-Chuo Kyo-Tanabe Kyoto JP 610-0334",IEEE
-8C:1F:64:C2:2,"Pulcro.io LLC",MA-S,,,2025-05-29,"551 S IH 35, Ste 300 Round Rock TX US 78664 ",IEEE
+8C:1F:64:41:5,"OnAsset Intelligence",MA-S,,,2025-05-22,"8407 Sterling Street Irving TX US 75063",IEEE
 8C:1F:64:0C:E,"Digitella Inc.",MA-S,,,2025-06-05,"RM1314, IS Biz Tower A, 25, Deokcheon-ro 152beon-gil, Manan-gu Anyang-si Gyeonggi-do KR 14084 ",IEEE
+8C:1F:64:C2:2,"Pulcro.io LLC",MA-S,,,2025-05-29,"551 S IH 35, Ste 300 Round Rock TX US 78664 ",IEEE
 8C:1F:64:6C:A,"Melissa Climate Jsc",MA-S,,,2025-06-14,"Gen. Gurko 4 Street Sofia  BG 1000",IEEE
-8C:1F:64:B2:D,"wonder meditec",MA-S,,,2025-06-19,"2F, 12-11, Seonjam-ro, Seongbuk-gu Seoul, Korea  KR 02836 ",IEEE
 8C:1F:64:8F:0,"IGL",MA-S,,,2025-06-20,"1, Allée des Chevreuils, Lissieu  FR 69380 ",IEEE
-8C:1F:64:F4:A,"In-lite Design BV",MA-S,,,2025-06-26,"Stephensonweg 18 Gorinchem Zuid-Holland NL 4207 HB",IEEE
+8C:1F:64:B2:D,"wonder meditec",MA-S,,,2025-06-19,"2F, 12-11, Seonjam-ro, Seongbuk-gu Seoul, Korea  KR 02836 ",IEEE
 70:B3:D5:1A:F,"Teenage Engineering AB",MA-S,,Smart Home,2014-10-19,"Textilgatan 31 Stockholm n/a SE 12030",IEEE
 8C:1F:64:14:B,"Potter Electric Signal Co. LLC",MA-S,,,2022-06-16,"1609 Park 370 Place Hazelwood, MO  US 63042 ",IEEE
 8C:1F:64:7A:5,"Potter Electric Signal Co. LLC",MA-S,,,2024-07-10,"5757 Phantom Drive Hazelwood MO US 63042",IEEE
 8C:1F:64:D6:4,"Potter Electric Signal Co. LLC",MA-S,,,2025-01-03,"5757 Phantom Drive Hazelwood MO US 63042",IEEE
+8C:1F:64:F4:A,"In-lite Design BV",MA-S,,,2025-06-26,"Stephensonweg 18 Gorinchem Zuid-Holland NL 4207 HB",IEEE
 8C:1F:64:27:5,"IDA North America Inc.",MA-S,,,2025-07-03,"16 16th Street S Fargo ND US 58103",IEEE
 70:B3:D5:8E:4,"Aplex Technology Inc.",MA-S,,Media Player,2016-03-20,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
-8C:1F:64:05:7,"Shenzhen Broadradio RFID Technology Co., Ltd",MA-S,,,2025-07-14,"B222, 2nd Floor, Building B, Fuhai Technology Industrial Park shenzhen guangdong CN 5178000 ",IEEE
 70:B3:D5:FF:3,"Aplex Technology Inc.",MA-S,,Media Player,2014-06-22,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
-8C:1F:64:57:5,"Yu Heng Electric CO. TD",MA-S,,,2021-05-16,"No 8 , Gongye 2nd Rd., Renwu Industry Park Kaohsiung Kaohsiung City TW 814 ",IEEE
 70:B3:D5:65:C,"Aplex Technology Inc.",MA-S,,Media Player,2015-02-22,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
+8C:1F:64:05:7,"Shenzhen Broadradio RFID Technology Co., Ltd",MA-S,,,2025-07-14,"B222, 2nd Floor, Building B, Fuhai Technology Industrial Park shenzhen guangdong CN 5178000 ",IEEE
+8C:1F:64:57:5,"Yu Heng Electric CO. TD",MA-S,,,2021-05-16,"No 8 , Gongye 2nd Rd., Renwu Industry Park Kaohsiung Kaohsiung City TW 814 ",IEEE
 8C:1F:64:CD:A,"SPX Flow Technology BV",MA-S,,,2025-07-18,"Munnikenheiweg 41 Etten-Leur Noord-Braband NL 4879NE",IEEE
 70:B3:D5:45:6,"Technological Application And Production One Member Liability Company (Tecapro Company)",MA-S,,,2019-03-27,"18A Cong Hoa street Ho Chi Minh city Ho Chi Minh city VN 700000",IEEE
 8C:1F:64:48:C,"Electronic Equipment Company Pvt. Ltd.",MA-S,,,2025-08-05,"146/2, Old China Bazar Street, Kolkata West Bengal IN 700001 ",IEEE
@@ -51619,27 +51627,27 @@ B4:AB:F3:5,"Shenzhen Quanzhixin Information Technology Co.,Ltd",MA-M,,,2025-12-1
 8C:1F:64:29:0,"UBIQ TECHNOLOGIES INTERNATIONAL LTD",MA-S,,,2025-10-25,"ROOM C, 14/F, CENTRO COMERCIAL DO GRUPO BRILHANTISMO, NO.181, ALAMEDA DR. CARLOS D'ASSUMPCAO MACAU  MO Macau ",IEEE
 8C:1F:64:0C:1,"Opal Camera Inc.",MA-S,,Camera,2025-10-24,"150 POST STREET, SUITE 700 SAN FRANCISCO CA US 94108 ",IEEE
 70:B3:D5:E2:D,"BAE Systems",MA-S,,,2019-02-01,"170 Waterside House Guildford Surrey GB GU2 7RQ",IEEE
-8C:1F:64:4B:3,"XYZ Digital Private Limited",MA-S,,,2025-10-28,"KH NO 1126 GROUND FLOOR STREET NO 17 VILLAGE RITHALA LANDMARK HONDA SHOW ROOM, North Delhi Rohini Delhi IN 110085 ",IEEE
 8C:1F:64:E3:7,"RADA Electronics Industries Ltd.",MA-S,,,2025-10-29,"7 Gibory Israel St. Netanya  IL 42504",IEEE
+8C:1F:64:4B:3,"XYZ Digital Private Limited",MA-S,,,2025-10-28,"KH NO 1126 GROUND FLOOR STREET NO 17 VILLAGE RITHALA LANDMARK HONDA SHOW ROOM, North Delhi Rohini Delhi IN 110085 ",IEEE
 8C:1F:64:75:B,"Meiji Electric Industry",MA-S,,,2025-10-31,"48-1 Itabari , Yamayashiki-cho Chiryu AICHI JP 472-0022 ",IEEE
 8C:1F:64:D4:8,"Private",MA-S,,,2025-11-04,"",IEEE
-8C:1F:64:7C:D,"Fugro Technology B.V.",MA-S,,,2025-03-27,"Prismastraat 3 Nootdorp  NL 2631RT",IEEE
 8C:1F:64:A7:4,"Hiwin Mikrosystem Corp.",MA-S,,,2025-11-04,"NO 6 JINGKE CENTRAL RD  TAICHUNG CITY TAIWAN 40841 TAICHUNG  TW 40841",IEEE
-8C:1F:64:DD:D,"Irmos Technologies AG",MA-S,,,2025-11-06,"Technoparkstrasse 1 Zürich  CH 8005",IEEE
 8C:1F:64:81:E,"37130",MA-S,,,2025-11-04,"Gaildorfer Strasse 6 Backnang  DE 71540",IEEE
-8C:1F:64:60:F,"SAEL SRL",MA-S,,,2025-11-18,"Via Dei Genieri, 31 Torri di Quartesolo Vicenza IT 36040 ",IEEE
+8C:1F:64:7C:D,"Fugro Technology B.V.",MA-S,,,2025-03-27,"Prismastraat 3 Nootdorp  NL 2631RT",IEEE
+8C:1F:64:DD:D,"Irmos Technologies AG",MA-S,,,2025-11-06,"Technoparkstrasse 1 Zürich  CH 8005",IEEE
 8C:1F:64:3D:6,"Kyowakiden Industry Co.,Ltd.",MA-S,,,2025-11-13,"10-2 Kawaguchi-machi Nagasaki-shi Nagasaki JP 852-8108",IEEE
 8C:1F:64:98:3,"Baker Hughes EMEA",MA-S,,,2025-11-13,"Sensing House, Shannon Free Zone East Shannon Co. Clare IE V14 V99 ",IEEE
+8C:1F:64:60:F,"SAEL SRL",MA-S,,,2025-11-18,"Via Dei Genieri, 31 Torri di Quartesolo Vicenza IT 36040 ",IEEE
 8C:1F:64:0F:D,"CEI Ptd Ltd",MA-S,,,2025-11-17,"2 Ang Mo Kio Ave 12 Singapore  SG 569707",IEEE
 8C:1F:64:45:5,"Weigl GmbH & Co KG",MA-S,,,2025-11-25,"Weingartenstrasse 14/1/9-11 Ottensheim Upper Austria AT 4100",IEEE
 70:B3:D5:01:D,"Weigl GmbH & Co KG",MA-S,,,2014-04-20,"Limberg 3 Gramastetten Oberoesterreich AT 4201",IEEE
-8C:1F:64:CC:8,"Sicon srl",MA-S,,,2025-12-03,"Via Sila 1/3 Isola Vicentina Vicenza IT 36033",IEEE
 8C:1F:64:A1:D,"MYIR Electronics Limited",MA-S,,,2025-12-02,"Room 04, 6th Floor, Building No.2, Fada Road, Yunli Smart Park, Bantian, Longgang District, Shenzhen, Guangdong, China Shenzhen Guangdong CN 518129 ",IEEE
+8C:1F:64:CC:8,"Sicon srl",MA-S,,,2025-12-03,"Via Sila 1/3 Isola Vicentina Vicenza IT 36033",IEEE
 8C:1F:64:98:8,"Nortek(QingDao) Measuring Equipment Co., Ltd",MA-S,,Smart Home,2025-12-04,"18A2, Yingdelong Buliding,No.15 Donghaixi Rd, Qingdao P.R.China QingDao ShanDong CN 266000 ",IEEE
 8C:1F:64:4F:5,"BSTsecurity",MA-S,,,2025-12-09,"203- 970 Mnt de Liesse Saint-Laurent Quebec CA H4T 1W7",IEEE
+8C:1F:64:49:0,"SAMSON CO.,LTD.",MA-S,,,2025-12-15,"3-4-15 YAHATA-CHO Kanonji-City Kagawa JP 768-8602",IEEE
 8C:1F:64:C2:6,"IRONWOOD ELECTRONICS",MA-S,,,2025-12-12,"1335 Eagandale Court Eagan MN US 55121",IEEE
 8C:1F:64:A7:2,"First Design System Inc.",MA-S,,,2025-12-17,"Tachibana Shinjuku Bldg. 3F, 3-2-26 Nishi-Shinjuku Tokyo Shinjuku-ku JP 160-0023 ",IEEE
-8C:1F:64:49:0,"SAMSON CO.,LTD.",MA-S,,,2025-12-15,"3-4-15 YAHATA-CHO Kanonji-City Kagawa JP 768-8602",IEEE
 8C:1F:64:1B:A,"Innovative Signal Analysis",MA-S,,,2025-12-19,"3301 E Renner Rd, Ste 200 Richardson TX US 75082 ",IEEE
 8C:1F:64:64:F,"INVIXIUM ACCESS INC",MA-S,,,2025-12-22,"111 Gordon Baker Road, Suite #300 Toronto Ontario CA M2H 3R1 ",IEEE
 40:D8:55:0D:7,"Avant Technologies",IAB,,,2013-04-15,"Road 156 Caguas West Ind. Park Caguas  PR 00726",IEEE
@@ -53403,10 +53411,10 @@ B4:AB:F3:5,"Shenzhen Quanzhixin Information Technology Co.,Ltd",MA-M,,,2025-12-1
 00:50:C2:30:E,"Leviton Manufacturing Co., Inc",IAB,,Smart Home,2008-07-30,"10385 SW Avery St Tualatin OR US 97062",IEEE
 00:50:C2:81:6,"Q-Free America, Inc.",IAB,,,2008-07-30,"1420 Kristina Way, Suite #102 Chesapeake VA US 23320 ",IEEE
 00:50:C2:21:2,"4Links Limited",IAB,,,2008-07-30,"12 Shenley Pavilions, Chalkdell Drive, Shenley Wood, Milton Keynes Buckinghamshire GB MK5 6LB ",IEEE
+00:50:C2:DA:B,"Aplex Technology Inc.",IAB,,Media Player,2011-01-23,"15F-1, No.186, Jian Yi Road Zhonghe District New Taipei City 235 TW  - ",IEEE
 40:D8:55:00:C,"Aplex Technology Inc.",IAB,,Media Player,2012-09-23,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
 00:50:C2:E6:A,"Aplex Technology Inc.",IAB,,Media Player,2011-08-07,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
 00:50:C2:E0:0,"Aplex Technology Inc.",IAB,,Media Player,2011-04-17,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
-00:50:C2:DA:B,"Aplex Technology Inc.",IAB,,Media Player,2011-01-23,"15F-1, No.186, Jian Yi Road Zhonghe District New Taipei City 235 TW  - ",IEEE
 00:50:C2:7F:9,"Karl DUNGS GmbH & Co. KG",IAB,,,2008-07-30,"Karl-Dungs-Platz 1 Urbach BW DE 73660",IEEE
 00:50:C2:3D:C,"3D perception AS",IAB,,,2008-07-30,"Nye Vakas vei 14 Hvalstad  NO 1395",IEEE
 00:50:C2:BE:5,"RF Code",IAB,,,2010-01-24,"9229 Waterford Centre Blvd #500 Austin TX US 78758",IEEE
@@ -54364,8 +54372,8 @@ B4:AB:F3:5,"Shenzhen Quanzhixin Information Technology Co.,Ltd",MA-M,,,2025-12-1
 00:50:C2:7C:A,"CEDAR Audio Ltd",IAB,,Automotive,2008-07-30,"20 Home End Cambridge  GB CB21 5BS",IEEE
 00:50:C2:6C:4,"REXXON GmbH",IAB,,,2008-07-30,"Mads-Clausen-Str. 7 Flensburg Schleswig-Holstein DE 24939  ",IEEE
 40:D8:55:11:0,"Aplex Technology Inc.",IAB,,Media Player,2013-06-02,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
-00:50:C2:B4:9,"Aplex Technology Inc.",IAB,,Media Player,2009-09-20,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
 40:D8:55:18:A,"Aplex Technology Inc.",IAB,,Media Player,2013-10-06,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
+00:50:C2:B4:9,"Aplex Technology Inc.",IAB,,Media Player,2009-09-20,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
 00:50:C2:16:E,"Groupe Carrus",IAB,,,2008-07-30,"56, Avenue Raspail Saint Maur  FR  ",IEEE
 00:50:C2:B5:B,"Timberline Manufacturing",IAB,,Smart Home,2009-10-11,"1029 Blairs Ferry Rd Marion IA US 52302",IEEE
 40:D8:55:19:4,"RF Code",IAB,,,2013-10-13,"9229 Waterford Centre Blvd #500 Austin TX US 78758",IEEE
@@ -55239,8 +55247,8 @@ B4:AB:F3:5,"Shenzhen Quanzhixin Information Technology Co.,Ltd",MA-M,,,2025-12-1
 40:D8:55:1C:B,"MG s.r.l.",IAB,,,2013-12-08,"via Monte Bianco, 1 SOlbiate Olona VA IT 21058 ",IEEE
 00:50:C2:DB:A,"Motor Protection Electronics",IAB,,,2011-02-06,"2464 Vulcan Road Apopka Florida US 32703",IEEE
 40:D8:55:0B:C,"Aplex Technology Inc.",IAB,,Media Player,2013-03-17,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
-00:50:C2:F0:8,"Aplex Technology Inc.",IAB,,Media Player,2011-12-25,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
 40:D8:55:06:0,"Aplex Technology Inc.",IAB,,Media Player,2012-12-05,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
+00:50:C2:F0:8,"Aplex Technology Inc.",IAB,,Media Player,2011-12-25,"15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",IEEE
 40:D8:55:0E:F,"GeneSys Elektronik GmbH",IAB,,VoIP,2013-05-20,"Maria-und-Georg-Dietrich-Str. 6 Offenburg  DE 77652",IEEE
 00:50:C2:18:7,"CyanConnode",IAB,,,2008-07-30,"Suite 2, Ground Floor, The Jeffreys Building, Cowley Road Milton Cambridge GB CB4 0DS ",IEEE
 00:50:C2:1A:6,"RF Code",IAB,,,2008-07-30,"9229 Waterford Centre Blvd #500 Austin TX US 78758",IEEE

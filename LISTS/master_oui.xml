@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- OUI Master Database -->
-<!-- Generated: 2025-12-25T21:37:40.321Z -->
-<!-- Total Entries: 86098 -->
+<!-- Generated: 2025-12-28T11:41:16.734Z -->
+<!-- Total Entries: 86106 -->
 <oui_database>
   <entry>
     <oui>28:6F:B9</oui>
@@ -62150,6 +62150,13 @@
     <manufacturer>TP-Link Systems Inc.</manufacturer>
     <registry>MA-L</registry>
     <registered_date>2025-12-24</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>48:76:96</oui>
+    <manufacturer>Huaan Zhongyun Co., Ltd.</manufacturer>
+    <registry>MA-L</registry>
+    <registered_date>2025-12-26</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -247070,6 +247077,20 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>08:02:99</oui>
+    <manufacturer>HC Corporation</manufacturer>
+    <registry>MA-L</registry>
+    <registered_date>2025-12-26</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>80:77:86</oui>
+    <manufacturer>IEEE Registration Authority</manufacturer>
+    <registry>MA-L</registry>
+    <registered_date>2025-12-27</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>C8:5C:E2</oui>
     <manufacturer>IEEE Registration Authority</manufacturer>
     <registry>MA-L</registry>
@@ -308575,6 +308596,20 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>64:D4:F0</oui>
+    <manufacturer>NETVUE，INC.</manufacturer>
+    <registry>MA-L</registry>
+    <registered_date>2025-12-26</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>14:AE:E0</oui>
+    <manufacturer>ETHERNEXION NETWORKS PTE. LTD.</manufacturer>
+    <registry>MA-L</registry>
+    <registered_date>2025-12-26</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>C8:5C:E2:7</oui>
     <manufacturer>SYNERGY SYSTEMS AND SOLUTIONS</manufacturer>
     <registry>MA-M</registry>
@@ -317420,6 +317455,13 @@
     <manufacturer>SHENZHEN DAERXIN TECHNOLOGY CO.,LTD</manufacturer>
     <registry>MA-M</registry>
     <registered_date>2025-12-24</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>80:77:86:2</oui>
+    <manufacturer>Wintec Co., Ltd</manufacturer>
+    <registry>MA-M</registry>
+    <registered_date>2025-12-26</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -360991,13 +361033,6 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:FF:B</oui>
-    <manufacturer>Taicang T&amp;W Electronics</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-06-04</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:A5:D</oui>
     <manufacturer>Shenzhen zhushida Technology lnformation Co.,Ltd</manufacturer>
     <registry>MA-S</registry>
@@ -361012,10 +361047,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:20:A</oui>
-    <manufacturer>Oriux</manufacturer>
+    <oui>8C:1F:64:FF:B</oui>
+    <manufacturer>Taicang T&amp;W Electronics</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-06-13</registered_date>
+    <registered_date>2025-06-04</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -361026,6 +361061,13 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:20:A</oui>
+    <manufacturer>Oriux</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-06-13</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:85:A</oui>
     <manufacturer>ENBIK Technology Co., Ltd</manufacturer>
     <registry>MA-S</registry>
@@ -361033,10 +361075,24 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:62:7</oui>
+    <manufacturer>ibg Prüfcomputer GmbH</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-06-24</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:DC:4</oui>
     <manufacturer>Amazon Robotics MTAC Matrix NPI</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-06-26</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:31:6</oui>
+    <manufacturer>Potter Electric Signal Co. LLC</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2022-03-29</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -361051,20 +361107,6 @@
     <manufacturer>S.E.I. CO.,LTD.</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-06-28</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:62:7</oui>
-    <manufacturer>ibg Prüfcomputer GmbH</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-06-24</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:31:6</oui>
-    <manufacturer>Potter Electric Signal Co. LLC</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2022-03-29</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -361096,20 +361138,6 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>70:B3:D5:9B:1</oui>
-    <manufacturer>Aplex Technology Inc.</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2016-07-03</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>70:B3:D5:F0:0</oui>
-    <manufacturer>Aplex Technology Inc.</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2015-05-17</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>70:B3:D5:98:6</oui>
     <manufacturer>Aplex Technology Inc.</manufacturer>
     <registry>MA-S</registry>
@@ -361124,10 +361152,24 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>70:B3:D5:F0:0</oui>
+    <manufacturer>Aplex Technology Inc.</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2015-05-17</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>70:B3:D5:2E:E</oui>
     <manufacturer>Aplex Technology Inc.</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2015-03-29</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>70:B3:D5:9B:1</oui>
+    <manufacturer>Aplex Technology Inc.</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2016-07-03</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -361159,13 +361201,6 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:F2:0</oui>
-    <manufacturer>Thermaco Incorporated</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-08-12</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:8D:B</oui>
     <manufacturer>Taesung Media</manufacturer>
     <registry>MA-S</registry>
@@ -361173,10 +361208,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:02:3</oui>
-    <manufacturer>Omnilink Tecnologia S/A</manufacturer>
+    <oui>8C:1F:64:F2:0</oui>
+    <manufacturer>Thermaco Incorporated</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-08-22</registered_date>
+    <registered_date>2025-08-12</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -361187,10 +361222,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:F8:0</oui>
-    <manufacturer>Vinfast Trading and Production JSC</manufacturer>
+    <oui>8C:1F:64:02:3</oui>
+    <manufacturer>Omnilink Tecnologia S/A</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-08-28</registered_date>
+    <registered_date>2025-08-22</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -361201,17 +361236,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:1F:A</oui>
-    <manufacturer>YDIIT Co., Ltd.</manufacturer>
+    <oui>8C:1F:64:F8:0</oui>
+    <manufacturer>Vinfast Trading and Production JSC</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-08-28</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:68:9</oui>
-    <manufacturer>AUREKA SMART LIVING W.L.L</manufacturer>
+    <oui>8C:1F:64:1F:A</oui>
+    <manufacturer>YDIIT Co., Ltd.</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-09-03</registered_date>
+    <registered_date>2025-08-28</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -361229,10 +361264,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:17:A</oui>
-    <manufacturer>Sichuan ZhikongLingxin Technology Co., Ltd.</manufacturer>
+    <oui>8C:1F:64:68:9</oui>
+    <manufacturer>AUREKA SMART LIVING W.L.L</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-09-10</registered_date>
+    <registered_date>2025-09-03</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -361250,10 +361285,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:34:A</oui>
-    <manufacturer>Raspberry Pi (Trading) Ltd</manufacturer>
+    <oui>8C:1F:64:17:A</oui>
+    <manufacturer>Sichuan ZhikongLingxin Technology Co., Ltd.</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-09-16</registered_date>
+    <registered_date>2025-09-10</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -361261,6 +361296,13 @@
     <manufacturer>WHITEBOX TECHNOLOGY HONG KONG LTD</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-09-11</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:34:A</oui>
+    <manufacturer>Raspberry Pi (Trading) Ltd</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-09-16</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -361285,17 +361327,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:9D:1</oui>
-    <manufacturer>Televic Rail GmbH</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-10-11</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:8C:8</oui>
     <manufacturer>Potter Electric Signal Co. LLC</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-10-07</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:9D:1</oui>
+    <manufacturer>Televic Rail GmbH</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-10-11</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -361306,17 +361348,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:96:F</oui>
-    <manufacturer>VORTIX NETWORKS</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-10-30</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:78:3</oui>
     <manufacturer>VMA GmbH</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-10-28</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:96:F</oui>
+    <manufacturer>VORTIX NETWORKS</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-10-30</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -361348,10 +361390,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:2D:6</oui>
-    <manufacturer>TECHTUIT CO.,LTD.</manufacturer>
+    <oui>8C:1F:64:7F:6</oui>
+    <manufacturer>Abbott Diagnostics Technologies AS</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-11-15</registered_date>
+    <registered_date>2025-11-20</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -361362,17 +361404,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:7F:6</oui>
-    <manufacturer>Abbott Diagnostics Technologies AS</manufacturer>
+    <oui>8C:1F:64:2D:6</oui>
+    <manufacturer>TECHTUIT CO.,LTD.</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-11-20</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:3C:7</oui>
-    <manufacturer>RESMED PTY LTD</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-11-24</registered_date>
+    <registered_date>2025-11-15</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -361380,6 +361415,13 @@
     <manufacturer>Zengar Institute Inc</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-11-21</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:3C:7</oui>
+    <manufacturer>RESMED PTY LTD</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-11-24</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -361397,6 +361439,13 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:73:4</oui>
+    <manufacturer>ZKTECO EUROPE</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-12-17</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:18:A</oui>
     <manufacturer>Network Rail</manufacturer>
     <registry>MA-S</registry>
@@ -361406,13 +361455,6 @@
   <entry>
     <oui>8C:1F:64:8F:7</oui>
     <manufacturer>BORMANN EDV und Zubehoer</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-12-17</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:73:4</oui>
-    <manufacturer>ZKTECO EUROPE</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-12-17</registered_date>
     <sources>IEEE</sources>
@@ -370483,17 +370525,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:E0:5</oui>
-    <manufacturer>Mitsubishi Electric System &amp; Service Co., Ltd.</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-05-23</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:88:8</oui>
     <manufacturer>NARI TECH Co., Ltd</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-03-06</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:E0:5</oui>
+    <manufacturer>Mitsubishi Electric System &amp; Service Co., Ltd.</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-05-23</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -370525,17 +370567,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:D9:5</oui>
-    <manufacturer>TECZZ LLC</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-06-20</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:F8:C</oui>
     <manufacturer>BK LAB</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-06-14</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:D9:5</oui>
+    <manufacturer>TECZZ LLC</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-06-20</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -370546,17 +370588,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:8F:E</oui>
-    <manufacturer>Potter Electric Signal Co. LLC</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2024-08-09</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:44:2</oui>
     <manufacturer>Potter Electric Signal Co. LLC</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2024-05-21</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:8F:E</oui>
+    <manufacturer>Potter Electric Signal Co. LLC</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2024-08-09</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -370588,17 +370630,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:1A:8</oui>
-    <manufacturer>Private</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-07-03</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:19:9</oui>
     <manufacturer>Shenzhen Arctec Innovation Technology Co.,Ltd</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-07-08</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:1A:8</oui>
+    <manufacturer>Private</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-07-03</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -370721,10 +370763,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:70:A</oui>
-    <manufacturer>YUYAMA MFG Co.,Ltd</manufacturer>
+    <oui>8C:1F:64:7C:1</oui>
+    <manufacturer>Rail Telematics Corp</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-08-26</registered_date>
+    <registered_date>2025-08-28</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -370735,10 +370777,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:7C:1</oui>
-    <manufacturer>Rail Telematics Corp</manufacturer>
+    <oui>8C:1F:64:70:A</oui>
+    <manufacturer>YUYAMA MFG Co.,Ltd</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-08-28</registered_date>
+    <registered_date>2025-08-26</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -370784,6 +370826,13 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:DF:F</oui>
+    <manufacturer>VINGLOOP TECHNOLOGY LTD</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-09-11</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:C4:6</oui>
     <manufacturer>Inex Technologies</manufacturer>
     <registry>MA-S</registry>
@@ -370795,13 +370844,6 @@
     <manufacturer>ReCar LLC DBA Slate Auto</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-09-15</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:DF:F</oui>
-    <manufacturer>VINGLOOP TECHNOLOGY LTD</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-09-11</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -370833,17 +370875,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:E2:7</oui>
-    <manufacturer>Eurotronic Technology GmbH</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-09-22</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:23:3</oui>
     <manufacturer>TCL OPERATIONS POLSKA SP. Z O.O.</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-09-23</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:E2:7</oui>
+    <manufacturer>Eurotronic Technology GmbH</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-09-22</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -370889,13 +370931,6 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:A9:5</oui>
-    <manufacturer>Sentek Pty Ltd</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-10-28</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:F4:8</oui>
     <manufacturer>FIBERNET LTD</manufacturer>
     <registry>MA-S</registry>
@@ -370907,6 +370942,13 @@
     <manufacturer>Carestream Healthcare International Company Limited</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-10-23</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:A9:5</oui>
+    <manufacturer>Sentek Pty Ltd</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-10-28</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -370973,6 +371015,13 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:D5:5</oui>
+    <manufacturer>Fairwinds Technologies</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-11-22</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:E9:1</oui>
     <manufacturer>RADIC Technologies, Inc.</manufacturer>
     <registry>MA-S</registry>
@@ -370980,17 +371029,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:02:A</oui>
-    <manufacturer>DEUTA Werke GmbH</manufacturer>
+    <oui>8C:1F:64:9A:D</oui>
+    <manufacturer>Potter Electric Signal Co. LLC</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-11-26</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:D5:5</oui>
-    <manufacturer>Fairwinds Technologies</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-11-22</registered_date>
+    <registered_date>2025-12-03</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -371001,10 +371043,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:9A:D</oui>
-    <manufacturer>Potter Electric Signal Co. LLC</manufacturer>
+    <oui>8C:1F:64:02:A</oui>
+    <manufacturer>DEUTA Werke GmbH</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-12-03</registered_date>
+    <registered_date>2025-11-26</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -371022,6 +371064,13 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:E5:0</oui>
+    <manufacturer>INVENTIA Sp. z o.o.</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-12-15</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:3D:F</oui>
     <manufacturer>LimeSoft Co., Ltd.</manufacturer>
     <registry>MA-S</registry>
@@ -371033,13 +371082,6 @@
     <manufacturer>Gogo BA</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-08-20</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:E5:0</oui>
-    <manufacturer>INVENTIA Sp. z o.o.</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-12-15</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -380080,13 +380122,6 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:7D:0</oui>
-    <manufacturer>Tecsys do Brasil Industrial Ltda</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-06-11</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:59:5</oui>
     <manufacturer>Inspinia Technology s.r.o.</manufacturer>
     <registry>MA-S</registry>
@@ -380101,24 +380136,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:37:D</oui>
-    <manufacturer>Season Electronics Ltd</manufacturer>
+    <oui>8C:1F:64:7D:0</oui>
+    <manufacturer>Tecsys do Brasil Industrial Ltda</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-06-11</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:5E:D</oui>
-    <manufacturer>DEUTA Werke GmbH</manufacturer>
+    <oui>8C:1F:64:37:D</oui>
+    <manufacturer>Season Electronics Ltd</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-06-14</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:1F:9</oui>
-    <manufacturer>TelecomWadi</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-06-19</registered_date>
+    <registered_date>2025-06-11</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -380129,6 +380157,13 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:1F:9</oui>
+    <manufacturer>TelecomWadi</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-06-19</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:06:3</oui>
     <manufacturer>Efftronics Systems (P) Ltd</manufacturer>
     <registry>MA-S</registry>
@@ -380136,17 +380171,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:F6:9</oui>
-    <manufacturer>SUS Corporation</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-06-20</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:96:B</oui>
     <manufacturer>Vantageo Private Limited</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-06-18</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:5E:D</oui>
+    <manufacturer>DEUTA Werke GmbH</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-06-14</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -380171,17 +380206,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:96:5</oui>
-    <manufacturer>Potter Electric Signal Co. LLC</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-02-13</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:3E:B</oui>
     <manufacturer>Samwell International Inc</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-06-24</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:96:5</oui>
+    <manufacturer>Potter Electric Signal Co. LLC</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-02-13</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -380199,17 +380234,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:F6:9</oui>
+    <manufacturer>SUS Corporation</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-06-20</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:ED:7</oui>
     <manufacturer>CS-Tech s.r.o.</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-07-03</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:FE:E</oui>
-    <manufacturer>Leap Info Systems Pvt. Ltd.</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-07-10</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -380220,17 +380255,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:DD:3</oui>
-    <manufacturer>CHUGOKU ELECTRICAL INSTRUMENTS Co.,LTD.</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-07-10</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:D8:D</oui>
     <manufacturer>Wi-Tronix, LLC</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-07-09</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>70:B3:D5:F5:7</oui>
+    <manufacturer>Aplex Technology Inc.</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2015-08-30</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -380255,10 +380290,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>70:B3:D5:F5:7</oui>
+    <oui>70:B3:D5:90:6</oui>
     <manufacturer>Aplex Technology Inc.</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2015-08-30</registered_date>
+    <registered_date>2016-04-17</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -380269,36 +380304,29 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>70:B3:D5:90:6</oui>
-    <manufacturer>Aplex Technology Inc.</manufacturer>
+    <oui>8C:1F:64:DD:3</oui>
+    <manufacturer>CHUGOKU ELECTRICAL INSTRUMENTS Co.,LTD.</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2016-04-17</registered_date>
+    <registered_date>2025-07-10</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:1F:C</oui>
-    <manufacturer>Yu Heng Electric CO. TD</manufacturer>
+    <oui>8C:1F:64:FE:E</oui>
+    <manufacturer>Leap Info Systems Pvt. Ltd.</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-07-15</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:CD:0</oui>
-    <manufacturer>REO AG</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-07-22</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:A2:0</oui>
-    <manufacturer>Intenseye Inc.</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-07-17</registered_date>
+    <registered_date>2025-07-10</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
     <oui>8C:1F:64:76:1</oui>
     <manufacturer>BOE Smart IoT Technology Co.,Ltd</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-07-15</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:1F:C</oui>
+    <manufacturer>Yu Heng Electric CO. TD</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-07-15</registered_date>
     <sources>IEEE</sources>
@@ -380325,10 +380353,24 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:A2:0</oui>
+    <manufacturer>Intenseye Inc.</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-07-17</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:6D:1</oui>
     <manufacturer>Smith meter Inc</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-07-19</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:CD:0</oui>
+    <manufacturer>REO AG</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-07-22</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -380395,24 +380437,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:9A:3</oui>
-    <manufacturer>Fortus</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-08-13</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:69:0</oui>
-    <manufacturer>Potter Electric Signal Co. LLC</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-08-21</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:75:0</oui>
     <manufacturer>Coral Infratel Pvt Ltd</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-08-18</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:9A:3</oui>
+    <manufacturer>Fortus</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-08-13</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -380427,6 +380462,13 @@
     <manufacturer>Bots Unlimited LLC</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-08-22</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:69:0</oui>
+    <manufacturer>Potter Electric Signal Co. LLC</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-08-21</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -380458,13 +380500,6 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:94:4</oui>
-    <manufacturer>BRS Sistemas Eletrônicos</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-09-17</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:B7:E</oui>
     <manufacturer>Maven Pet Inc</manufacturer>
     <registry>MA-S</registry>
@@ -380472,10 +380507,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:75:E</oui>
-    <manufacturer>YONNET BILISIM YAZ. EGT. VE DAN. HIZ. TIC. A.S.</manufacturer>
+    <oui>8C:1F:64:94:4</oui>
+    <manufacturer>BRS Sistemas Eletrônicos</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-09-26</registered_date>
+    <registered_date>2025-09-17</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -380493,6 +380528,13 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:75:E</oui>
+    <manufacturer>YONNET BILISIM YAZ. EGT. VE DAN. HIZ. TIC. A.S.</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-09-26</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:6A:7</oui>
     <manufacturer>MobileMustHave</manufacturer>
     <registry>MA-S</registry>
@@ -380502,6 +380544,13 @@
   <entry>
     <oui>8C:1F:64:CE:9</oui>
     <manufacturer>Landis+Gyr Equipamentos de Medição Ltda</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-10-06</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:65:2</oui>
+    <manufacturer>TOKYO INTERPHONE CO.,LTD.</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-10-06</registered_date>
     <sources>IEEE</sources>
@@ -380521,15 +380570,8 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:65:2</oui>
-    <manufacturer>TOKYO INTERPHONE CO.,LTD.</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-10-06</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:65:A</oui>
-    <manufacturer>YUYAMA MFG Co.,Ltd</manufacturer>
+    <oui>8C:1F:64:78:4</oui>
+    <manufacturer>MAYSUN CORPORATION</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-10-21</registered_date>
     <sources>IEEE</sources>
@@ -380542,8 +380584,8 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:78:4</oui>
-    <manufacturer>MAYSUN CORPORATION</manufacturer>
+    <oui>8C:1F:64:65:A</oui>
+    <manufacturer>YUYAMA MFG Co.,Ltd</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-10-21</registered_date>
     <sources>IEEE</sources>
@@ -380584,17 +380626,24 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:ED:C</oui>
-    <manufacturer>Infosoft Digital Design and Services P L</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-11-25</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:17:8</oui>
     <manufacturer>Attack do Brasil Ind Com Apar de Som LTDA</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-11-22</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:15:6</oui>
+    <manufacturer>Grinn Sp. z o.o.</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-12-02</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:ED:C</oui>
+    <manufacturer>Infosoft Digital Design and Services P L</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-11-25</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -380612,8 +380661,8 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:15:6</oui>
-    <manufacturer>Grinn Sp. z o.o.</manufacturer>
+    <oui>8C:1F:64:1A:C</oui>
+    <manufacturer>Unitron Systems b.v.</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-12-02</registered_date>
     <sources>IEEE</sources>
@@ -380626,31 +380675,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:1A:C</oui>
-    <manufacturer>Unitron Systems b.v.</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-12-02</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:B5:0</oui>
     <manufacturer>Kinemetrics, Inc.</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-12-04</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:31:D</oui>
-    <manufacturer>Tech Mobility Aps</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-12-09</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:D2:2</oui>
-    <manufacturer>Nine Fives LLC</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-12-10</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -380661,6 +380689,20 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:60:6</oui>
+    <manufacturer>NodOn SAS</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-12-11</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:D2:2</oui>
+    <manufacturer>Nine Fives LLC</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-12-10</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:7A:9</oui>
     <manufacturer>FemtoTools AG</manufacturer>
     <registry>MA-S</registry>
@@ -380668,17 +380710,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:31:D</oui>
+    <manufacturer>Tech Mobility Aps</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-12-09</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:45:8</oui>
     <manufacturer>AooGee Controls Co., LTD.</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-12-15</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:60:6</oui>
-    <manufacturer>NodOn SAS</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-12-11</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -380693,6 +380735,13 @@
     <manufacturer>Luxshare Electronic Technology (KunShan) Ltd</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-12-22</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:C8:4</oui>
+    <manufacturer>Luceor</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-12-26</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -389803,17 +389852,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:87:0</oui>
-    <manufacturer>Chengdu Xiuwei TechnologyDevelopment Co., Ltd</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-05-24</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:B1:F</oui>
     <manufacturer>wincker international enterprise co., ltd</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-05-22</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:87:0</oui>
+    <manufacturer>Chengdu Xiuwei TechnologyDevelopment Co., Ltd</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-05-24</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -389922,17 +389971,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:42:D</oui>
-    <manufacturer>Jemac Sweden AB</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-07-15</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:53:3</oui>
     <manufacturer>Boeing India Private Limited</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-07-11</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:42:D</oui>
+    <manufacturer>Jemac Sweden AB</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-07-15</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -389978,6 +390027,13 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:A9:D</oui>
+    <manufacturer>Aegex Technologies LLC Magyarországi Fióktelepe</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-08-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:6A:6</oui>
     <manufacturer>Q (Cue), Inc.</manufacturer>
     <registry>MA-S</registry>
@@ -389987,13 +390043,6 @@
   <entry>
     <oui>8C:1F:64:1D:5</oui>
     <manufacturer>Beijing Diwei Shuangxing Communication Technology Co., Ltd.</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-08-01</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:A9:D</oui>
-    <manufacturer>Aegex Technologies LLC Magyarországi Fióktelepe</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-08-01</registered_date>
     <sources>IEEE</sources>
@@ -390062,6 +390111,13 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:0D:0</oui>
+    <manufacturer>Lumiplan-Duhamel</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-09-13</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:B8:0</oui>
     <manufacturer>Private</manufacturer>
     <registry>MA-S</registry>
@@ -390073,13 +390129,6 @@
     <manufacturer>VivoKey Technologies Inc.</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-09-17</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:0D:0</oui>
-    <manufacturer>Lumiplan-Duhamel</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-09-13</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -390097,17 +390146,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:29:C</oui>
-    <manufacturer>Thales Nederland BV</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-10-03</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>00:1B:C5:0C:6</oui>
     <manufacturer>CyanConnode</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2013-11-10</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:29:C</oui>
+    <manufacturer>Thales Nederland BV</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-10-03</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -390146,24 +390195,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:84:0</oui>
-    <manufacturer>InfoMac Sp. z o.o. Sp.k.</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-11-24</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:B3:1</oui>
-    <manufacturer>RSC</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-11-25</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:1A:E</oui>
     <manufacturer>Bounce Imaging</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-11-18</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:84:0</oui>
+    <manufacturer>InfoMac Sp. z o.o. Sp.k.</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-11-24</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -390174,10 +390216,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:C3:4</oui>
-    <manufacturer>Chengdu Xinyuandi Technology Co., Ltd.</manufacturer>
+    <oui>8C:1F:64:B3:1</oui>
+    <manufacturer>RSC</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-11-28</registered_date>
+    <registered_date>2025-11-25</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -390188,10 +390230,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:A0:C</oui>
-    <manufacturer>Produkcija studio C.P.G d.o.o.</manufacturer>
+    <oui>8C:1F:64:C3:4</oui>
+    <manufacturer>Chengdu Xinyuandi Technology Co., Ltd.</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-12-03</registered_date>
+    <registered_date>2025-11-28</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -390206,6 +390248,13 @@
     <manufacturer>AvioNova (Chengdu) Technology Company Limited</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-12-09</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:A0:C</oui>
+    <manufacturer>Produkcija studio C.P.G d.o.o.</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-12-03</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -390234,6 +390283,13 @@
     <manufacturer>1Finity Inc.</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-12-24</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:BD:0</oui>
+    <manufacturer>Mesa Labs, Inc.</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-12-26</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -399211,10 +399267,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:41:5</oui>
-    <manufacturer>OnAsset Intelligence</manufacturer>
+    <oui>8C:1F:64:68:E</oui>
+    <manufacturer>Oriental Electronics, Inc.</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-05-22</registered_date>
+    <registered_date>2025-05-29</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -399232,17 +399288,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:68:E</oui>
-    <manufacturer>Oriental Electronics, Inc.</manufacturer>
+    <oui>8C:1F:64:41:5</oui>
+    <manufacturer>OnAsset Intelligence</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-05-29</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:C2:2</oui>
-    <manufacturer>Pulcro.io LLC</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-05-29</registered_date>
+    <registered_date>2025-05-22</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -399253,17 +399302,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:C2:2</oui>
+    <manufacturer>Pulcro.io LLC</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-05-29</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:6C:A</oui>
     <manufacturer>Melissa Climate Jsc</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-06-14</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:B2:D</oui>
-    <manufacturer>wonder meditec</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-06-19</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -399274,10 +399323,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:F4:A</oui>
-    <manufacturer>In-lite Design BV</manufacturer>
+    <oui>8C:1F:64:B2:D</oui>
+    <manufacturer>wonder meditec</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-06-26</registered_date>
+    <registered_date>2025-06-19</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -399309,6 +399358,13 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:F4:A</oui>
+    <manufacturer>In-lite Design BV</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-06-26</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:27:5</oui>
     <manufacturer>IDA North America Inc.</manufacturer>
     <registry>MA-S</registry>
@@ -399323,13 +399379,6 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:05:7</oui>
-    <manufacturer>Shenzhen Broadradio RFID Technology Co., Ltd</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-07-14</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>70:B3:D5:FF:3</oui>
     <manufacturer>Aplex Technology Inc.</manufacturer>
     <registry>MA-S</registry>
@@ -399337,17 +399386,24 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:57:5</oui>
-    <manufacturer>Yu Heng Electric CO. TD</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2021-05-16</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>70:B3:D5:65:C</oui>
     <manufacturer>Aplex Technology Inc.</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2015-02-22</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:05:7</oui>
+    <manufacturer>Shenzhen Broadradio RFID Technology Co., Ltd</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-07-14</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:57:5</oui>
+    <manufacturer>Yu Heng Electric CO. TD</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2021-05-16</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -399526,17 +399582,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:4B:3</oui>
-    <manufacturer>XYZ Digital Private Limited</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-10-28</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:E3:7</oui>
     <manufacturer>RADA Electronics Industries Ltd.</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-10-29</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:4B:3</oui>
+    <manufacturer>XYZ Digital Private Limited</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-10-28</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -399554,24 +399610,10 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:7C:D</oui>
-    <manufacturer>Fugro Technology B.V.</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-03-27</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:A7:4</oui>
     <manufacturer>Hiwin Mikrosystem Corp.</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-11-04</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:DD:D</oui>
-    <manufacturer>Irmos Technologies AG</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-11-06</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -399582,10 +399624,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:60:F</oui>
-    <manufacturer>SAEL SRL</manufacturer>
+    <oui>8C:1F:64:7C:D</oui>
+    <manufacturer>Fugro Technology B.V.</manufacturer>
     <registry>MA-S</registry>
-    <registered_date>2025-11-18</registered_date>
+    <registered_date>2025-03-27</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:DD:D</oui>
+    <manufacturer>Irmos Technologies AG</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-11-06</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -399600,6 +399649,13 @@
     <manufacturer>Baker Hughes EMEA</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-11-13</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:60:F</oui>
+    <manufacturer>SAEL SRL</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-11-18</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -399624,17 +399680,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:CC:8</oui>
-    <manufacturer>Sicon srl</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-12-03</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:A1:D</oui>
     <manufacturer>MYIR Electronics Limited</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-12-02</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:CC:8</oui>
+    <manufacturer>Sicon srl</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-12-03</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -399652,6 +399708,13 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:49:0</oui>
+    <manufacturer>SAMSON CO.,LTD.</manufacturer>
+    <registry>MA-S</registry>
+    <registered_date>2025-12-15</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:C2:6</oui>
     <manufacturer>IRONWOOD ELECTRONICS</manufacturer>
     <registry>MA-S</registry>
@@ -399663,13 +399726,6 @@
     <manufacturer>First Design System Inc.</manufacturer>
     <registry>MA-S</registry>
     <registered_date>2025-12-17</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:49:0</oui>
-    <manufacturer>SAMSON CO.,LTD.</manufacturer>
-    <registry>MA-S</registry>
-    <registered_date>2025-12-15</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -412014,6 +412070,13 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>00:50:C2:DA:B</oui>
+    <manufacturer>Aplex Technology Inc.</manufacturer>
+    <registry>IAB</registry>
+    <registered_date>2011-01-23</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
     <oui>40:D8:55:00:C</oui>
     <manufacturer>Aplex Technology Inc.</manufacturer>
     <registry>IAB</registry>
@@ -412032,13 +412095,6 @@
     <manufacturer>Aplex Technology Inc.</manufacturer>
     <registry>IAB</registry>
     <registered_date>2011-04-17</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>00:50:C2:DA:B</oui>
-    <manufacturer>Aplex Technology Inc.</manufacturer>
-    <registry>IAB</registry>
-    <registered_date>2011-01-23</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -418741,17 +418797,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>00:50:C2:B4:9</oui>
-    <manufacturer>Aplex Technology Inc.</manufacturer>
-    <registry>IAB</registry>
-    <registered_date>2009-09-20</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>40:D8:55:18:A</oui>
     <manufacturer>Aplex Technology Inc.</manufacturer>
     <registry>IAB</registry>
     <registered_date>2013-10-06</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>00:50:C2:B4:9</oui>
+    <manufacturer>Aplex Technology Inc.</manufacturer>
+    <registry>IAB</registry>
+    <registered_date>2009-09-20</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -424866,17 +424922,17 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>00:50:C2:F0:8</oui>
-    <manufacturer>Aplex Technology Inc.</manufacturer>
-    <registry>IAB</registry>
-    <registered_date>2011-12-25</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>40:D8:55:06:0</oui>
     <manufacturer>Aplex Technology Inc.</manufacturer>
     <registry>IAB</registry>
     <registered_date>2012-12-05</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>00:50:C2:F0:8</oui>
+    <manufacturer>Aplex Technology Inc.</manufacturer>
+    <registry>IAB</registry>
+    <registered_date>2011-12-25</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>

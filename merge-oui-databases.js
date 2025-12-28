@@ -204,15 +204,15 @@ if (fs.existsSync(macTrackerPath)) {
         if (prefixLength === 24) {
           // MA-L: first 6 hex chars
           const oui = hexPart.substring(0, 6).toUpperCase();
-          ouiKey = `${oui.substr(0,2)}:${oui.substr(2,2)}:${oui.substr(4,2)}`;
+          ouiKey = `${oui.substr(0, 2)}:${oui.substr(2, 2)}:${oui.substr(4, 2)}`;
         } else if (prefixLength === 28) {
           // MA-M: first 7 hex chars
           const oui = hexPart.substring(0, 7).toUpperCase();
-          ouiKey = `${oui.substr(0,2)}:${oui.substr(2,2)}:${oui.substr(4,2)}:${oui.substr(6,1)}`;
+          ouiKey = `${oui.substr(0, 2)}:${oui.substr(2, 2)}:${oui.substr(4, 2)}:${oui.substr(6, 1)}`;
         } else if (prefixLength === 36) {
           // MA-S/IAB: first 9 hex chars
           const oui = hexPart.substring(0, 9).toUpperCase();
-          ouiKey = `${oui.substr(0,2)}:${oui.substr(2,2)}:${oui.substr(4,2)}:${oui.substr(6,2)}:${oui.substr(8,1)}`;
+          ouiKey = `${oui.substr(0, 2)}:${oui.substr(2, 2)}:${oui.substr(4, 2)}:${oui.substr(6, 2)}:${oui.substr(8, 1)}`;
         }
 
         if (ouiKey && !macTrackerHistory[ouiKey]) {
@@ -268,15 +268,15 @@ function parseIEEECSV(filePath, registryType, statKey) {
       // Format based on length
       if (assignment.length === 6) {
         // MA-L: 6 hex chars -> XX:XX:XX
-        ouiKey = `${assignment.substr(0,2)}:${assignment.substr(2,2)}:${assignment.substr(4,2)}`;
+        ouiKey = `${assignment.substr(0, 2)}:${assignment.substr(2, 2)}:${assignment.substr(4, 2)}`;
         ouiDisplay = ouiKey;
       } else if (assignment.length === 7) {
         // MA-M: 7 hex chars -> XX:XX:XX:X (28-bit)
-        ouiKey = `${assignment.substr(0,2)}:${assignment.substr(2,2)}:${assignment.substr(4,2)}:${assignment.substr(6,1)}`;
+        ouiKey = `${assignment.substr(0, 2)}:${assignment.substr(2, 2)}:${assignment.substr(4, 2)}:${assignment.substr(6, 1)}`;
         ouiDisplay = ouiKey;
       } else if (assignment.length === 9) {
         // MA-S/IAB: 9 hex chars -> XX:XX:XX:XX:X (36-bit)
-        ouiKey = `${assignment.substr(0,2)}:${assignment.substr(2,2)}:${assignment.substr(4,2)}:${assignment.substr(6,2)}:${assignment.substr(8,1)}`;
+        ouiKey = `${assignment.substr(0, 2)}:${assignment.substr(2, 2)}:${assignment.substr(4, 2)}:${assignment.substr(6, 2)}:${assignment.substr(8, 1)}`;
         ouiDisplay = ouiKey;
       }
 
@@ -375,13 +375,13 @@ for (const line of wiresharkLines) {
     if (oui.includes(':')) {
       // Already in XX:XX:XX format
     } else if (oui.length === 6) {
-      oui = `${oui.substr(0,2)}:${oui.substr(2,2)}:${oui.substr(4,2)}`;
+      oui = `${oui.substr(0, 2)}:${oui.substr(2, 2)}:${oui.substr(4, 2)}`;
     } else if (oui.length === 7) {
       // 28-bit OUI (MA-M): XX:XX:XX:X
-      oui = `${oui.substr(0,2)}:${oui.substr(2,2)}:${oui.substr(4,2)}`;
+      oui = `${oui.substr(0, 2)}:${oui.substr(2, 2)}:${oui.substr(4, 2)}`;
     } else if (oui.length === 9) {
       // 36-bit OUI (MA-S): XX:XX:XX:XX:X
-      oui = `${oui.substr(0,2)}:${oui.substr(2,2)}:${oui.substr(4,2)}`;
+      oui = `${oui.substr(0, 2)}:${oui.substr(2, 2)}:${oui.substr(4, 2)}`;
     }
 
     const manufacturer = longName || shortName;
@@ -441,7 +441,7 @@ for (const line of nmapLines) {
 
     // Convert to XX:XX:XX format
     if (prefix.length === 6) {
-      prefix = `${prefix.substr(0,2)}:${prefix.substr(2,2)}:${prefix.substr(4,2)}`;
+      prefix = `${prefix.substr(0, 2)}:${prefix.substr(2, 2)}:${prefix.substr(4, 2)}`;
     }
 
     if (masterDB.has(prefix)) {
@@ -750,7 +750,69 @@ insertMany(Array.from(masterDB.values()));
 db.close();
 console.log(`✅ SQLite: ${OUTPUT_DIR}/master_oui.db (${stats.unique} entries)`);
 
-// 4.9: Statistics Report
+// 4.9: Static API for ESP32/Raspberry Pi (256 JSON files by first byte)
+const API_DIR = 'api';
+if (!fs.existsSync(API_DIR)) {
+  fs.mkdirSync(API_DIR, { recursive: true });
+}
+
+// Group OUIs by first byte (first 2 hex characters)
+const apiGroups = {};
+for (let i = 0; i < 256; i++) {
+  const prefix = i.toString(16).padStart(2, '0').toUpperCase();
+  apiGroups[prefix] = {};
+}
+
+for (const [oui, entry] of masterDB) {
+  // Get first 2 hex characters (first byte)
+  const firstByte = oui.substring(0, 2).toUpperCase();
+  if (apiGroups[firstByte]) {
+    const countryCode = extractCountryCode(entry.address);
+    apiGroups[firstByte][oui] = {
+      m: entry.manufacturer,           // manufacturer (compact key)
+      s: entry.short_name || null,     // short_name
+      t: entry.device_type || null,    // device_type
+      c: countryCode || null           // country
+    };
+  }
+}
+
+// Write individual prefix files
+let apiFileCount = 0;
+let totalApiEntries = 0;
+for (const [prefix, entries] of Object.entries(apiGroups)) {
+  const entryCount = Object.keys(entries).length;
+  if (entryCount > 0) {
+    fs.writeFileSync(
+      path.join(API_DIR, `${prefix}.json`),
+      JSON.stringify(entries)
+    );
+    apiFileCount++;
+    totalApiEntries += entryCount;
+  }
+}
+
+// Create index file with metadata
+const apiIndex = {
+  version: new Date().toISOString().split('T')[0],
+  total_ouis: stats.unique,
+  files: apiFileCount,
+  base_url: 'https://dagnazty.github.io/OUI-Master-Database/api/',
+  usage: {
+    example: 'GET /api/3C.json → find entry for 3C:D9:2B',
+    fields: {
+      m: 'manufacturer',
+      s: 'short_name',
+      t: 'device_type',
+      c: 'country'
+    }
+  },
+  prefixes: Object.keys(apiGroups).filter(p => Object.keys(apiGroups[p]).length > 0)
+};
+fs.writeFileSync(path.join(API_DIR, 'index.json'), JSON.stringify(apiIndex, null, 2));
+console.log(`✅ API: ${API_DIR}/ (${apiFileCount} prefix files, ${totalApiEntries} entries)`);
+
+// 4.10: Statistics Report
 const totalIEEE = stats.ieee_mal + stats.ieee_mam + stats.ieee_mas + stats.ieee_iab + stats.ieee_cid;
 const statsReport = `OUI Database Merge Statistics
 ==============================

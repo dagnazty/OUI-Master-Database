@@ -1,6 +1,6 @@
 # OUI Master Database - Simple Format
-# Generated: 2025-12-25T21:37:40.005Z
-# Total Entries: 86098
+# Generated: 2025-12-28T11:41:16.352Z
+# Total Entries: 86106
 # Format: OUI<tab>Manufacturer
 #
 286FB9	Nokia Shanghai Bell Co., Ltd.
@@ -7784,6 +7784,7 @@ D02C39	Cisco Systems, Inc
 80BF21	vivo Mobile Communication Co., Ltd.
 D0B324	Apple, Inc.
 186945	TP-Link Systems Inc.
+487696	Huaan Zhongyun Co., Ltd.
 000130	Extreme Networks Headquarters
 FC0A81	Extreme Networks Headquarters
 00749C	Ruijie Networks Co.,LTD
@@ -30931,6 +30932,8 @@ C0A4B9	Sichuan AI-Link Technology Co., Ltd.
 C4491B	Apple, Inc.
 804715	Apple, Inc.
 7CD1AD	Apple, Inc.
+080299	HC Corporation
+807786	IEEE Registration Authority
 C85CE2	IEEE Registration Authority
 DCEE14	ADT Technology
 10FFE0	Giga-Byte Technology Co.,Ltd.
@@ -38630,6 +38633,8 @@ AC401E	vivo Mobile Communication Co., Ltd.
 801D39	Apple, Inc.
 CC722A	Apple, Inc.
 58D812	TP-Link Systems Inc.
+64D4F0	NETVUE，INC.
+14AEE0	ETHERNEXION NETWORKS PTE. LTD.
 C85CE2	SYNERGY SYSTEMS AND SOLUTIONS
 741AE0	Private
 C85CE2	San Telequip (P) Ltd.
@@ -39894,6 +39899,7 @@ B4ABF3	Vissonic Electronics Limited
 B4ABF3	Stravik Technologies LLC
 60159F	MaiaSpace
 60159F	SHENZHEN DAERXIN TECHNOLOGY CO.,LTD
+807786	Wintec Co., Ltd
 B84C87	Shenzhen Link-all Technology Co., Ltd
 B84C87	SOND
 B84C87	Beijing Yunji Technology Co., Ltd.
@@ -46118,17 +46124,17 @@ B4ABF3	Shenzhen Quanzhixin Information Technology Co.,Ltd
 8C1F64	Inspur Digital Enterprise Technology Co., Ltd.
 8C1F64	SHIELD-CCTV CO.,LTD.
 8C1F64	EPC Power Corporation
+8C1F64	Shenzhen zhushida Technology lnformation Co.,Ltd
+8C1F64	Shenzhen zhushida Technology lnformation Co.,Ltd
 8C1F64	Taicang T&W Electronics
-8C1F64	Shenzhen zhushida Technology lnformation Co.,Ltd
-8C1F64	Shenzhen zhushida Technology lnformation Co.,Ltd
-8C1F64	Oriux
 8C1F64	Breas Medical AB
+8C1F64	Oriux
 8C1F64	ENBIK Technology Co., Ltd
+8C1F64	ibg Prüfcomputer GmbH
 8C1F64	Amazon Robotics MTAC Matrix NPI
+8C1F64	Potter Electric Signal Co. LLC
 8C1F64	Eiden Co.,Ltd.
 8C1F64	S.E.I. CO.,LTD.
-8C1F64	ibg Prüfcomputer GmbH
-8C1F64	Potter Electric Signal Co. LLC
 8C1F64	Boon Arthur Engineering Pte Ltd
 8C1F64	Primalucelab S.p.A.
 8C1F64	DUNASYS INGENIERIE
@@ -46142,43 +46148,43 @@ B4ABF3	Shenzhen Quanzhixin Information Technology Co.,Ltd
 8C1F64	SHENZHEN sunforest Co.LTD
 8C1F64	MITSUBISHI ELECTRIC INDIA PVT. LTD.
 8C1F64	Tiptop Platform P. Ltd
-8C1F64	Thermaco Incorporated
 8C1F64	Taesung Media
-8C1F64	Omnilink Tecnologia S/A
+8C1F64	Thermaco Incorporated
 8C1F64	Kite Rise Technologies GmbH
-8C1F64	Vinfast Trading and Production JSC
+8C1F64	Omnilink Tecnologia S/A
 8C1F64	GETQCALL
+8C1F64	Vinfast Trading and Production JSC
 8C1F64	YDIIT Co., Ltd.
-8C1F64	AUREKA SMART LIVING W.L.L
 8C1F64	Embedded Designs Services India Pvt Ltd
 8C1F64	BEST
-8C1F64	Sichuan ZhikongLingxin Technology Co., Ltd.
+8C1F64	AUREKA SMART LIVING W.L.L
 8C1F64	Beijing Dangong Technology Co., Ltd
 8C1F64	Benchmark Electronics BV
-8C1F64	Raspberry Pi (Trading) Ltd
+8C1F64	Sichuan ZhikongLingxin Technology Co., Ltd.
 8C1F64	WHITEBOX TECHNOLOGY HONG KONG LTD
+8C1F64	Raspberry Pi (Trading) Ltd
 8C1F64	Invader Technologies Pvt Ltd
 8C1F64	Indra Heera Network Private Limited
 8C1F64	INVIXIUM ACCESS INC
-8C1F64	Televic Rail GmbH
 8C1F64	Potter Electric Signal Co. LLC
+8C1F64	Televic Rail GmbH
 8C1F64	Kuntu Technology Limited Liability Compant
-8C1F64	VORTIX NETWORKS
 8C1F64	VMA GmbH
+8C1F64	VORTIX NETWORKS
 8C1F64	浙江红谱科技有限公司
 8C1F64	Syrma SGS Technology
 8C1F64	MB connect line GmbH
 8C1F64	eumig industrie-TV GmbH.
-8C1F64	TECHTUIT CO.,LTD.
-8C1F64	SEGRON Automation, s.r.o.
 8C1F64	Abbott Diagnostics Technologies AS
-8C1F64	RESMED PTY LTD
+8C1F64	SEGRON Automation, s.r.o.
+8C1F64	TECHTUIT CO.,LTD.
 8C1F64	Zengar Institute Inc
+8C1F64	RESMED PTY LTD
 8C1F64	Creating Cloud Technology Co.,Ltd.,CT-CLOUD
 8C1F64	EDGX bv
+8C1F64	ZKTECO EUROPE
 8C1F64	Network Rail
 8C1F64	BORMANN EDV und Zubehoer
-8C1F64	ZKTECO EUROPE
 8C1F64	inmediQ GmbH
 8C1F64	Jacobs Technology, Inc.
 8C1F64	Martec Marine S.p.a.
@@ -47474,14 +47480,14 @@ B4ABF3	Shenzhen Quanzhixin Information Technology Co.,Ltd
 8C1F64	ENA Solution
 8C1F64	Faust ApS
 8C1F64	Richie Ltd
-8C1F64	Mitsubishi Electric System & Service Co., Ltd.
 8C1F64	NARI TECH Co., Ltd
+8C1F64	Mitsubishi Electric System & Service Co., Ltd.
 8C1F64	NSK Co.,Ltd.
 8C1F64	STATE GRID INTELLIGENCE TECHNOLOGY CO.,LTD.
 8C1F64	Nanjing Aotong Intelligent Technology Co.,Ltd
 8C1F64	IGEMA GmbH
-8C1F64	TECZZ LLC
 8C1F64	BK LAB
+8C1F64	TECZZ LLC
 8C1F64	Potter Electric Signal Co. LLC
 8C1F64	Potter Electric Signal Co. LLC
 8C1F64	Potter Electric Signal Co. LLC
@@ -47489,8 +47495,8 @@ B4ABF3	Shenzhen Quanzhixin Information Technology Co.,Ltd
 70B3D5	CAPTEMP, Lda
 8C1F64	Codasip s.r.o.
 8C1F64	Hangzhou Zhongchuan Digital Equipment Co., Ltd.
-8C1F64	Private
 8C1F64	Shenzhen Arctec Innovation Technology Co.,Ltd
+8C1F64	Private
 70B3D5	Aplex Technology Inc.
 70B3D5	Aplex Technology Inc.
 70B3D5	Aplex Technology Inc.
@@ -47508,33 +47514,33 @@ B4ABF3	Shenzhen Quanzhixin Information Technology Co.,Ltd
 8C1F64	GeneSys Elektronik GmbH
 8C1F64	COPELION INTERNATIONAL INC
 8C1F64	Foenix Coding Ltd
-8C1F64	YUYAMA MFG Co.,Ltd
-8C1F64	Vigor Electric Corp.
 8C1F64	Rail Telematics Corp
+8C1F64	Vigor Electric Corp.
+8C1F64	YUYAMA MFG Co.,Ltd
 8C1F64	Sonic Italia
 8C1F64	HyperSilicon Co.,Ltd
 8C1F64	Panoramic Power
 8C1F64	Fujian ONETHING Technology Co.,Ltd.
 8C1F64	beespace Technologies Limited
 8C1F64	SENSO2ME NV
+8C1F64	VINGLOOP TECHNOLOGY LTD
 8C1F64	Inex Technologies
 8C1F64	ReCar LLC DBA Slate Auto
-8C1F64	VINGLOOP TECHNOLOGY LTD
 8C1F64	JMV BHARAT PRIVATE LIMITED
 8C1F64	Chipset Communication Co.,Ltd.
 8C1F64	Thermo Fisher Scientific (Asheville) LLC
 8C1F64	TEMCOLINE
-8C1F64	Eurotronic Technology GmbH
 8C1F64	TCL OPERATIONS POLSKA SP. Z O.O.
+8C1F64	Eurotronic Technology GmbH
 8C1F64	Monnit Corporation
 8C1F64	KMtronic LTD
 001BC5	Xiphos Systems Corp.
 8C1F64	CommBox Pty Ltd
 8C1F64	Power Electronics Espana, S.L.
 70B3D5	BAE Systems
-8C1F64	Sentek Pty Ltd
 8C1F64	FIBERNET LTD
 8C1F64	Carestream Healthcare International Company Limited
+8C1F64	Sentek Pty Ltd
 8C1F64	Aidhom
 8C1F64	IDNEO TECHNOLOGIES,S.A.U.
 8C1F64	ID Quantique SA
@@ -47544,16 +47550,16 @@ B4ABF3	Shenzhen Quanzhixin Information Technology Co.,Ltd
 8C1F64	ZJU-Hangzhou Global Scientific and Technological Innovation Center
 8C1F64	YUYAMA MFG Co.,Ltd
 8C1F64	nanoTRONIX Computing Inc.
-8C1F64	RADIC Technologies, Inc.
-8C1F64	DEUTA Werke GmbH
 8C1F64	Fairwinds Technologies
-8C1F64	Microchip Technologies Inc
+8C1F64	RADIC Technologies, Inc.
 8C1F64	Potter Electric Signal Co. LLC
+8C1F64	Microchip Technologies Inc
+8C1F64	DEUTA Werke GmbH
 8C1F64	RC Systems
 8C1F64	CDR SRL
+8C1F64	INVENTIA Sp. z o.o.
 8C1F64	LimeSoft Co., Ltd.
 8C1F64	Gogo BA
-8C1F64	INVENTIA Sp. z o.o.
 8C1F64	Engage Technologies
 8C1F64	Vision Systems Safety Tech
 70B3D5	YPP Corporation
@@ -48845,42 +48851,42 @@ B4ABF3	Shenzhen Quanzhixin Information Technology Co.,Ltd
 8C1F64	CAITRON GmbH
 8C1F64	UrbanChain Group Co., Ltd
 8C1F64	ODTech Co., Ltd.
-8C1F64	Tecsys do Brasil Industrial Ltda
 8C1F64	Inspinia Technology s.r.o.
 8C1F64	Xi’an Sunway Communication Co., Ltd.
+8C1F64	Tecsys do Brasil Industrial Ltda
 8C1F64	Season Electronics Ltd
-8C1F64	DEUTA Werke GmbH
-8C1F64	TelecomWadi
 8C1F64	SURYA ELECTRONICS
+8C1F64	TelecomWadi
 8C1F64	Efftronics Systems (P) Ltd
-8C1F64	SUS Corporation
 8C1F64	Vantageo Private Limited
+8C1F64	DEUTA Werke GmbH
 8C1F64	Shenzhen Angstrom Excellence Technology Co., Ltd
-8C1F64	Potter Electric Signal Co. LLC
 8C1F64	Potter Electric Signal Co. LLC
 8C1F64	Potter Electric Signal Co. LLC
 8C1F64	Samwell International Inc
 8C1F64	Potter Electric Signal Co. LLC
 8C1F64	Potter Electric Signal Co. LLC
+8C1F64	Potter Electric Signal Co. LLC
+8C1F64	SUS Corporation
 8C1F64	CS-Tech s.r.o.
-8C1F64	Leap Info Systems Pvt. Ltd.
 8C1F64	SARV WEBS PRIVATE LIMITED
-8C1F64	CHUGOKU ELECTRICAL INSTRUMENTS Co.,LTD.
 8C1F64	Wi-Tronix, LLC
+70B3D5	Aplex Technology Inc.
 8C1F64	YUYAMA MFG Co.,Ltd
 70B3D5	Aplex Technology Inc.
 70B3D5	Aplex Technology Inc.
 70B3D5	Aplex Technology Inc.
 8C1F64	Observable Space
-70B3D5	Aplex Technology Inc.
-8C1F64	Yu Heng Electric CO. TD
-8C1F64	REO AG
-8C1F64	Intenseye Inc.
+8C1F64	CHUGOKU ELECTRICAL INSTRUMENTS Co.,LTD.
+8C1F64	Leap Info Systems Pvt. Ltd.
 8C1F64	BOE Smart IoT Technology Co.,Ltd
+8C1F64	Yu Heng Electric CO. TD
 8C1F64	TRATON AB
 8C1F64	Shanghai Jupper Technology Co.Ltd
 8C1F64	Potter Electric Signal Co. LLC
+8C1F64	Intenseye Inc.
 8C1F64	Smith meter Inc
+8C1F64	REO AG
 8C1F64	Racelogic Ltd
 8C1F64	Vinfast Trading and Production JSC
 8C1F64	GreenTally LLC
@@ -48890,49 +48896,50 @@ B4ABF3	Shenzhen Quanzhixin Information Technology Co.,Ltd
 8C1F64	GV Technology Co.,Ltd.
 8C1F64	Computech International
 8C1F64	Pneumax Spa
-8C1F64	Fortus
-8C1F64	Potter Electric Signal Co. LLC
 8C1F64	Coral Infratel Pvt Ltd
+8C1F64	Fortus
 8C1F64	AMC Europe Kft.
 8C1F64	Bots Unlimited LLC
+8C1F64	Potter Electric Signal Co. LLC
 8C1F64	HARBIN DIGITAL ECONOMY DEVELOPMENT CO.,LTD
 8C1F64	DEUTA Werke GmbH
 8C1F64	Salience Labs
 8C1F64	Image Soft Oy
-8C1F64	BRS Sistemas Eletrônicos
 8C1F64	Maven Pet Inc
-8C1F64	YONNET BILISIM YAZ. EGT. VE DAN. HIZ. TIC. A.S.
+8C1F64	BRS Sistemas Eletrônicos
 8C1F64	FaceLabs.AI DBA PropTech.AI
 8C1F64	VOOST analytics
+8C1F64	YONNET BILISIM YAZ. EGT. VE DAN. HIZ. TIC. A.S.
 8C1F64	MobileMustHave
 8C1F64	Landis+Gyr Equipamentos de Medição Ltda
+8C1F64	TOKYO INTERPHONE CO.,LTD.
 8C1F64	Förster-Technik GmbH
 8C1F64	Smart Tech Inc
-8C1F64	TOKYO INTERPHONE CO.,LTD.
-8C1F64	YUYAMA MFG Co.,Ltd
-8C1F64	Pro Design Electronic GmbH
 8C1F64	MAYSUN CORPORATION
+8C1F64	Pro Design Electronic GmbH
+8C1F64	YUYAMA MFG Co.,Ltd
 8C1F64	Buckeye Mountain
 8C1F64	NEWONE CO.,LTD.
 8C1F64	Shenzhen Tezesk Energy Technology Co.,LTD
 8C1F64	MARVAUS TECHNOLOGIES PRIVATE LIMITED
 8C1F64	Polarity Inc
-8C1F64	Infosoft Digital Design and Services P L
 8C1F64	Attack do Brasil Ind Com Apar de Som LTDA
+8C1F64	Grinn Sp. z o.o.
+8C1F64	Infosoft Digital Design and Services P L
 8C1F64	Guangzhou Beizeng Information Technology Co.,Ltd
 8C1F64	SHINETECH ELECTRONICS CO., LTD.
-8C1F64	Grinn Sp. z o.o.
-8C1F64	ANADOLU TRAFİK KONTROL SİS.TAŞ.SAN.VE TİC. LTD.ŞTİ
 8C1F64	Unitron Systems b.v.
+8C1F64	ANADOLU TRAFİK KONTROL SİS.TAŞ.SAN.VE TİC. LTD.ŞTİ
 8C1F64	Kinemetrics, Inc.
-8C1F64	Tech Mobility Aps
-8C1F64	Nine Fives LLC
 8C1F64	Kneron (Taiwan) Co., Ltd.
-8C1F64	FemtoTools AG
-8C1F64	AooGee Controls Co., LTD.
 8C1F64	NodOn SAS
+8C1F64	Nine Fives LLC
+8C1F64	FemtoTools AG
+8C1F64	Tech Mobility Aps
+8C1F64	AooGee Controls Co., LTD.
 8C1F64	Sigmann Elektronik GmbH
 8C1F64	Luxshare Electronic Technology (KunShan) Ltd
+8C1F64	Luceor
 8C1F64	Flow Power
 8C1F64	RCH SPA
 8C1F64	NUANCES ORG
@@ -50234,8 +50241,8 @@ B4ABF3	Shenzhen Quanzhixin Information Technology Co.,Ltd
 8C1F64	The Exploration Company
 8C1F64	VELVU TECHNOLOGIES PRIVATE LIMITED
 8C1F64	EMRI
-8C1F64	Chengdu Xiuwei TechnologyDevelopment Co., Ltd
 8C1F64	wincker international enterprise co., ltd
+8C1F64	Chengdu Xiuwei TechnologyDevelopment Co., Ltd
 8C1F64	IQ Tools LLC
 8C1F64	Vision Systems Safety Tech
 8C1F64	NEC Asia Pacific Pte Ltd
@@ -50251,17 +50258,17 @@ B4ABF3	Shenzhen Quanzhixin Information Technology Co.,Ltd
 70B3D5	Aplex Technology Inc.
 70B3D5	Aplex Technology Inc.
 70B3D5	Aplex Technology Inc.
-8C1F64	Jemac Sweden AB
 8C1F64	Boeing India Private Limited
+8C1F64	Jemac Sweden AB
 70B3D5	Aplex Technology Inc.
 70B3D5	Aplex Technology Inc.
 70B3D5	Aplex Technology Inc.
 70B3D5	Aplex Technology Inc.
 8C1F64	U -MEI-DAH INT'L ENTERPRISE CO.,LTD.
 8C1F64	Ambarella Inc.
+8C1F64	Aegex Technologies LLC Magyarországi Fióktelepe
 8C1F64	Q (Cue), Inc.
 8C1F64	Beijing Diwei Shuangxing Communication Technology Co., Ltd.
-8C1F64	Aegex Technologies LLC Magyarországi Fióktelepe
 8C1F64	Automation Displays Inc.
 8C1F64	delResearch, LLC
 8C1F64	Sept-S
@@ -50271,31 +50278,32 @@ B4ABF3	Shenzhen Quanzhixin Information Technology Co.,Ltd
 8C1F64	Intellicon Private Limited
 8C1F64	Power Electronics Espana, S.L.
 8C1F64	Nihon Bouhan Camera Inc
+8C1F64	Lumiplan-Duhamel
 8C1F64	Private
 8C1F64	VivoKey Technologies Inc.
-8C1F64	Lumiplan-Duhamel
 8C1F64	Breas Medical AB
 8C1F64	Phospec Industries Inc.
-8C1F64	Thales Nederland BV
 001BC5	CyanConnode
+8C1F64	Thales Nederland BV
 8C1F64	SMC Gateway
 8C1F64	Pacton Technologies Pty Ltd
 8C1F64	ANTARA TECHNOLOGIES
 8C1F64	Samkyung MS
 8C1F64	Sysinno Technology Inc.
-8C1F64	InfoMac Sp. z o.o. Sp.k.
-8C1F64	RSC
 8C1F64	Bounce Imaging
+8C1F64	InfoMac Sp. z o.o. Sp.k.
 8C1F64	Asteelflash Design Solutions Hamburg GmbH
-8C1F64	Chengdu Xinyuandi Technology Co., Ltd.
+8C1F64	RSC
 70B3D5	AML Oceanographic
-8C1F64	Produkcija studio C.P.G d.o.o.
+8C1F64	Chengdu Xinyuandi Technology Co., Ltd.
 8C1F64	ADETEC SAS
 8C1F64	AvioNova (Chengdu) Technology Company Limited
+8C1F64	Produkcija studio C.P.G d.o.o.
 8C1F64	Raycon
 8C1F64	Zhuhai Lonl electric Co., Ltd.
 8C1F64	Shenzhen Konvison Technology Co.,Ltd.
 8C1F64	1Finity Inc.
+8C1F64	Mesa Labs, Inc.
 8C1F64	Mobileye
 8C1F64	BTG Instruments AB
 70B3D5	Maytronics Ltd.
@@ -51578,26 +51586,26 @@ B4ABF3	Shenzhen Quanzhixin Information Technology Co.,Ltd
 8C1F64	Integer.pl S.A.
 8C1F64	Guoqing (shangdong) Information Technology Co.,Ltd
 8C1F64	Abbott Diagnostics Technologies AS
-8C1F64	OnAsset Intelligence
+8C1F64	Oriental Electronics, Inc.
 8C1F64	OOO Mig Trading
 8C1F64	MB connect line GmbH
-8C1F64	Oriental Electronics, Inc.
-8C1F64	Pulcro.io LLC
+8C1F64	OnAsset Intelligence
 8C1F64	Digitella Inc.
+8C1F64	Pulcro.io LLC
 8C1F64	Melissa Climate Jsc
-8C1F64	wonder meditec
 8C1F64	IGL
-8C1F64	In-lite Design BV
+8C1F64	wonder meditec
 70B3D5	Teenage Engineering AB
 8C1F64	Potter Electric Signal Co. LLC
 8C1F64	Potter Electric Signal Co. LLC
 8C1F64	Potter Electric Signal Co. LLC
+8C1F64	In-lite Design BV
 8C1F64	IDA North America Inc.
 70B3D5	Aplex Technology Inc.
+70B3D5	Aplex Technology Inc.
+70B3D5	Aplex Technology Inc.
 8C1F64	Shenzhen Broadradio RFID Technology Co., Ltd
-70B3D5	Aplex Technology Inc.
 8C1F64	Yu Heng Electric CO. TD
-70B3D5	Aplex Technology Inc.
 8C1F64	SPX Flow Technology BV
 70B3D5	Technological Application And Production One Member Liability Company (Tecapro Company)
 8C1F64	Electronic Equipment Company Pvt. Ltd.
@@ -51623,27 +51631,27 @@ B4ABF3	Shenzhen Quanzhixin Information Technology Co.,Ltd
 8C1F64	UBIQ TECHNOLOGIES INTERNATIONAL LTD
 8C1F64	Opal Camera Inc.
 70B3D5	BAE Systems
-8C1F64	XYZ Digital Private Limited
 8C1F64	RADA Electronics Industries Ltd.
+8C1F64	XYZ Digital Private Limited
 8C1F64	Meiji Electric Industry
 8C1F64	Private
-8C1F64	Fugro Technology B.V.
 8C1F64	Hiwin Mikrosystem Corp.
-8C1F64	Irmos Technologies AG
 8C1F64	37130
-8C1F64	SAEL SRL
+8C1F64	Fugro Technology B.V.
+8C1F64	Irmos Technologies AG
 8C1F64	Kyowakiden Industry Co.,Ltd.
 8C1F64	Baker Hughes EMEA
+8C1F64	SAEL SRL
 8C1F64	CEI Ptd Ltd
 8C1F64	Weigl GmbH & Co KG
 70B3D5	Weigl GmbH & Co KG
-8C1F64	Sicon srl
 8C1F64	MYIR Electronics Limited
+8C1F64	Sicon srl
 8C1F64	Nortek(QingDao) Measuring Equipment Co., Ltd
 8C1F64	BSTsecurity
+8C1F64	SAMSON CO.,LTD.
 8C1F64	IRONWOOD ELECTRONICS
 8C1F64	First Design System Inc.
-8C1F64	SAMSON CO.,LTD.
 8C1F64	Innovative Signal Analysis
 8C1F64	INVIXIUM ACCESS INC
 40D855	Avant Technologies
@@ -53407,8 +53415,8 @@ B4ABF3	Shenzhen Quanzhixin Information Technology Co.,Ltd
 0050C2	Leviton Manufacturing Co., Inc
 0050C2	Q-Free America, Inc.
 0050C2	4Links Limited
-40D855	Aplex Technology Inc.
 0050C2	Aplex Technology Inc.
+40D855	Aplex Technology Inc.
 0050C2	Aplex Technology Inc.
 0050C2	Aplex Technology Inc.
 0050C2	Karl DUNGS GmbH & Co. KG
@@ -54368,8 +54376,8 @@ B4ABF3	Shenzhen Quanzhixin Information Technology Co.,Ltd
 0050C2	CEDAR Audio Ltd
 0050C2	REXXON GmbH
 40D855	Aplex Technology Inc.
-0050C2	Aplex Technology Inc.
 40D855	Aplex Technology Inc.
+0050C2	Aplex Technology Inc.
 0050C2	Groupe Carrus
 0050C2	Timberline Manufacturing
 40D855	RF Code
@@ -55243,8 +55251,8 @@ B4ABF3	Shenzhen Quanzhixin Information Technology Co.,Ltd
 40D855	MG s.r.l.
 0050C2	Motor Protection Electronics
 40D855	Aplex Technology Inc.
-0050C2	Aplex Technology Inc.
 40D855	Aplex Technology Inc.
+0050C2	Aplex Technology Inc.
 40D855	GeneSys Elektronik GmbH
 0050C2	CyanConnode
 0050C2	RF Code

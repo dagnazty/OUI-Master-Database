@@ -111583,6 +111583,18 @@
       "IEEE"
     ]
   },
+  "48:76:96": {
+    "manufacturer": "Huaan Zhongyun Co., Ltd.",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-12-26",
+    "address": "Room 201, 2nd Floor, Building A, No. 128 Qiming Road, Yinzhou District, Ningbo City Ningbo Ningbo  CN 315100 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "00:01:30": {
     "manufacturer": "Extreme Networks Headquarters",
     "registry": "MA-L",
@@ -434391,6 +434403,30 @@
       "IEEE"
     ]
   },
+  "08:02:99": {
+    "manufacturer": "HC Corporation",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-12-26",
+    "address": "1201, 12th F, Seongnam Woolim Lion’s Valley 1Bldg, 27, Dunchen-Daero 457beon-gil, Jungwon-gu Seongnam Gyengido KR 13219 ",
+    "country": "KR",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "80:77:86": {
+    "manufacturer": "IEEE Registration Authority",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-12-27",
+    "address": "445 Hoes Lane Piscataway NJ US 08554",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "C8:5C:E2": {
     "manufacturer": "IEEE Registration Authority",
     "registry": "MA-L",
@@ -541772,6 +541808,30 @@
       "IEEE"
     ]
   },
+  "64:D4:F0": {
+    "manufacturer": "NETVUE，INC.",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-12-26",
+    "address": "1055 East Colorado Boulevard 5th Floor Pasadena CA US 91106",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "14:AE:E0": {
+    "manufacturer": "ETHERNEXION NETWORKS PTE. LTD.",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-12-26",
+    "address": "7500A BEACH ROAD#04-307 THE PLAZA  SINGAPORE SINGAPORE SG 199591",
+    "country": "SG",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "C8:5C:E2:7": {
     "manufacturer": "SYNERGY SYSTEMS AND SOLUTIONS",
     "registry": "MA-M",
@@ -556936,6 +556996,18 @@
     "registered_date": "2025-12-24",
     "address": "1st Building West 3 /f, Daerxun Technolgy Parks, No.29 pingxin North Road,Pinghu,Longgang shenzhen guangdong CN 518111 ",
     "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "80:77:86:2": {
+    "manufacturer": "Wintec Co., Ltd",
+    "registry": "MA-M",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-12-26",
+    "address": "16F.-3, No.716, Zhongzheng Rd., New Taipei City  Zhonghe Dist TW 235603 ",
+    "country": "TW",
     "sources": [
       "IEEE"
     ]
@@ -631628,18 +631700,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:FF:B": {
-    "manufacturer": "Taicang T&W Electronics",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-06-04",
-    "address": "89# Jiang Nan RD Suzhou Jiangsu CN 215412",
-    "country": "CN",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:A5:D": {
     "manufacturer": "Shenzhen zhushida Technology lnformation Co.,Ltd",
     "registry": "MA-S",
@@ -631664,14 +631724,14 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:20:A": {
-    "manufacturer": "Oriux",
+  "8C:1F:64:FF:B": {
+    "manufacturer": "Taicang T&W Electronics",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2025-06-13",
-    "address": "5825 N. Sam Houston Pkwy W Suite 220 Houston TX 77086 United S Houston TX US 77086",
-    "country": "US",
+    "registered_date": "2025-06-04",
+    "address": "89# Jiang Nan RD Suzhou Jiangsu CN 215412",
+    "country": "CN",
     "sources": [
       "IEEE"
     ]
@@ -631688,6 +631748,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:20:A": {
+    "manufacturer": "Oriux",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-06-13",
+    "address": "5825 N. Sam Houston Pkwy W Suite 220 Houston TX 77086 United S Houston TX US 77086",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:85:A": {
     "manufacturer": "ENBIK Technology Co., Ltd",
     "registry": "MA-S",
@@ -631700,6 +631772,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:62:7": {
+    "manufacturer": "ibg Prüfcomputer GmbH",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-06-24",
+    "address": "Pretzfelder Str. 27 Ebermannstadt  DE 91320",
+    "country": "DE",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:DC:4": {
     "manufacturer": "Amazon Robotics MTAC Matrix NPI",
     "registry": "MA-S",
@@ -631707,6 +631791,18 @@
     "device_type": null,
     "registered_date": "2025-06-26",
     "address": "50 Otis Street Westborough MA US 01581",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:31:6": {
+    "manufacturer": "Potter Electric Signal Co. LLC",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2022-03-29",
+    "address": "1609 Park 370 Place Hazelwood MO US 63042",
     "country": "US",
     "sources": [
       "IEEE"
@@ -631732,30 +631828,6 @@
     "registered_date": "2025-06-28",
     "address": "59 Nirayama Tada Izunokuni Shizuoka JP 4102133",
     "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:62:7": {
-    "manufacturer": "ibg Prüfcomputer GmbH",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-06-24",
-    "address": "Pretzfelder Str. 27 Ebermannstadt  DE 91320",
-    "country": "DE",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:31:6": {
-    "manufacturer": "Potter Electric Signal Co. LLC",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2022-03-29",
-    "address": "1609 Park 370 Place Hazelwood MO US 63042",
-    "country": "US",
     "sources": [
       "IEEE"
     ]
@@ -631808,30 +631880,6 @@
       "IEEE"
     ]
   },
-  "70:B3:D5:9B:1": {
-    "manufacturer": "Aplex Technology Inc.",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": "Media Player",
-    "registered_date": "2016-07-03",
-    "address": "15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "70:B3:D5:F0:0": {
-    "manufacturer": "Aplex Technology Inc.",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": "Media Player",
-    "registered_date": "2015-05-17",
-    "address": "15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
   "70:B3:D5:98:6": {
     "manufacturer": "Aplex Technology Inc.",
     "registry": "MA-S",
@@ -631856,12 +631904,36 @@
       "IEEE"
     ]
   },
+  "70:B3:D5:F0:0": {
+    "manufacturer": "Aplex Technology Inc.",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": "Media Player",
+    "registered_date": "2015-05-17",
+    "address": "15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
   "70:B3:D5:2E:E": {
     "manufacturer": "Aplex Technology Inc.",
     "registry": "MA-S",
     "short_name": null,
     "device_type": "Media Player",
     "registered_date": "2015-03-29",
+    "address": "15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "70:B3:D5:9B:1": {
+    "manufacturer": "Aplex Technology Inc.",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": "Media Player",
+    "registered_date": "2016-07-03",
     "address": "15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",
     "country": null,
     "sources": [
@@ -631916,18 +631988,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:F2:0": {
-    "manufacturer": "Thermaco Incorporated",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-08-12",
-    "address": "646 GREENSBORO ST ASHEBORO NC US 27203-4739",
-    "country": "US",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:8D:B": {
     "manufacturer": "Taesung Media",
     "registry": "MA-S",
@@ -631940,14 +632000,14 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:02:3": {
-    "manufacturer": "Omnilink Tecnologia S/A",
+  "8C:1F:64:F2:0": {
+    "manufacturer": "Thermaco Incorporated",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2025-08-22",
-    "address": "Alameda Tocantins, 350, Edificio West Corp, 13° andar, Alphaville Industrial Barueri SP BR 06455-020 ",
-    "country": null,
+    "registered_date": "2025-08-12",
+    "address": "646 GREENSBORO ST ASHEBORO NC US 27203-4739",
+    "country": "US",
     "sources": [
       "IEEE"
     ]
@@ -631964,14 +632024,14 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:F8:0": {
-    "manufacturer": "Vinfast Trading and Production JSC",
+  "8C:1F:64:02:3": {
+    "manufacturer": "Omnilink Tecnologia S/A",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2025-08-28",
-    "address": "Dinh Vu - Cat Hai Economic Zone, Cai Hai Island, Cat Hai Sepcial Administrative Zone Hai Phong Hai Phong VN 180000 ",
-    "country": "VN",
+    "registered_date": "2025-08-22",
+    "address": "Alameda Tocantins, 350, Edificio West Corp, 13° andar, Alphaville Industrial Barueri SP BR 06455-020 ",
+    "country": null,
     "sources": [
       "IEEE"
     ]
@@ -631988,6 +632048,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:F8:0": {
+    "manufacturer": "Vinfast Trading and Production JSC",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-08-28",
+    "address": "Dinh Vu - Cat Hai Economic Zone, Cai Hai Island, Cat Hai Sepcial Administrative Zone Hai Phong Hai Phong VN 180000 ",
+    "country": "VN",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:1F:A": {
     "manufacturer": "YDIIT Co., Ltd.",
     "registry": "MA-S",
@@ -631996,18 +632068,6 @@
     "registered_date": "2025-08-28",
     "address": "#3010, U-Tower, 120, Heungdeokjungang-ro, Giheung-gu, Yongin Gyeonggi KR 16950 ",
     "country": "KR",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:68:9": {
-    "manufacturer": "AUREKA SMART LIVING W.L.L",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-09-03",
-    "address": "Office 22, Bldg 288C, Avenue 16, Hidd Hidd  BH 0111 ",
-    "country": "BH",
     "sources": [
       "IEEE"
     ]
@@ -632036,14 +632096,14 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:17:A": {
-    "manufacturer": "Sichuan ZhikongLingxin Technology Co., Ltd.",
+  "8C:1F:64:68:9": {
+    "manufacturer": "AUREKA SMART LIVING W.L.L",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2025-09-10",
-    "address": "No. 22, 5th Floor, Unit 1, Building 3, No.666 Guandong 1st Street, Chengdu Hightech Zone, China (Sichuan) Pilot Free Trade Zone. Chengdu Sichuan CN 610095 ",
-    "country": "CN",
+    "registered_date": "2025-09-03",
+    "address": "Office 22, Bldg 288C, Avenue 16, Hidd Hidd  BH 0111 ",
+    "country": "BH",
     "sources": [
       "IEEE"
     ]
@@ -632072,14 +632132,14 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:34:A": {
-    "manufacturer": "Raspberry Pi (Trading) Ltd",
+  "8C:1F:64:17:A": {
+    "manufacturer": "Sichuan ZhikongLingxin Technology Co., Ltd.",
     "registry": "MA-S",
     "short_name": null,
-    "device_type": "IoT",
-    "registered_date": "2025-09-16",
-    "address": "Maurice Wilkes Building, St Johns Innovation Park Cambridge Cambridgeshire GB CB4 0DS ",
-    "country": null,
+    "device_type": null,
+    "registered_date": "2025-09-10",
+    "address": "No. 22, 5th Floor, Unit 1, Building 3, No.666 Guandong 1st Street, Chengdu Hightech Zone, China (Sichuan) Pilot Free Trade Zone. Chengdu Sichuan CN 610095 ",
+    "country": "CN",
     "sources": [
       "IEEE"
     ]
@@ -632092,6 +632152,18 @@
     "registered_date": "2025-09-11",
     "address": "UNIT B 11/F, Yam Tze Commercial Building, 23 Thomson Road Wan Chai Hong Kong HK Hong Kong ",
     "country": "HK",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:34:A": {
+    "manufacturer": "Raspberry Pi (Trading) Ltd",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": "IoT",
+    "registered_date": "2025-09-16",
+    "address": "Maurice Wilkes Building, St Johns Innovation Park Cambridge Cambridgeshire GB CB4 0DS ",
+    "country": null,
     "sources": [
       "IEEE"
     ]
@@ -632132,18 +632204,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:9D:1": {
-    "manufacturer": "Televic Rail GmbH",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-10-11",
-    "address": "Teltowkanalstr.1 Berlin  DE 12247",
-    "country": "DE",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:8C:8": {
     "manufacturer": "Potter Electric Signal Co. LLC",
     "registry": "MA-S",
@@ -632152,6 +632212,18 @@
     "registered_date": "2025-10-07",
     "address": "1609 Park 370 Place Hazelwood MO US 63042",
     "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:9D:1": {
+    "manufacturer": "Televic Rail GmbH",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-10-11",
+    "address": "Teltowkanalstr.1 Berlin  DE 12247",
+    "country": "DE",
     "sources": [
       "IEEE"
     ]
@@ -632168,18 +632240,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:96:F": {
-    "manufacturer": "VORTIX NETWORKS",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-10-30",
-    "address": "3230 E Imperial Hwy, Suite 300 Brea CA US 92821 ",
-    "country": "US",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:78:3": {
     "manufacturer": "VMA GmbH",
     "registry": "MA-S",
@@ -632188,6 +632248,18 @@
     "registered_date": "2025-10-28",
     "address": "Graefinauer Strasse 2 Ilmenau  DE 98693",
     "country": "DE",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:96:F": {
+    "manufacturer": "VORTIX NETWORKS",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-10-30",
+    "address": "3230 E Imperial Hwy, Suite 300 Brea CA US 92821 ",
+    "country": "US",
     "sources": [
       "IEEE"
     ]
@@ -632240,14 +632312,14 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:2D:6": {
-    "manufacturer": "TECHTUIT CO.,LTD.",
+  "8C:1F:64:7F:6": {
+    "manufacturer": "Abbott Diagnostics Technologies AS",
     "registry": "MA-S",
     "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-11-15",
-    "address": "1-4-28,MITA,26F MITA KOKUSAIBLDG, MINATO-KU TOKYO JP 108-0073 ",
-    "country": null,
+    "device_type": "Industrial",
+    "registered_date": "2025-11-20",
+    "address": "P. O.  Box 6863 Rodeløkka Oslo Oslo NO 0504",
+    "country": "NO",
     "sources": [
       "IEEE"
     ]
@@ -632264,26 +632336,14 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:7F:6": {
-    "manufacturer": "Abbott Diagnostics Technologies AS",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": "Industrial",
-    "registered_date": "2025-11-20",
-    "address": "P. O.  Box 6863 Rodeløkka Oslo Oslo NO 0504",
-    "country": "NO",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:3C:7": {
-    "manufacturer": "RESMED PTY LTD",
+  "8C:1F:64:2D:6": {
+    "manufacturer": "TECHTUIT CO.,LTD.",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2025-11-24",
-    "address": "1 Elizabeth Macarthur Drive, Bella Vista NSW 2153 Australia NSW  AT 2153 ",
-    "country": "AT",
+    "registered_date": "2025-11-15",
+    "address": "1-4-28,MITA,26F MITA KOKUSAIBLDG, MINATO-KU TOKYO JP 108-0073 ",
+    "country": null,
     "sources": [
       "IEEE"
     ]
@@ -632296,6 +632356,18 @@
     "registered_date": "2025-11-21",
     "address": "1007 Fort St, 4th FL Victoria BC CA V8V 3K5 ",
     "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:3C:7": {
+    "manufacturer": "RESMED PTY LTD",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-11-24",
+    "address": "1 Elizabeth Macarthur Drive, Bella Vista NSW 2153 Australia NSW  AT 2153 ",
+    "country": "AT",
     "sources": [
       "IEEE"
     ]
@@ -632324,6 +632396,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:73:4": {
+    "manufacturer": "ZKTECO EUROPE",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-12-17",
+    "address": "CARRETERA DE FUENCARRAL 44 ALCOBENDAS MADRID ES 28108",
+    "country": "ES",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:18:A": {
     "manufacturer": "Network Rail",
     "registry": "MA-S",
@@ -632344,18 +632428,6 @@
     "registered_date": "2025-12-17",
     "address": "Lohwaldstr. 53 Neusaess Bayern DE 85356",
     "country": "DE",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:73:4": {
-    "manufacturer": "ZKTECO EUROPE",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-12-17",
-    "address": "CARRETERA DE FUENCARRAL 44 ALCOBENDAS MADRID ES 28108",
-    "country": "ES",
     "sources": [
       "IEEE"
     ]
@@ -647900,18 +647972,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:E0:5": {
-    "manufacturer": "Mitsubishi Electric System & Service Co., Ltd.",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-05-23",
-    "address": "1-26-43 Yada, Higashi-ku, Nagoya Aichi JP 461-0040 ",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:88:8": {
     "manufacturer": "NARI TECH Co., Ltd",
     "registry": "MA-S",
@@ -647920,6 +647980,18 @@
     "registered_date": "2025-03-06",
     "address": "947, Hanam-daero Hanam-si Gyeonggi-do KR 12982 ",
     "country": "KR",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:E0:5": {
+    "manufacturer": "Mitsubishi Electric System & Service Co., Ltd.",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-05-23",
+    "address": "1-26-43 Yada, Higashi-ku, Nagoya Aichi JP 461-0040 ",
+    "country": null,
     "sources": [
       "IEEE"
     ]
@@ -647972,18 +648044,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:D9:5": {
-    "manufacturer": "TECZZ LLC",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-06-20",
-    "address": "17 Forest Avenue Suite 017 Fond Du Lac WI US 54935",
-    "country": "US",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:F8:C": {
     "manufacturer": "BK LAB",
     "registry": "MA-S",
@@ -647992,6 +648052,18 @@
     "registered_date": "2025-06-14",
     "address": "#1309, Daeryung Technotown 15, Simin-daero 401, Dongan-gu Anyang-si Gyonggi-do KR 14057 ",
     "country": "KR",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:D9:5": {
+    "manufacturer": "TECZZ LLC",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-06-20",
+    "address": "17 Forest Avenue Suite 017 Fond Du Lac WI US 54935",
+    "country": "US",
     "sources": [
       "IEEE"
     ]
@@ -648008,18 +648080,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:8F:E": {
-    "manufacturer": "Potter Electric Signal Co. LLC",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2024-08-09",
-    "address": "5757 Phantom Drive Hazelwood MO US 63042",
-    "country": "US",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:44:2": {
     "manufacturer": "Potter Electric Signal Co. LLC",
     "registry": "MA-S",
@@ -648027,6 +648087,18 @@
     "device_type": null,
     "registered_date": "2024-05-21",
     "address": "1609 Park 370 Place Hazelwood MO US 63043",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:8F:E": {
+    "manufacturer": "Potter Electric Signal Co. LLC",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2024-08-09",
+    "address": "5757 Phantom Drive Hazelwood MO US 63042",
     "country": "US",
     "sources": [
       "IEEE"
@@ -648080,18 +648152,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:1A:8": {
-    "manufacturer": "Private",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-07-03",
-    "address": null,
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:19:9": {
     "manufacturer": "Shenzhen Arctec Innovation Technology Co.,Ltd",
     "registry": "MA-S",
@@ -648100,6 +648160,18 @@
     "registered_date": "2025-07-08",
     "address": "Room711-713, Yuefu Square, No.481, Fenghuang Street, Guangming Area Shenzhen Guangdong CN 518107 ",
     "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:1A:8": {
+    "manufacturer": "Private",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-07-03",
+    "address": null,
+    "country": null,
     "sources": [
       "IEEE"
     ]
@@ -648308,14 +648380,14 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:70:A": {
-    "manufacturer": "YUYAMA MFG Co.,Ltd",
+  "8C:1F:64:7C:1": {
+    "manufacturer": "Rail Telematics Corp",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2025-08-26",
-    "address": "1-4-30 MEISHINGUCHI,TOYONAKA OSAKA JP 561-0841 ",
-    "country": null,
+    "registered_date": "2025-08-28",
+    "address": "494 6th Ave S Jacksonville Beach  US 32250",
+    "country": "US",
     "sources": [
       "IEEE"
     ]
@@ -648332,14 +648404,14 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:7C:1": {
-    "manufacturer": "Rail Telematics Corp",
+  "8C:1F:64:70:A": {
+    "manufacturer": "YUYAMA MFG Co.,Ltd",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2025-08-28",
-    "address": "494 6th Ave S Jacksonville Beach  US 32250",
-    "country": "US",
+    "registered_date": "2025-08-26",
+    "address": "1-4-30 MEISHINGUCHI,TOYONAKA OSAKA JP 561-0841 ",
+    "country": null,
     "sources": [
       "IEEE"
     ]
@@ -648416,6 +648488,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:DF:F": {
+    "manufacturer": "VINGLOOP TECHNOLOGY LTD",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-09-11",
+    "address": "UNIT 910.9/F.TOWER 1 CHEUNGSHA WAN PLAZA 833 CHEUNG SHA WAN RD CHEUNG SHA WAN Hong Kong  HK 000000",
+    "country": "HK",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:C4:6": {
     "manufacturer": "Inex Technologies",
     "registry": "MA-S",
@@ -648436,18 +648520,6 @@
     "registered_date": "2025-09-15",
     "address": "2716 Daley Dr. Troy MI US 48083",
     "country": "US",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:DF:F": {
-    "manufacturer": "VINGLOOP TECHNOLOGY LTD",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-09-11",
-    "address": "UNIT 910.9/F.TOWER 1 CHEUNGSHA WAN PLAZA 833 CHEUNG SHA WAN RD CHEUNG SHA WAN Hong Kong  HK 000000",
-    "country": "HK",
     "sources": [
       "IEEE"
     ]
@@ -648500,18 +648572,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:E2:7": {
-    "manufacturer": "Eurotronic Technology GmbH",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-09-22",
-    "address": "Südweg 1 Steinau  DE 36396",
-    "country": "DE",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:23:3": {
     "manufacturer": "TCL OPERATIONS POLSKA SP. Z O.O.",
     "registry": "MA-S",
@@ -648520,6 +648580,18 @@
     "registered_date": "2025-09-23",
     "address": "ul. MICKIEWICZA, 31/41, 96-300, ZYRARDOW, POLAN ZYRARDOW  PL 96-300 ",
     "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:E2:7": {
+    "manufacturer": "Eurotronic Technology GmbH",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-09-22",
+    "address": "Südweg 1 Steinau  DE 36396",
+    "country": "DE",
     "sources": [
       "IEEE"
     ]
@@ -648596,18 +648668,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:A9:5": {
-    "manufacturer": "Sentek Pty Ltd",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-10-28",
-    "address": "77 Magill Road Stepney SA AU 5069",
-    "country": "AU",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:F4:8": {
     "manufacturer": "FIBERNET LTD",
     "registry": "MA-S",
@@ -648628,6 +648688,18 @@
     "registered_date": "2025-10-23",
     "address": "Building 7, No.1510 Chuanqiao Road, China (Shanghai) Pilot Free Trade Zone Shanghai Shanghai CN 201206 ",
     "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:A9:5": {
+    "manufacturer": "Sentek Pty Ltd",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-10-28",
+    "address": "77 Magill Road Stepney SA AU 5069",
+    "country": "AU",
     "sources": [
       "IEEE"
     ]
@@ -648740,6 +648812,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:D5:5": {
+    "manufacturer": "Fairwinds Technologies",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-11-22",
+    "address": "6165 Guardian Gateway, Suites A-C  Aberdeen Proving Ground MD US 21005 ",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:E9:1": {
     "manufacturer": "RADIC Technologies, Inc.",
     "registry": "MA-S",
@@ -648752,25 +648836,13 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:02:A": {
-    "manufacturer": "DEUTA Werke GmbH",
+  "8C:1F:64:9A:D": {
+    "manufacturer": "Potter Electric Signal Co. LLC",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2025-11-26",
-    "address": "ET Bergisch Gladbach NRW DE 51465",
-    "country": "DE",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:D5:5": {
-    "manufacturer": "Fairwinds Technologies",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-11-22",
-    "address": "6165 Guardian Gateway, Suites A-C  Aberdeen Proving Ground MD US 21005 ",
+    "registered_date": "2025-12-03",
+    "address": "1609 Park 370 Place Hazelwood MO US 63043",
     "country": "US",
     "sources": [
       "IEEE"
@@ -648788,14 +648860,14 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:9A:D": {
-    "manufacturer": "Potter Electric Signal Co. LLC",
+  "8C:1F:64:02:A": {
+    "manufacturer": "DEUTA Werke GmbH",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2025-12-03",
-    "address": "1609 Park 370 Place Hazelwood MO US 63043",
-    "country": "US",
+    "registered_date": "2025-11-26",
+    "address": "ET Bergisch Gladbach NRW DE 51465",
+    "country": "DE",
     "sources": [
       "IEEE"
     ]
@@ -648824,6 +648896,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:E5:0": {
+    "manufacturer": "INVENTIA Sp. z o.o.",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-12-15",
+    "address": "Poleczki 23 Warszawa Mazowieckie PL 02-822",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:3D:F": {
     "manufacturer": "LimeSoft Co., Ltd.",
     "registry": "MA-S",
@@ -648844,18 +648928,6 @@
     "registered_date": "2025-08-20",
     "address": "105 Edgeview Drive Broomfield CO US 80021",
     "country": "US",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:E5:0": {
-    "manufacturer": "INVENTIA Sp. z o.o.",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-12-15",
-    "address": "Poleczki 23 Warszawa Mazowieckie PL 02-822",
-    "country": null,
     "sources": [
       "IEEE"
     ]
@@ -664352,18 +664424,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:7D:0": {
-    "manufacturer": "Tecsys do Brasil Industrial Ltda",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-06-11",
-    "address": "Rua Oros, 146 Sao Jose dos Campos SP BR 12237150 ",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:59:5": {
     "manufacturer": "Inspinia Technology s.r.o.",
     "registry": "MA-S",
@@ -664388,6 +664448,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:7D:0": {
+    "manufacturer": "Tecsys do Brasil Industrial Ltda",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-06-11",
+    "address": "Rua Oros, 146 Sao Jose dos Campos SP BR 12237150 ",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:37:D": {
     "manufacturer": "Season Electronics Ltd",
     "registry": "MA-S",
@@ -664395,30 +664467,6 @@
     "device_type": null,
     "registered_date": "2025-06-11",
     "address": "600 Nest Business Park  Havant Hampshire GB PO9 5TL",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:5E:D": {
-    "manufacturer": "DEUTA Werke GmbH",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-06-14",
-    "address": "ET Bergisch Gladbach NRW DE 51465",
-    "country": "DE",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:1F:9": {
-    "manufacturer": "TelecomWadi",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-06-19",
-    "address": "First Al Sheikh Zayed, Giza Governorate 3244530  Giza  EG 3244530 ",
     "country": null,
     "sources": [
       "IEEE"
@@ -664436,6 +664484,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:1F:9": {
+    "manufacturer": "TelecomWadi",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-06-19",
+    "address": "First Al Sheikh Zayed, Giza Governorate 3244530  Giza  EG 3244530 ",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:06:3": {
     "manufacturer": "Efftronics Systems (P) Ltd",
     "registry": "MA-S",
@@ -664448,18 +664508,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:F6:9": {
-    "manufacturer": "SUS Corporation",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-06-20",
-    "address": "6F, S-patio Bldg. 14-25 Minami-cho, Suruga-ku, Shizuoka city, Shizuoka JP 422-8067 ",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:96:B": {
     "manufacturer": "Vantageo Private Limited",
     "registry": "MA-S",
@@ -664468,6 +664516,18 @@
     "registered_date": "2025-06-18",
     "address": "617, Lodha Supremus II, Wagle Estate, Thane, Mumbai Maharastra IN 400604 ",
     "country": "IN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:5E:D": {
+    "manufacturer": "DEUTA Werke GmbH",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-06-14",
+    "address": "ET Bergisch Gladbach NRW DE 51465",
+    "country": "DE",
     "sources": [
       "IEEE"
     ]
@@ -664508,18 +664568,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:96:5": {
-    "manufacturer": "Potter Electric Signal Co. LLC",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-02-13",
-    "address": "5757 Phantom Drive Hazelwood MO US 63042",
-    "country": "US",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:3E:B": {
     "manufacturer": "Samwell International Inc",
     "registry": "MA-S",
@@ -664528,6 +664576,18 @@
     "registered_date": "2025-06-24",
     "address": "No. 317-1, Sec.2, An Kang Rd., Hsintien Dist New Taipei City  TW 231 ",
     "country": "TW",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:96:5": {
+    "manufacturer": "Potter Electric Signal Co. LLC",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-02-13",
+    "address": "5757 Phantom Drive Hazelwood MO US 63042",
+    "country": "US",
     "sources": [
       "IEEE"
     ]
@@ -664556,6 +664616,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:F6:9": {
+    "manufacturer": "SUS Corporation",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-06-20",
+    "address": "6F, S-patio Bldg. 14-25 Minami-cho, Suruga-ku, Shizuoka city, Shizuoka JP 422-8067 ",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:ED:7": {
     "manufacturer": "CS-Tech s.r.o.",
     "registry": "MA-S",
@@ -664564,18 +664636,6 @@
     "registered_date": "2025-07-03",
     "address": "Lazenska Usti nad Orlici Czech Republic CZ 56201",
     "country": "CZ",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:FE:E": {
-    "manufacturer": "Leap Info Systems Pvt. Ltd.",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-07-10",
-    "address": "301 Melinkeri, Plot no.4, Survey No.149/1A, ITI Road, Parihar Chowk, Aundh, Pune – 411007  Pune Maharashtra IN 411007 ",
-    "country": "IN",
     "sources": [
       "IEEE"
     ]
@@ -664592,18 +664652,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:DD:3": {
-    "manufacturer": "CHUGOKU ELECTRICAL INSTRUMENTS Co.,LTD.",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-07-10",
-    "address": "2-4-6,Tsurue,Fuchu-cho,Aki-gun, Hiroshima Japan JP 735-0008 ",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:D8:D": {
     "manufacturer": "Wi-Tronix, LLC",
     "registry": "MA-S",
@@ -664612,6 +664660,18 @@
     "registered_date": "2025-07-09",
     "address": "631 E Boughton Rd, Suite 240 Bolingbrook IL US 60440 ",
     "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "70:B3:D5:F5:7": {
+    "manufacturer": "Aplex Technology Inc.",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": "Media Player",
+    "registered_date": "2015-08-30",
+    "address": "15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",
+    "country": null,
     "sources": [
       "IEEE"
     ]
@@ -664652,13 +664712,13 @@
       "IEEE"
     ]
   },
-  "70:B3:D5:F5:7": {
+  "70:B3:D5:90:6": {
     "manufacturer": "Aplex Technology Inc.",
     "registry": "MA-S",
     "short_name": null,
     "device_type": "Media Player",
-    "registered_date": "2015-08-30",
-    "address": "15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",
+    "registered_date": "2016-04-17",
+    "address": "15F-1, No.186, Jian Yi Road Zhonghe District New Taipei City 235 TW  - ",
     "country": null,
     "sources": [
       "IEEE"
@@ -664676,50 +664736,26 @@
       "IEEE"
     ]
   },
-  "70:B3:D5:90:6": {
-    "manufacturer": "Aplex Technology Inc.",
+  "8C:1F:64:DD:3": {
+    "manufacturer": "CHUGOKU ELECTRICAL INSTRUMENTS Co.,LTD.",
     "registry": "MA-S",
     "short_name": null,
-    "device_type": "Media Player",
-    "registered_date": "2016-04-17",
-    "address": "15F-1, No.186, Jian Yi Road Zhonghe District New Taipei City 235 TW  - ",
+    "device_type": null,
+    "registered_date": "2025-07-10",
+    "address": "2-4-6,Tsurue,Fuchu-cho,Aki-gun, Hiroshima Japan JP 735-0008 ",
     "country": null,
     "sources": [
       "IEEE"
     ]
   },
-  "8C:1F:64:1F:C": {
-    "manufacturer": "Yu Heng Electric CO. TD",
+  "8C:1F:64:FE:E": {
+    "manufacturer": "Leap Info Systems Pvt. Ltd.",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2025-07-15",
-    "address": "No. 8, Gongye 2nd Road, Renwu District,  Kaohiung  City  Taiwan  CN 814  ",
-    "country": "CN",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:CD:0": {
-    "manufacturer": "REO AG",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-07-22",
-    "address": "Brühlerstr. 100 Solingen  DE 42657",
-    "country": "DE",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:A2:0": {
-    "manufacturer": "Intenseye Inc.",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-07-17",
-    "address": "1250 Broadway Suite 401 New York NY US 10001",
-    "country": "US",
+    "registered_date": "2025-07-10",
+    "address": "301 Melinkeri, Plot no.4, Survey No.149/1A, ITI Road, Parihar Chowk, Aundh, Pune – 411007  Pune Maharashtra IN 411007 ",
+    "country": "IN",
     "sources": [
       "IEEE"
     ]
@@ -664731,6 +664767,18 @@
     "device_type": null,
     "registered_date": "2025-07-15",
     "address": "3rd Floor, Building 1, No. 12 West Ring Middle Road, Beijing Economic and Technological Development Zone Beijing Beijing CN 100176 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:1F:C": {
+    "manufacturer": "Yu Heng Electric CO. TD",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-07-15",
+    "address": "No. 8, Gongye 2nd Road, Renwu District,  Kaohiung  City  Taiwan  CN 814  ",
     "country": "CN",
     "sources": [
       "IEEE"
@@ -664772,6 +664820,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:A2:0": {
+    "manufacturer": "Intenseye Inc.",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-07-17",
+    "address": "1250 Broadway Suite 401 New York NY US 10001",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:6D:1": {
     "manufacturer": "Smith meter Inc",
     "registry": "MA-S",
@@ -664780,6 +664840,18 @@
     "registered_date": "2025-07-19",
     "address": "1602 Wagner Ave Erie  US 16510",
     "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:CD:0": {
+    "manufacturer": "REO AG",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-07-22",
+    "address": "Brühlerstr. 100 Solingen  DE 42657",
+    "country": "DE",
     "sources": [
       "IEEE"
     ]
@@ -664892,30 +664964,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:9A:3": {
-    "manufacturer": "Fortus",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-08-13",
-    "address": "32 Lavery Avenue Dublin Dublin IE D12 A611",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:69:0": {
-    "manufacturer": "Potter Electric Signal Co. LLC",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-08-21",
-    "address": "1609 Park 370 Place Hazelwood MO US 63042",
-    "country": "US",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:75:0": {
     "manufacturer": "Coral Infratel Pvt Ltd",
     "registry": "MA-S",
@@ -664924,6 +664972,18 @@
     "registered_date": "2025-08-18",
     "address": "First Floor, 144 Subhash  Nagar Rohtak Haryana IN 124001 ",
     "country": "IN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:9A:3": {
+    "manufacturer": "Fortus",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-08-13",
+    "address": "32 Lavery Avenue Dublin Dublin IE D12 A611",
+    "country": null,
     "sources": [
       "IEEE"
     ]
@@ -664947,6 +665007,18 @@
     "device_type": null,
     "registered_date": "2025-08-22",
     "address": "5817 La Colonia San Antonio TX US 78218",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:69:0": {
+    "manufacturer": "Potter Electric Signal Co. LLC",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-08-21",
+    "address": "1609 Park 370 Place Hazelwood MO US 63042",
     "country": "US",
     "sources": [
       "IEEE"
@@ -665000,18 +665072,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:94:4": {
-    "manufacturer": "BRS Sistemas Eletrônicos",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-09-17",
-    "address": "Rua Capistrano de Abreu, 68 Canoas RS BR 92120130 ",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:B7:E": {
     "manufacturer": "Maven Pet Inc",
     "registry": "MA-S",
@@ -665024,14 +665084,14 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:75:E": {
-    "manufacturer": "YONNET BILISIM YAZ. EGT. VE DAN. HIZ. TIC. A.S.",
+  "8C:1F:64:94:4": {
+    "manufacturer": "BRS Sistemas Eletrônicos",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2025-09-26",
-    "address": "CUMHURIYET MAH. ISTANBUL  TR 34870",
-    "country": "TR",
+    "registered_date": "2025-09-17",
+    "address": "Rua Capistrano de Abreu, 68 Canoas RS BR 92120130 ",
+    "country": null,
     "sources": [
       "IEEE"
     ]
@@ -665060,6 +665120,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:75:E": {
+    "manufacturer": "YONNET BILISIM YAZ. EGT. VE DAN. HIZ. TIC. A.S.",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-09-26",
+    "address": "CUMHURIYET MAH. ISTANBUL  TR 34870",
+    "country": "TR",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:6A:7": {
     "manufacturer": "MobileMustHave",
     "registry": "MA-S",
@@ -665079,6 +665151,18 @@
     "device_type": null,
     "registered_date": "2025-10-06",
     "address": "Hasdrubal Bellegard, 400, CIC Curitiba Paraná BR 81460-120 ",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:65:2": {
+    "manufacturer": "TOKYO INTERPHONE CO.,LTD.",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-10-06",
+    "address": "8F, JS Shibuya Building 3-8-10 Shibuya, Shibuya-ku TOKYO  JP 150-0002 ",
     "country": null,
     "sources": [
       "IEEE"
@@ -665108,25 +665192,13 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:65:2": {
-    "manufacturer": "TOKYO INTERPHONE CO.,LTD.",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-10-06",
-    "address": "8F, JS Shibuya Building 3-8-10 Shibuya, Shibuya-ku TOKYO  JP 150-0002 ",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:65:A": {
-    "manufacturer": "YUYAMA MFG Co.,Ltd",
+  "8C:1F:64:78:4": {
+    "manufacturer": "MAYSUN CORPORATION",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
     "registered_date": "2025-10-21",
-    "address": "1-4-30 MEISHINGUCHI,TOYONAKA OSAKA JP 561-0841 ",
+    "address": "966-2 Gokanjima Fuji-shi Shizuoka-ken JP 416-0946",
     "country": null,
     "sources": [
       "IEEE"
@@ -665144,13 +665216,13 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:78:4": {
-    "manufacturer": "MAYSUN CORPORATION",
+  "8C:1F:64:65:A": {
+    "manufacturer": "YUYAMA MFG Co.,Ltd",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
     "registered_date": "2025-10-21",
-    "address": "966-2 Gokanjima Fuji-shi Shizuoka-ken JP 416-0946",
+    "address": "1-4-30 MEISHINGUCHI,TOYONAKA OSAKA JP 561-0841 ",
     "country": null,
     "sources": [
       "IEEE"
@@ -665216,18 +665288,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:ED:C": {
-    "manufacturer": "Infosoft Digital Design and Services P L",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-11-25",
-    "address": "484, SECTOR-8 ,IMT MANESER,GURGAONMANESER GURGAON Haryana IN 122050 ",
-    "country": "IN",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:17:8": {
     "manufacturer": "Attack do Brasil Ind Com Apar de Som LTDA",
     "registry": "MA-S",
@@ -665236,6 +665296,30 @@
     "registered_date": "2025-11-22",
     "address": "AV AYRTON SENNA DA SILVA, 400 – PQ INDL ZONA OESTE Apucarana Parana BR 86803-570 ",
     "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:15:6": {
+    "manufacturer": "Grinn Sp. z o.o.",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-12-02",
+    "address": "Strzegomska 140A Wrocław  PL 54-429",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:ED:C": {
+    "manufacturer": "Infosoft Digital Design and Services P L",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-11-25",
+    "address": "484, SECTOR-8 ,IMT MANESER,GURGAONMANESER GURGAON Haryana IN 122050 ",
+    "country": "IN",
     "sources": [
       "IEEE"
     ]
@@ -665264,14 +665348,14 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:15:6": {
-    "manufacturer": "Grinn Sp. z o.o.",
+  "8C:1F:64:1A:C": {
+    "manufacturer": "Unitron Systems b.v.",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
     "registered_date": "2025-12-02",
-    "address": "Strzegomska 140A Wrocław  PL 54-429",
-    "country": null,
+    "address": "SCHANSESTRAAT 7 IJzendijke  NL 4515 RN",
+    "country": "RN",
     "sources": [
       "IEEE"
     ]
@@ -665288,18 +665372,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:1A:C": {
-    "manufacturer": "Unitron Systems b.v.",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-12-02",
-    "address": "SCHANSESTRAAT 7 IJzendijke  NL 4515 RN",
-    "country": "RN",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:B5:0": {
     "manufacturer": "Kinemetrics, Inc.",
     "registry": "MA-S",
@@ -665307,30 +665379,6 @@
     "device_type": null,
     "registered_date": "2025-12-04",
     "address": "222 Vista Avenue Pasadena CA US 91107",
-    "country": "US",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:31:D": {
-    "manufacturer": "Tech Mobility Aps",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-12-09",
-    "address": "Lille Frederikslund 2 Holte  DK 2840",
-    "country": "DK",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:D2:2": {
-    "manufacturer": "Nine Fives LLC",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-12-10",
-    "address": "522 W RIVERSIDE AVE Spokane WA US 99201",
     "country": "US",
     "sources": [
       "IEEE"
@@ -665348,6 +665396,30 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:60:6": {
+    "manufacturer": "NodOn SAS",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-12-11",
+    "address": "121 rue des Hêtres Saint Cyr en Val Loiret FR 45590",
+    "country": "FR",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:D2:2": {
+    "manufacturer": "Nine Fives LLC",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-12-10",
+    "address": "522 W RIVERSIDE AVE Spokane WA US 99201",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:7A:9": {
     "manufacturer": "FemtoTools AG",
     "registry": "MA-S",
@@ -665360,6 +665432,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:31:D": {
+    "manufacturer": "Tech Mobility Aps",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-12-09",
+    "address": "Lille Frederikslund 2 Holte  DK 2840",
+    "country": "DK",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:45:8": {
     "manufacturer": "AooGee Controls Co., LTD.",
     "registry": "MA-S",
@@ -665368,18 +665452,6 @@
     "registered_date": "2025-12-15",
     "address": "Siming District office building 14, Fu Lian Xiamen Fujian CN 361000 ",
     "country": "CN",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:60:6": {
-    "manufacturer": "NodOn SAS",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-12-11",
-    "address": "121 rue des Hêtres Saint Cyr en Val Loiret FR 45590",
-    "country": "FR",
     "sources": [
       "IEEE"
     ]
@@ -665404,6 +665476,18 @@
     "registered_date": "2025-12-22",
     "address": "No. 699 Jinshang Road, Jinxi Town, Kunshan City, Jiangsu Province Kunshan  Jiangsu CN 215300 ",
     "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:C8:4": {
+    "manufacturer": "Luceor",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-12-26",
+    "address": "3 Rue Michael Faraday Montigny-le-Bretonneux  FR 78180",
+    "country": "FR",
     "sources": [
       "IEEE"
     ]
@@ -681020,18 +681104,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:87:0": {
-    "manufacturer": "Chengdu Xiuwei TechnologyDevelopment Co., Ltd",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-05-24",
-    "address": "10th Floor, Building 10, No. 8 Guangfu Road, Qingyang District Chengdu City Please Select CN 610073 ",
-    "country": "CN",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:B1:F": {
     "manufacturer": "wincker international enterprise co., ltd",
     "registry": "MA-S",
@@ -681040,6 +681112,18 @@
     "registered_date": "2025-05-22",
     "address": "1FL No. 345 Yen Shou St., Taipei, Taiwan Taipei  TW 10577 ",
     "country": "TW",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:87:0": {
+    "manufacturer": "Chengdu Xiuwei TechnologyDevelopment Co., Ltd",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-05-24",
+    "address": "10th Floor, Building 10, No. 8 Guangfu Road, Qingyang District Chengdu City Please Select CN 610073 ",
+    "country": "CN",
     "sources": [
       "IEEE"
     ]
@@ -681224,18 +681308,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:42:D": {
-    "manufacturer": "Jemac Sweden AB",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-07-15",
-    "address": "Trångsundsvägen 20A Kalmar  SE 39356",
-    "country": "SE",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:53:3": {
     "manufacturer": "Boeing India Private Limited",
     "registry": "MA-S",
@@ -681244,6 +681316,18 @@
     "registered_date": "2025-07-11",
     "address": "Plot No: 55-B,56,57,59  Hitech-Defence and Aerospace park, Aerospace Sector, Unachur Village, Yelahanka Taluk, Bangaloe North Bengaluru Karnataka IN 562149 ",
     "country": "IN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:42:D": {
+    "manufacturer": "Jemac Sweden AB",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-07-15",
+    "address": "Trångsundsvägen 20A Kalmar  SE 39356",
+    "country": "SE",
     "sources": [
       "IEEE"
     ]
@@ -681320,6 +681404,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:A9:D": {
+    "manufacturer": "Aegex Technologies LLC Magyarországi Fióktelepe",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-08-01",
+    "address": "Tildy Zoltán utca Pécs Baranya HU 7632",
+    "country": "HU",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:6A:6": {
     "manufacturer": "Q (Cue), Inc.",
     "registry": "MA-S",
@@ -681340,18 +681436,6 @@
     "registered_date": "2025-08-01",
     "address": "3rd Floor, Building 19, Guanghua Pioneer Park, No. 18, Anningzhuang East Road, Beijing Haidian District CN 100085 ",
     "country": "CN",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:A9:D": {
-    "manufacturer": "Aegex Technologies LLC Magyarországi Fióktelepe",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-08-01",
-    "address": "Tildy Zoltán utca Pécs Baranya HU 7632",
-    "country": "HU",
     "sources": [
       "IEEE"
     ]
@@ -681464,6 +681548,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:0D:0": {
+    "manufacturer": "Lumiplan-Duhamel",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-09-13",
+    "address": "215 rue Guynemer Le versoud  FR 38420",
+    "country": "FR",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:B8:0": {
     "manufacturer": "Private",
     "registry": "MA-S",
@@ -681484,18 +681580,6 @@
     "registered_date": "2025-09-17",
     "address": "336 36th Street # 366 Bellingham WA US 98225",
     "country": "US",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:0D:0": {
-    "manufacturer": "Lumiplan-Duhamel",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-09-13",
-    "address": "215 rue Guynemer Le versoud  FR 38420",
-    "country": "FR",
     "sources": [
       "IEEE"
     ]
@@ -681524,18 +681608,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:29:C": {
-    "manufacturer": "Thales Nederland BV",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-10-03",
-    "address": "Haaksbergerstraat 49 Hengelo Overijssel NL 7554PA",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
   "00:1B:C5:0C:6": {
     "manufacturer": "CyanConnode",
     "registry": "MA-S",
@@ -681543,6 +681615,18 @@
     "device_type": null,
     "registered_date": "2013-11-10",
     "address": "Suite 2, Ground Floor, The Jeffreys Building, Cowley Road Milton Cambridge GB CB4 0DS ",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:29:C": {
+    "manufacturer": "Thales Nederland BV",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-10-03",
+    "address": "Haaksbergerstraat 49 Hengelo Overijssel NL 7554PA",
     "country": null,
     "sources": [
       "IEEE"
@@ -681608,30 +681692,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:84:0": {
-    "manufacturer": "InfoMac Sp. z o.o. Sp.k.",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-11-24",
-    "address": "UL. WOJSKA POLSKIEGO 6 Szczecinek zachodniopomorskie PL 78-400",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:B3:1": {
-    "manufacturer": "RSC",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-11-25",
-    "address": "36 27th Street, Umm Suqeim 3 Dubai Dubai AE 00000 ",
-    "country": "AE",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:1A:E": {
     "manufacturer": "Bounce Imaging",
     "registry": "MA-S",
@@ -681640,6 +681700,18 @@
     "registered_date": "2025-11-18",
     "address": "247 Cayuga Rd., Suite 15e Cheektowaga NY US 14225 ",
     "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:84:0": {
+    "manufacturer": "InfoMac Sp. z o.o. Sp.k.",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-11-24",
+    "address": "UL. WOJSKA POLSKIEGO 6 Szczecinek zachodniopomorskie PL 78-400",
+    "country": null,
     "sources": [
       "IEEE"
     ]
@@ -681656,14 +681728,14 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:C3:4": {
-    "manufacturer": "Chengdu Xinyuandi Technology Co., Ltd.",
+  "8C:1F:64:B3:1": {
+    "manufacturer": "RSC",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2025-11-28",
-    "address": "No. 7, Tianxianqiao North Road, Jinjiang District, Chengdu, Sichuan Province, China Chengdu  CN 610021 ",
-    "country": "CN",
+    "registered_date": "2025-11-25",
+    "address": "36 27th Street, Umm Suqeim 3 Dubai Dubai AE 00000 ",
+    "country": "AE",
     "sources": [
       "IEEE"
     ]
@@ -681680,14 +681752,14 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:A0:C": {
-    "manufacturer": "Produkcija studio C.P.G d.o.o.",
+  "8C:1F:64:C3:4": {
+    "manufacturer": "Chengdu Xinyuandi Technology Co., Ltd.",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2025-12-03",
-    "address": "Svetice 23 Zagreb Zagreb HR 10000",
-    "country": "HR",
+    "registered_date": "2025-11-28",
+    "address": "No. 7, Tianxianqiao North Road, Jinjiang District, Chengdu, Sichuan Province, China Chengdu  CN 610021 ",
+    "country": "CN",
     "sources": [
       "IEEE"
     ]
@@ -681712,6 +681784,18 @@
     "registered_date": "2025-12-09",
     "address": "Room 705, 7th Floor, Unit 1, Building 1, Intellectual Property Financial Tower, No. 20 Jitai Road, Hi-Tech Zone Chengdu  SiChuan CN 610000 ",
     "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:A0:C": {
+    "manufacturer": "Produkcija studio C.P.G d.o.o.",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-12-03",
+    "address": "Svetice 23 Zagreb Zagreb HR 10000",
+    "country": "HR",
     "sources": [
       "IEEE"
     ]
@@ -681760,6 +681844,18 @@
     "registered_date": "2025-12-24",
     "address": "4-1-1 Kamikodanaka, Nakahara-ku Kawasaki-shi Kanagawa JP 211-8588 ",
     "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:BD:0": {
+    "manufacturer": "Mesa Labs, Inc.",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-12-26",
+    "address": "12100 West 6th Ave. Lakewood CO US 80228",
+    "country": "US",
     "sources": [
       "IEEE"
     ]
@@ -697148,14 +697244,14 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:41:5": {
-    "manufacturer": "OnAsset Intelligence",
+  "8C:1F:64:68:E": {
+    "manufacturer": "Oriental Electronics, Inc.",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2025-05-22",
-    "address": "8407 Sterling Street Irving TX US 75063",
-    "country": "US",
+    "registered_date": "2025-05-29",
+    "address": "2-4-1 Tanabe-Chuo Kyo-Tanabe Kyoto JP 610-0334",
+    "country": null,
     "sources": [
       "IEEE"
     ]
@@ -697184,25 +697280,13 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:68:E": {
-    "manufacturer": "Oriental Electronics, Inc.",
+  "8C:1F:64:41:5": {
+    "manufacturer": "OnAsset Intelligence",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2025-05-29",
-    "address": "2-4-1 Tanabe-Chuo Kyo-Tanabe Kyoto JP 610-0334",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:C2:2": {
-    "manufacturer": "Pulcro.io LLC",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-05-29",
-    "address": "551 S IH 35, Ste 300 Round Rock TX US 78664 ",
+    "registered_date": "2025-05-22",
+    "address": "8407 Sterling Street Irving TX US 75063",
     "country": "US",
     "sources": [
       "IEEE"
@@ -697220,6 +697304,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:C2:2": {
+    "manufacturer": "Pulcro.io LLC",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-05-29",
+    "address": "551 S IH 35, Ste 300 Round Rock TX US 78664 ",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:6C:A": {
     "manufacturer": "Melissa Climate Jsc",
     "registry": "MA-S",
@@ -697228,18 +697324,6 @@
     "registered_date": "2025-06-14",
     "address": "Gen. Gurko 4 Street Sofia  BG 1000",
     "country": "BG",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:B2:D": {
-    "manufacturer": "wonder meditec",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-06-19",
-    "address": "2F, 12-11, Seonjam-ro, Seongbuk-gu Seoul, Korea  KR 02836 ",
-    "country": "KR",
     "sources": [
       "IEEE"
     ]
@@ -697256,14 +697340,14 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:F4:A": {
-    "manufacturer": "In-lite Design BV",
+  "8C:1F:64:B2:D": {
+    "manufacturer": "wonder meditec",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2025-06-26",
-    "address": "Stephensonweg 18 Gorinchem Zuid-Holland NL 4207 HB",
-    "country": "HB",
+    "registered_date": "2025-06-19",
+    "address": "2F, 12-11, Seonjam-ro, Seongbuk-gu Seoul, Korea  KR 02836 ",
+    "country": "KR",
     "sources": [
       "IEEE"
     ]
@@ -697316,6 +697400,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:F4:A": {
+    "manufacturer": "In-lite Design BV",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-06-26",
+    "address": "Stephensonweg 18 Gorinchem Zuid-Holland NL 4207 HB",
+    "country": "HB",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:27:5": {
     "manufacturer": "IDA North America Inc.",
     "registry": "MA-S",
@@ -697340,18 +697436,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:05:7": {
-    "manufacturer": "Shenzhen Broadradio RFID Technology Co., Ltd",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-07-14",
-    "address": "B222, 2nd Floor, Building B, Fuhai Technology Industrial Park shenzhen guangdong CN 5178000 ",
-    "country": "CN",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "70:B3:D5:FF:3": {
     "manufacturer": "Aplex Technology Inc.",
     "registry": "MA-S",
@@ -697364,18 +697448,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:57:5": {
-    "manufacturer": "Yu Heng Electric CO. TD",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2021-05-16",
-    "address": "No 8 , Gongye 2nd Rd., Renwu Industry Park Kaohsiung Kaohsiung City TW 814 ",
-    "country": "TW",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "70:B3:D5:65:C": {
     "manufacturer": "Aplex Technology Inc.",
     "registry": "MA-S",
@@ -697384,6 +697456,30 @@
     "registered_date": "2015-02-22",
     "address": "15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",
     "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:05:7": {
+    "manufacturer": "Shenzhen Broadradio RFID Technology Co., Ltd",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-07-14",
+    "address": "B222, 2nd Floor, Building B, Fuhai Technology Industrial Park shenzhen guangdong CN 5178000 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:57:5": {
+    "manufacturer": "Yu Heng Electric CO. TD",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2021-05-16",
+    "address": "No 8 , Gongye 2nd Rd., Renwu Industry Park Kaohsiung Kaohsiung City TW 814 ",
+    "country": "TW",
     "sources": [
       "IEEE"
     ]
@@ -697688,18 +697784,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:4B:3": {
-    "manufacturer": "XYZ Digital Private Limited",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-10-28",
-    "address": "KH NO 1126 GROUND FLOOR STREET NO 17 VILLAGE RITHALA LANDMARK HONDA SHOW ROOM, North Delhi Rohini Delhi IN 110085 ",
-    "country": "IN",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:E3:7": {
     "manufacturer": "RADA Electronics Industries Ltd.",
     "registry": "MA-S",
@@ -697708,6 +697792,18 @@
     "registered_date": "2025-10-29",
     "address": "7 Gibory Israel St. Netanya  IL 42504",
     "country": "IL",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:4B:3": {
+    "manufacturer": "XYZ Digital Private Limited",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-10-28",
+    "address": "KH NO 1126 GROUND FLOOR STREET NO 17 VILLAGE RITHALA LANDMARK HONDA SHOW ROOM, North Delhi Rohini Delhi IN 110085 ",
+    "country": "IN",
     "sources": [
       "IEEE"
     ]
@@ -697736,18 +697832,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:7C:D": {
-    "manufacturer": "Fugro Technology B.V.",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-03-27",
-    "address": "Prismastraat 3 Nootdorp  NL 2631RT",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:A7:4": {
     "manufacturer": "Hiwin Mikrosystem Corp.",
     "registry": "MA-S",
@@ -697756,18 +697840,6 @@
     "registered_date": "2025-11-04",
     "address": "NO 6 JINGKE CENTRAL RD  TAICHUNG CITY TAIWAN 40841 TAICHUNG  TW 40841",
     "country": "TW",
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:DD:D": {
-    "manufacturer": "Irmos Technologies AG",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-11-06",
-    "address": "Technoparkstrasse 1 Zürich  CH 8005",
-    "country": "CH",
     "sources": [
       "IEEE"
     ]
@@ -697784,14 +697856,26 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:60:F": {
-    "manufacturer": "SAEL SRL",
+  "8C:1F:64:7C:D": {
+    "manufacturer": "Fugro Technology B.V.",
     "registry": "MA-S",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2025-11-18",
-    "address": "Via Dei Genieri, 31 Torri di Quartesolo Vicenza IT 36040 ",
-    "country": "IT",
+    "registered_date": "2025-03-27",
+    "address": "Prismastraat 3 Nootdorp  NL 2631RT",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:DD:D": {
+    "manufacturer": "Irmos Technologies AG",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-11-06",
+    "address": "Technoparkstrasse 1 Zürich  CH 8005",
+    "country": "CH",
     "sources": [
       "IEEE"
     ]
@@ -697816,6 +697900,18 @@
     "registered_date": "2025-11-13",
     "address": "Sensing House, Shannon Free Zone East Shannon Co. Clare IE V14 V99 ",
     "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:60:F": {
+    "manufacturer": "SAEL SRL",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-11-18",
+    "address": "Via Dei Genieri, 31 Torri di Quartesolo Vicenza IT 36040 ",
+    "country": "IT",
     "sources": [
       "IEEE"
     ]
@@ -697856,18 +697952,6 @@
       "IEEE"
     ]
   },
-  "8C:1F:64:CC:8": {
-    "manufacturer": "Sicon srl",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-12-03",
-    "address": "Via Sila 1/3 Isola Vicentina Vicenza IT 36033",
-    "country": "IT",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "8C:1F:64:A1:D": {
     "manufacturer": "MYIR Electronics Limited",
     "registry": "MA-S",
@@ -697876,6 +697960,18 @@
     "registered_date": "2025-12-02",
     "address": "Room 04, 6th Floor, Building No.2, Fada Road, Yunli Smart Park, Bantian, Longgang District, Shenzhen, Guangdong, China Shenzhen Guangdong CN 518129 ",
     "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:CC:8": {
+    "manufacturer": "Sicon srl",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-12-03",
+    "address": "Via Sila 1/3 Isola Vicentina Vicenza IT 36033",
+    "country": "IT",
     "sources": [
       "IEEE"
     ]
@@ -697904,6 +698000,18 @@
       "IEEE"
     ]
   },
+  "8C:1F:64:49:0": {
+    "manufacturer": "SAMSON CO.,LTD.",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2025-12-15",
+    "address": "3-4-15 YAHATA-CHO Kanonji-City Kagawa JP 768-8602",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:C2:6": {
     "manufacturer": "IRONWOOD ELECTRONICS",
     "registry": "MA-S",
@@ -697923,18 +698031,6 @@
     "device_type": null,
     "registered_date": "2025-12-17",
     "address": "Tachibana Shinjuku Bldg. 3F, 3-2-26 Nishi-Shinjuku Tokyo Shinjuku-ku JP 160-0023 ",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "8C:1F:64:49:0": {
-    "manufacturer": "SAMSON CO.,LTD.",
-    "registry": "MA-S",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2025-12-15",
-    "address": "3-4-15 YAHATA-CHO Kanonji-City Kagawa JP 768-8602",
     "country": null,
     "sources": [
       "IEEE"
@@ -719096,6 +719192,18 @@
       "IEEE"
     ]
   },
+  "00:50:C2:DA:B": {
+    "manufacturer": "Aplex Technology Inc.",
+    "registry": "IAB",
+    "short_name": null,
+    "device_type": "Media Player",
+    "registered_date": "2011-01-23",
+    "address": "15F-1, No.186, Jian Yi Road Zhonghe District New Taipei City 235 TW  - ",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
   "40:D8:55:00:C": {
     "manufacturer": "Aplex Technology Inc.",
     "registry": "IAB",
@@ -719127,18 +719235,6 @@
     "device_type": "Media Player",
     "registered_date": "2011-04-17",
     "address": "15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "00:50:C2:DA:B": {
-    "manufacturer": "Aplex Technology Inc.",
-    "registry": "IAB",
-    "short_name": null,
-    "device_type": "Media Player",
-    "registered_date": "2011-01-23",
-    "address": "15F-1, No.186, Jian Yi Road Zhonghe District New Taipei City 235 TW  - ",
     "country": null,
     "sources": [
       "IEEE"
@@ -730628,24 +730724,24 @@
       "IEEE"
     ]
   },
-  "00:50:C2:B4:9": {
-    "manufacturer": "Aplex Technology Inc.",
-    "registry": "IAB",
-    "short_name": null,
-    "device_type": "Media Player",
-    "registered_date": "2009-09-20",
-    "address": "15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
   "40:D8:55:18:A": {
     "manufacturer": "Aplex Technology Inc.",
     "registry": "IAB",
     "short_name": null,
     "device_type": "Media Player",
     "registered_date": "2013-10-06",
+    "address": "15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "00:50:C2:B4:9": {
+    "manufacturer": "Aplex Technology Inc.",
+    "registry": "IAB",
+    "short_name": null,
+    "device_type": "Media Player",
+    "registered_date": "2009-09-20",
     "address": "15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",
     "country": null,
     "sources": [
@@ -741128,24 +741224,24 @@
       "IEEE"
     ]
   },
-  "00:50:C2:F0:8": {
-    "manufacturer": "Aplex Technology Inc.",
-    "registry": "IAB",
-    "short_name": null,
-    "device_type": "Media Player",
-    "registered_date": "2011-12-25",
-    "address": "15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
   "40:D8:55:06:0": {
     "manufacturer": "Aplex Technology Inc.",
     "registry": "IAB",
     "short_name": null,
     "device_type": "Media Player",
     "registered_date": "2012-12-05",
+    "address": "15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "00:50:C2:F0:8": {
+    "manufacturer": "Aplex Technology Inc.",
+    "registry": "IAB",
+    "short_name": null,
+    "device_type": "Media Player",
+    "registered_date": "2011-12-25",
     "address": "15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ",
     "country": null,
     "sources": [

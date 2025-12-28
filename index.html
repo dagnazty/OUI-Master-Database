@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark-night">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +8,11 @@
   <link rel="icon" type="image/png" href="OUI Master Database.png">
   <link rel="apple-touch-icon" href="OUI Master Database.png">
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
     /* ============================================
        THEME: DARK NIGHT (Default)
@@ -433,7 +438,9 @@
     }
 
     @keyframes spin {
-      to { transform: rotate(360deg); }
+      to {
+        transform: rotate(360deg);
+      }
     }
 
     .error {
@@ -486,6 +493,7 @@
     }
   </style>
 </head>
+
 <body>
   <div class="theme-switcher">
     <select class="theme-select" id="theme-select">
@@ -525,14 +533,8 @@
     </header>
 
     <div class="search-box">
-      <input
-        type="text"
-        class="search-input"
-        id="search"
-        placeholder="Search MAC address or manufacturer..."
-        autocomplete="off"
-        spellcheck="false"
-      >
+      <input type="text" class="search-input" id="search" placeholder="Search MAC address or manufacturer..."
+        autocomplete="off" spellcheck="false">
       <p class="search-hint">
         Try: <code>3C:D9:2B</code> or <code>Apple</code> or <code>AA:BB:CC:DD:EE:FF</code>
       </p>
@@ -547,14 +549,30 @@
 
     <footer>
       <p>
-        <a href="https://github.com/Ringmast4r/OUI-Master-Database">GitHub Repository</a> |
+        <strong>Credits:</strong> Original database by <a
+          href="https://github.com/Ringmast4r/OUI-Master-Database">Ringmast4r</a> |
+        Fork maintained by <a href="https://dagnazty.dev/">dagnazty</a>
+      </p>
+      <p style="margin-top: 8px;">
+        <a href="https://github.com/dagnazty/OUI-Master-Database">GitHub Repository</a> |
         Data from IEEE, Wireshark, Nmap
       </p>
       <p style="margin-top: 8px;">
-        Download:
+        <strong>Downloads:</strong>
         <a href="LISTS/master_oui.csv">CSV</a> |
         <a href="LISTS/master_oui.json">JSON</a> |
-        <a href="LISTS/master_oui.txt">TXT</a>
+        <a href="LISTS/master_oui.txt">TXT</a> |
+        <a href="LISTS/master_oui.db">SQLite</a>
+      </p>
+      <p style="margin-top: 12px;">
+        <strong>📡 API for ESP32/Raspberry Pi:</strong>
+        <code
+          style="background: var(--bg-elevated); padding: 2px 6px; border-radius: 4px;">GET /api/{PREFIX}.json</code>
+      </p>
+      <p style="margin-top: 4px; font-size: 0.8rem;">
+        Example: <a href="api/3C.json"><code>api/3C.json</code></a> → All OUIs starting with 3C:XX:XX |
+        <a href="examples/">View Examples</a> |
+        <a href="api/index.json">API Index</a>
       </p>
     </footer>
   </div>
@@ -642,7 +660,7 @@
 
       if (isMACSearch && normalized.length >= 6) {
         // Exact OUI lookup
-        const ouiKey = `${normalized.substr(0,2)}:${normalized.substr(2,2)}:${normalized.substr(4,2)}`;
+        const ouiKey = `${normalized.substr(0, 2)}:${normalized.substr(2, 2)}:${normalized.substr(4, 2)}`;
         if (ouiDB[ouiKey]) {
           results = [{ oui: ouiKey, ...ouiDB[ouiKey] }];
         }
@@ -798,4 +816,5 @@
     loadDatabase();
   </script>
 </body>
+
 </html>

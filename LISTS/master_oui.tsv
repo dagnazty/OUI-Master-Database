@@ -7780,6 +7780,7 @@ D0:2C:39	Cisco Systems, Inc	MA-L	Cisco	2025-12-19	IEEE+Wireshark
 80:BF:21	vivo Mobile Communication Co., Ltd.	MA-L		2025-12-23	IEEE
 D0:B3:24	Apple, Inc.	MA-L		2025-12-23	IEEE
 18:69:45	TP-Link Systems Inc.	MA-L		2025-12-24	IEEE
+48:76:96	Huaan Zhongyun Co., Ltd.	MA-L		2025-12-26	IEEE
 00:01:30	Extreme Networks Headquarters	MA-L	ExtremeNetwo	2000-09-08	IEEE+Wireshark+Nmap
 FC:0A:81	Extreme Networks Headquarters	MA-L	ExtremeNetwo	2011-11-17	IEEE+Wireshark+Nmap
 00:74:9C	Ruijie Networks Co.,LTD	MA-L	RuijieNetwor	2016-05-26	IEEE+Wireshark+Nmap
@@ -30927,6 +30928,8 @@ C0:A4:B9	Sichuan AI-Link Technology Co., Ltd.	MA-L	SichuanAILin	2025-12-19	IEEE+
 C4:49:1B	Apple, Inc.	MA-L		2025-12-23	IEEE
 80:47:15	Apple, Inc.	MA-L		2025-12-23	IEEE
 7C:D1:AD	Apple, Inc.	MA-L		2025-12-23	IEEE
+08:02:99	HC Corporation	MA-L		2025-12-26	IEEE
+80:77:86	IEEE Registration Authority	MA-L		2025-12-27	IEEE
 C8:5C:E2	IEEE Registration Authority	MA-L		2023-07-19	IEEE+Nmap
 DC:EE:14	ADT Technology	MA-L	ADTTechnolog	2023-07-19	IEEE+Wireshark+Nmap
 10:FF:E0	Giga-Byte Technology Co.,Ltd.	MA-L	GigaByteTech	2023-07-20	IEEE+Wireshark+Nmap
@@ -38626,6 +38629,8 @@ AC:40:1E	vivo Mobile Communication Co., Ltd.	MA-L		2025-12-23	IEEE
 80:1D:39	Apple, Inc.	MA-L		2025-12-23	IEEE
 CC:72:2A	Apple, Inc.	MA-L		2025-12-23	IEEE
 58:D8:12	TP-Link Systems Inc.	MA-L		2025-12-24	IEEE
+64:D4:F0	NETVUE，INC.	MA-L		2025-12-26	IEEE
+14:AE:E0	ETHERNEXION NETWORKS PTE. LTD.	MA-L		2025-12-26	IEEE
 C8:5C:E2:7	SYNERGY SYSTEMS AND SOLUTIONS	MA-M		2023-07-19	IEEE
 74:1A:E0:9	Private	MA-M		2017-07-16	IEEE
 C8:5C:E2:A	San Telequip (P) Ltd.	MA-M		2023-07-19	IEEE
@@ -39890,6 +39895,7 @@ B4:AB:F3:B	Vissonic Electronics Limited	MA-M		2025-12-18	IEEE
 B4:AB:F3:8	Stravik Technologies LLC	MA-M		2025-12-17	IEEE
 60:15:9F:E	MaiaSpace	MA-M		2025-12-24	IEEE
 60:15:9F:6	SHENZHEN DAERXIN TECHNOLOGY CO.,LTD	MA-M		2025-12-24	IEEE
+80:77:86:2	Wintec Co., Ltd	MA-M		2025-12-26	IEEE
 B8:4C:87:3	Shenzhen Link-all Technology Co., Ltd	MA-M		2023-07-15	IEEE
 B8:4C:87:C	SOND	MA-M		2023-07-13	IEEE
 B8:4C:87:B	Beijing Yunji Technology Co., Ltd.	MA-M		2023-07-13	IEEE
@@ -46114,67 +46120,67 @@ B4:AB:F3:5	Shenzhen Quanzhixin Information Technology Co.,Ltd	MA-M		2025-12-19	I
 8C:1F:64:45:A	Inspur Digital Enterprise Technology Co., Ltd.	MA-S		2025-05-20	IEEE
 8C:1F:64:DD:2	SHIELD-CCTV CO.,LTD.	MA-S		2025-05-21	IEEE
 8C:1F:64:87:5	EPC Power Corporation	MA-S		2025-04-12	IEEE
-8C:1F:64:FF:B	Taicang T&W Electronics	MA-S		2025-06-04	IEEE
 8C:1F:64:A5:D	Shenzhen zhushida Technology lnformation Co.,Ltd	MA-S		2021-12-25	IEEE
 8C:1F:64:23:1	Shenzhen zhushida Technology lnformation Co.,Ltd	MA-S		2025-06-06	IEEE
-8C:1F:64:20:A	Oriux	MA-S		2025-06-13	IEEE
+8C:1F:64:FF:B	Taicang T&W Electronics	MA-S		2025-06-04	IEEE
 8C:1F:64:5A:1	Breas Medical AB	MA-S		2025-06-12	IEEE
+8C:1F:64:20:A	Oriux	MA-S		2025-06-13	IEEE
 8C:1F:64:85:A	ENBIK Technology Co., Ltd	MA-S		2025-06-19	IEEE
+8C:1F:64:62:7	ibg Prüfcomputer GmbH	MA-S		2025-06-24	IEEE
 8C:1F:64:DC:4	Amazon Robotics MTAC Matrix NPI	MA-S		2025-06-26	IEEE
+8C:1F:64:31:6	Potter Electric Signal Co. LLC	MA-S		2022-03-29	IEEE
 8C:1F:64:3D:7	Eiden Co.,Ltd.	MA-S		2025-06-26	IEEE
 8C:1F:64:C0:9	S.E.I. CO.,LTD.	MA-S		2025-06-28	IEEE
-8C:1F:64:62:7	ibg Prüfcomputer GmbH	MA-S		2025-06-24	IEEE
-8C:1F:64:31:6	Potter Electric Signal Co. LLC	MA-S		2022-03-29	IEEE
 8C:1F:64:D8:A	Boon Arthur Engineering Pte Ltd	MA-S		2025-07-02	IEEE
 8C:1F:64:49:7	Primalucelab S.p.A.	MA-S		2025-07-03	IEEE
 8C:1F:64:00:6	DUNASYS INGENIERIE	MA-S		2025-07-09	IEEE
 8C:1F:64:C7:4	Nippon Techno Lab Inc	MA-S		2025-07-09	IEEE
-70:B3:D5:9B:1	Aplex Technology Inc.	MA-S		2016-07-03	IEEE
-70:B3:D5:F0:0	Aplex Technology Inc.	MA-S		2015-05-17	IEEE
 70:B3:D5:98:6	Aplex Technology Inc.	MA-S		2014-05-18	IEEE
 70:B3:D5:60:5	Aplex Technology Inc.	MA-S		2015-09-27	IEEE
+70:B3:D5:F0:0	Aplex Technology Inc.	MA-S		2015-05-17	IEEE
 70:B3:D5:2E:E	Aplex Technology Inc.	MA-S		2015-03-29	IEEE
+70:B3:D5:9B:1	Aplex Technology Inc.	MA-S		2016-07-03	IEEE
 8C:1F:64:8B:1	Viewpixel Pvt. Ltd.	MA-S		2025-07-24	IEEE
 8C:1F:64:6E:9	SHENZHEN sunforest Co.LTD	MA-S		2025-07-31	IEEE
 8C:1F:64:37:B	MITSUBISHI ELECTRIC INDIA PVT. LTD.	MA-S		2025-07-30	IEEE
 8C:1F:64:CC:F	Tiptop Platform P. Ltd	MA-S		2025-07-30	IEEE
-8C:1F:64:F2:0	Thermaco Incorporated	MA-S		2025-08-12	IEEE
 8C:1F:64:8D:B	Taesung Media	MA-S		2025-08-11	IEEE
-8C:1F:64:02:3	Omnilink Tecnologia S/A	MA-S		2025-08-22	IEEE
+8C:1F:64:F2:0	Thermaco Incorporated	MA-S		2025-08-12	IEEE
 8C:1F:64:50:8	Kite Rise Technologies GmbH	MA-S		2025-08-18	IEEE
-8C:1F:64:F8:0	Vinfast Trading and Production JSC	MA-S		2025-08-28	IEEE
+8C:1F:64:02:3	Omnilink Tecnologia S/A	MA-S		2025-08-22	IEEE
 8C:1F:64:37:A	GETQCALL	MA-S		2025-08-27	IEEE
+8C:1F:64:F8:0	Vinfast Trading and Production JSC	MA-S		2025-08-28	IEEE
 8C:1F:64:1F:A	YDIIT Co., Ltd.	MA-S		2025-08-28	IEEE
-8C:1F:64:68:9	AUREKA SMART LIVING W.L.L	MA-S		2025-09-03	IEEE
 8C:1F:64:CD:7	Embedded Designs Services India Pvt Ltd	MA-S		2025-09-03	IEEE
 8C:1F:64:0A:2	BEST	MA-S		2025-09-03	IEEE
-8C:1F:64:17:A	Sichuan ZhikongLingxin Technology Co., Ltd.	MA-S		2025-09-10	IEEE
+8C:1F:64:68:9	AUREKA SMART LIVING W.L.L	MA-S		2025-09-03	IEEE
 8C:1F:64:DB:8	Beijing Dangong Technology Co., Ltd	MA-S		2025-09-05	IEEE
 8C:1F:64:CC:9	Benchmark Electronics BV	MA-S		2025-09-10	IEEE
-8C:1F:64:34:A	Raspberry Pi (Trading) Ltd	MA-S		2025-09-16	IEEE
+8C:1F:64:17:A	Sichuan ZhikongLingxin Technology Co., Ltd.	MA-S		2025-09-10	IEEE
 8C:1F:64:E2:A	WHITEBOX TECHNOLOGY HONG KONG LTD	MA-S		2025-09-11	IEEE
+8C:1F:64:34:A	Raspberry Pi (Trading) Ltd	MA-S		2025-09-16	IEEE
 8C:1F:64:85:9	Invader Technologies Pvt Ltd	MA-S		2025-09-19	IEEE
 8C:1F:64:9C:4	Indra Heera Network Private Limited	MA-S		2025-09-29	IEEE
 8C:1F:64:C7:0	INVIXIUM ACCESS INC	MA-S		2025-10-01	IEEE
-8C:1F:64:9D:1	Televic Rail GmbH	MA-S		2025-10-11	IEEE
 8C:1F:64:8C:8	Potter Electric Signal Co. LLC	MA-S		2025-10-07	IEEE
+8C:1F:64:9D:1	Televic Rail GmbH	MA-S		2025-10-11	IEEE
 8C:1F:64:7C:C	Kuntu Technology Limited Liability Compant	MA-S		2025-10-21	IEEE
-8C:1F:64:96:F	VORTIX NETWORKS	MA-S		2025-10-30	IEEE
 8C:1F:64:78:3	VMA GmbH	MA-S		2025-10-28	IEEE
+8C:1F:64:96:F	VORTIX NETWORKS	MA-S		2025-10-30	IEEE
 8C:1F:64:6D:A	浙江红谱科技有限公司	MA-S		2025-11-07	IEEE
 8C:1F:64:43:E	Syrma SGS Technology	MA-S		2025-11-05	IEEE
 8C:1F:64:DB:4	MB connect line GmbH	MA-S		2025-11-13	IEEE
 8C:1F:64:60:B	eumig industrie-TV GmbH.	MA-S		2025-11-12	IEEE
-8C:1F:64:2D:6	TECHTUIT CO.,LTD.	MA-S		2025-11-15	IEEE
-8C:1F:64:DC:1	SEGRON Automation, s.r.o.	MA-S		2025-11-19	IEEE
 8C:1F:64:7F:6	Abbott Diagnostics Technologies AS	MA-S		2025-11-20	IEEE
-8C:1F:64:3C:7	RESMED PTY LTD	MA-S		2025-11-24	IEEE
+8C:1F:64:DC:1	SEGRON Automation, s.r.o.	MA-S		2025-11-19	IEEE
+8C:1F:64:2D:6	TECHTUIT CO.,LTD.	MA-S		2025-11-15	IEEE
 8C:1F:64:71:0	Zengar Institute Inc	MA-S		2025-11-21	IEEE
+8C:1F:64:3C:7	RESMED PTY LTD	MA-S		2025-11-24	IEEE
 8C:1F:64:C9:D	Creating Cloud Technology Co.,Ltd.,CT-CLOUD	MA-S		2025-12-04	IEEE
 8C:1F:64:1C:4	EDGX bv	MA-S		2025-12-05	IEEE
+8C:1F:64:73:4	ZKTECO EUROPE	MA-S		2025-12-17	IEEE
 8C:1F:64:18:A	Network Rail	MA-S		2025-12-17	IEEE
 8C:1F:64:8F:7	BORMANN EDV und Zubehoer	MA-S		2025-12-17	IEEE
-8C:1F:64:73:4	ZKTECO EUROPE	MA-S		2025-12-17	IEEE
 8C:1F:64:6C:4	inmediQ GmbH	MA-S		2025-12-20	IEEE
 8C:1F:64:A9:8	Jacobs Technology, Inc.	MA-S		2023-07-14	IEEE
 8C:1F:64:4A:9	Martec Marine S.p.a.	MA-S		2023-07-14	IEEE
@@ -47470,23 +47476,23 @@ B4:AB:F3:5	Shenzhen Quanzhixin Information Technology Co.,Ltd	MA-M		2025-12-19	I
 8C:1F:64:87:C	ENA Solution	MA-S		2025-05-13	IEEE
 8C:1F:64:F0:3	Faust ApS	MA-S		2025-05-17	IEEE
 8C:1F:64:14:A	Richie Ltd	MA-S		2025-05-20	IEEE
-8C:1F:64:E0:5	Mitsubishi Electric System & Service Co., Ltd.	MA-S		2025-05-23	IEEE
 8C:1F:64:88:8	NARI TECH Co., Ltd	MA-S		2025-03-06	IEEE
+8C:1F:64:E0:5	Mitsubishi Electric System & Service Co., Ltd.	MA-S		2025-05-23	IEEE
 8C:1F:64:2A:3	NSK Co.,Ltd.	MA-S		2025-06-06	IEEE
 8C:1F:64:B4:1	STATE GRID INTELLIGENCE TECHNOLOGY CO.,LTD.	MA-S		2025-06-10	IEEE
 8C:1F:64:60:7	Nanjing Aotong Intelligent Technology Co.,Ltd	MA-S		2025-06-10	IEEE
 8C:1F:64:29:7	IGEMA GmbH	MA-S		2025-06-12	IEEE
-8C:1F:64:D9:5	TECZZ LLC	MA-S		2025-06-20	IEEE
 8C:1F:64:F8:C	BK LAB	MA-S		2025-06-14	IEEE
+8C:1F:64:D9:5	TECZZ LLC	MA-S		2025-06-20	IEEE
 8C:1F:64:57:B	Potter Electric Signal Co. LLC	MA-S		2021-10-02	IEEE
-8C:1F:64:8F:E	Potter Electric Signal Co. LLC	MA-S		2024-08-09	IEEE
 8C:1F:64:44:2	Potter Electric Signal Co. LLC	MA-S		2024-05-21	IEEE
+8C:1F:64:8F:E	Potter Electric Signal Co. LLC	MA-S		2024-08-09	IEEE
 8C:1F:64:07:2	Eyecloud, Inc	MA-S		2025-06-24	IEEE
 70:B3:D5:49:E	CAPTEMP, Lda	MA-S		2015-11-29	IEEE
 8C:1F:64:16:F	Codasip s.r.o.	MA-S		2025-07-03	IEEE
 8C:1F:64:45:E	Hangzhou Zhongchuan Digital Equipment Co., Ltd.	MA-S		2025-07-03	IEEE
-8C:1F:64:1A:8	Private	MA-S		2025-07-03	IEEE
 8C:1F:64:19:9	Shenzhen Arctec Innovation Technology Co.,Ltd	MA-S		2025-07-08	IEEE
+8C:1F:64:1A:8	Private	MA-S		2025-07-03	IEEE
 70:B3:D5:4B:7	Aplex Technology Inc.	MA-S		2016-02-21	IEEE
 70:B3:D5:BF:E	Aplex Technology Inc.	MA-S		2015-11-29	IEEE
 70:B3:D5:18:B	Aplex Technology Inc.	MA-S		2014-09-28	IEEE
@@ -47504,33 +47510,33 @@ B4:AB:F3:5	Shenzhen Quanzhixin Information Technology Co.,Ltd	MA-M		2025-12-19	I
 8C:1F:64:12:3	GeneSys Elektronik GmbH	MA-S		2025-08-08	IEEE
 8C:1F:64:7F:9	COPELION INTERNATIONAL INC	MA-S		2025-08-08	IEEE
 8C:1F:64:DA:4	Foenix Coding Ltd	MA-S		2025-08-22	IEEE
-8C:1F:64:70:A	YUYAMA MFG Co.,Ltd	MA-S		2025-08-26	IEEE
-8C:1F:64:A6:4	Vigor Electric Corp.	MA-S		2025-08-27	IEEE
 8C:1F:64:7C:1	Rail Telematics Corp	MA-S		2025-08-28	IEEE
+8C:1F:64:A6:4	Vigor Electric Corp.	MA-S		2025-08-27	IEEE
+8C:1F:64:70:A	YUYAMA MFG Co.,Ltd	MA-S		2025-08-26	IEEE
 8C:1F:64:8D:2	Sonic Italia	MA-S		2025-08-28	IEEE
 8C:1F:64:E2:6	HyperSilicon Co.,Ltd	MA-S		2025-09-03	IEEE
 8C:1F:64:B1:A	Panoramic Power	MA-S		2025-09-08	IEEE
 8C:1F:64:B3:0	Fujian ONETHING Technology Co.,Ltd.	MA-S		2025-09-12	IEEE
 8C:1F:64:43:F	beespace Technologies Limited	MA-S		2025-09-12	IEEE
 8C:1F:64:78:B	SENSO2ME NV	MA-S		2025-09-12	IEEE
+8C:1F:64:DF:F	VINGLOOP TECHNOLOGY LTD	MA-S		2025-09-11	IEEE
 8C:1F:64:C4:6	Inex Technologies	MA-S		2025-09-15	IEEE
 8C:1F:64:1F:F	ReCar LLC DBA Slate Auto	MA-S		2025-09-15	IEEE
-8C:1F:64:DF:F	VINGLOOP TECHNOLOGY LTD	MA-S		2025-09-11	IEEE
 8C:1F:64:96:1	JMV BHARAT PRIVATE LIMITED	MA-S		2025-09-17	IEEE
 8C:1F:64:B8:C	Chipset Communication Co.,Ltd.	MA-S		2025-09-17	IEEE
 8C:1F:64:B2:5	Thermo Fisher Scientific (Asheville) LLC	MA-S		2025-09-17	IEEE
 8C:1F:64:93:F	TEMCOLINE	MA-S		2025-10-01	IEEE
-8C:1F:64:E2:7	Eurotronic Technology GmbH	MA-S		2025-09-22	IEEE
 8C:1F:64:23:3	TCL OPERATIONS POLSKA SP. Z O.O.	MA-S		2025-09-23	IEEE
+8C:1F:64:E2:7	Eurotronic Technology GmbH	MA-S		2025-09-22	IEEE
 8C:1F:64:A2:8	Monnit Corporation	MA-S		2025-09-27	IEEE
 8C:1F:64:6E:0	KMtronic LTD	MA-S		2025-10-01	IEEE
 00:1B:C5:03:C	Xiphos Systems Corp.	MA-S		2013-03-31	IEEE
 8C:1F:64:59:D	CommBox Pty Ltd	MA-S		2025-10-20	IEEE
 8C:1F:64:EB:8	Power Electronics Espana, S.L.	MA-S		2025-10-21	IEEE
 70:B3:D5:1D:7	BAE Systems	MA-S		2016-08-28	IEEE
-8C:1F:64:A9:5	Sentek Pty Ltd	MA-S		2025-10-28	IEEE
 8C:1F:64:F4:8	FIBERNET LTD	MA-S		2025-10-28	IEEE
 8C:1F:64:4C:C	Carestream Healthcare International Company Limited	MA-S		2025-10-23	IEEE
+8C:1F:64:A9:5	Sentek Pty Ltd	MA-S		2025-10-28	IEEE
 8C:1F:64:B1:E	Aidhom	MA-S		2025-10-28	IEEE
 8C:1F:64:50:7	IDNEO TECHNOLOGIES,S.A.U.	MA-S		2025-11-04	IEEE
 8C:1F:64:4A:3	ID Quantique SA	MA-S		2025-11-07	IEEE
@@ -47540,16 +47546,16 @@ B4:AB:F3:5	Shenzhen Quanzhixin Information Technology Co.,Ltd	MA-M		2025-12-19	I
 8C:1F:64:A1:0	ZJU-Hangzhou Global Scientific and Technological Innovation Center	MA-S		2025-11-11	IEEE
 8C:1F:64:5C:F	YUYAMA MFG Co.,Ltd	MA-S		2025-11-21	IEEE
 8C:1F:64:F2:1	nanoTRONIX Computing Inc.	MA-S		2025-11-18	IEEE
-8C:1F:64:E9:1	RADIC Technologies, Inc.	MA-S		2025-11-18	IEEE
-8C:1F:64:02:A	DEUTA Werke GmbH	MA-S		2025-11-26	IEEE
 8C:1F:64:D5:5	Fairwinds Technologies	MA-S		2025-11-22	IEEE
-8C:1F:64:BE:A	Microchip Technologies Inc	MA-S		2025-11-29	IEEE
+8C:1F:64:E9:1	RADIC Technologies, Inc.	MA-S		2025-11-18	IEEE
 8C:1F:64:9A:D	Potter Electric Signal Co. LLC	MA-S		2025-12-03	IEEE
+8C:1F:64:BE:A	Microchip Technologies Inc	MA-S		2025-11-29	IEEE
+8C:1F:64:02:A	DEUTA Werke GmbH	MA-S		2025-11-26	IEEE
 8C:1F:64:1E:9	RC Systems	MA-S		2025-12-04	IEEE
 8C:1F:64:AA:C	CDR SRL	MA-S		2025-12-10	IEEE
+8C:1F:64:E5:0	INVENTIA Sp. z o.o.	MA-S		2025-12-15	IEEE
 8C:1F:64:3D:F	LimeSoft Co., Ltd.	MA-S		2025-12-10	IEEE
 8C:1F:64:6C:1	Gogo BA	MA-S		2025-08-20	IEEE
-8C:1F:64:E5:0	INVENTIA Sp. z o.o.	MA-S		2025-12-15	IEEE
 8C:1F:64:F1:E	Engage Technologies	MA-S		2025-12-17	IEEE
 8C:1F:64:E6:F	Vision Systems Safety Tech	MA-S		2023-07-13	IEEE
 70:B3:D5:11:9	YPP Corporation	MA-S		2015-08-30	IEEE
@@ -48841,42 +48847,42 @@ B4:AB:F3:5	Shenzhen Quanzhixin Information Technology Co.,Ltd	MA-M		2025-12-19	I
 8C:1F:64:52:6	CAITRON GmbH	MA-S		2025-05-28	IEEE
 8C:1F:64:50:6	UrbanChain Group Co., Ltd	MA-S		2025-05-28	IEEE
 8C:1F:64:C3:6	ODTech Co., Ltd.	MA-S		2025-05-31	IEEE
-8C:1F:64:7D:0	Tecsys do Brasil Industrial Ltda	MA-S		2025-06-11	IEEE
 8C:1F:64:59:5	Inspinia Technology s.r.o.	MA-S		2025-06-06	IEEE
 8C:1F:64:CB:1	Xi’an Sunway Communication Co., Ltd.	MA-S		2025-06-12	IEEE
+8C:1F:64:7D:0	Tecsys do Brasil Industrial Ltda	MA-S		2025-06-11	IEEE
 8C:1F:64:37:D	Season Electronics Ltd	MA-S		2025-06-11	IEEE
-8C:1F:64:5E:D	DEUTA Werke GmbH	MA-S		2025-06-14	IEEE
-8C:1F:64:1F:9	TelecomWadi	MA-S		2025-06-19	IEEE
 8C:1F:64:3F:2	SURYA ELECTRONICS	MA-S		2025-06-20	IEEE
+8C:1F:64:1F:9	TelecomWadi	MA-S		2025-06-19	IEEE
 8C:1F:64:06:3	Efftronics Systems (P) Ltd	MA-S		2025-06-18	IEEE
-8C:1F:64:F6:9	SUS Corporation	MA-S		2025-06-20	IEEE
 8C:1F:64:96:B	Vantageo Private Limited	MA-S		2025-06-18	IEEE
+8C:1F:64:5E:D	DEUTA Werke GmbH	MA-S		2025-06-14	IEEE
 8C:1F:64:27:7	Shenzhen Angstrom Excellence Technology Co., Ltd	MA-S		2025-03-01	IEEE
 8C:1F:64:FE:0	Potter Electric Signal Co. LLC	MA-S		2021-05-19	IEEE
 8C:1F:64:6A:D	Potter Electric Signal Co. LLC	MA-S		2021-08-19	IEEE
-8C:1F:64:96:5	Potter Electric Signal Co. LLC	MA-S		2025-02-13	IEEE
 8C:1F:64:3E:B	Samwell International Inc	MA-S		2025-06-24	IEEE
+8C:1F:64:96:5	Potter Electric Signal Co. LLC	MA-S		2025-02-13	IEEE
 8C:1F:64:EB:B	Potter Electric Signal Co. LLC	MA-S		2025-05-17	IEEE
 8C:1F:64:81:B	Potter Electric Signal Co. LLC	MA-S		2025-06-25	IEEE
+8C:1F:64:F6:9	SUS Corporation	MA-S		2025-06-20	IEEE
 8C:1F:64:ED:7	CS-Tech s.r.o.	MA-S		2025-07-03	IEEE
-8C:1F:64:FE:E	Leap Info Systems Pvt. Ltd.	MA-S		2025-07-10	IEEE
 8C:1F:64:CA:0	SARV WEBS PRIVATE LIMITED	MA-S		2025-07-08	IEEE
-8C:1F:64:DD:3	CHUGOKU ELECTRICAL INSTRUMENTS Co.,LTD.	MA-S		2025-07-10	IEEE
 8C:1F:64:D8:D	Wi-Tronix, LLC	MA-S		2025-07-09	IEEE
+70:B3:D5:F5:7	Aplex Technology Inc.	MA-S		2015-08-30	IEEE
 8C:1F:64:24:E	YUYAMA MFG Co.,Ltd	MA-S		2025-07-11	IEEE
 70:B3:D5:65:A	Aplex Technology Inc.	MA-S		2014-08-31	IEEE
 70:B3:D5:7C:E	Aplex Technology Inc.	MA-S		2014-12-21	IEEE
-70:B3:D5:F5:7	Aplex Technology Inc.	MA-S		2015-08-30	IEEE
-8C:1F:64:B9:6	Observable Space	MA-S		2025-07-11	IEEE
 70:B3:D5:90:6	Aplex Technology Inc.	MA-S		2016-04-17	IEEE
-8C:1F:64:1F:C	Yu Heng Electric CO. TD	MA-S		2025-07-15	IEEE
-8C:1F:64:CD:0	REO AG	MA-S		2025-07-22	IEEE
-8C:1F:64:A2:0	Intenseye Inc.	MA-S		2025-07-17	IEEE
+8C:1F:64:B9:6	Observable Space	MA-S		2025-07-11	IEEE
+8C:1F:64:DD:3	CHUGOKU ELECTRICAL INSTRUMENTS Co.,LTD.	MA-S		2025-07-10	IEEE
+8C:1F:64:FE:E	Leap Info Systems Pvt. Ltd.	MA-S		2025-07-10	IEEE
 8C:1F:64:76:1	BOE Smart IoT Technology Co.,Ltd	MA-S		2025-07-15	IEEE
+8C:1F:64:1F:C	Yu Heng Electric CO. TD	MA-S		2025-07-15	IEEE
 8C:1F:64:74:1	TRATON AB	MA-S		2025-07-15	IEEE
 8C:1F:64:ED:0	Shanghai Jupper Technology Co.Ltd	MA-S		2025-07-18	IEEE
 8C:1F:64:4A:4	Potter Electric Signal Co. LLC	MA-S		2025-07-19	IEEE
+8C:1F:64:A2:0	Intenseye Inc.	MA-S		2025-07-17	IEEE
 8C:1F:64:6D:1	Smith meter Inc	MA-S		2025-07-19	IEEE
+8C:1F:64:CD:0	REO AG	MA-S		2025-07-22	IEEE
 8C:1F:64:FB:6	Racelogic Ltd	MA-S		2025-07-24	IEEE
 8C:1F:64:C9:9	Vinfast Trading and Production JSC	MA-S		2025-07-22	IEEE
 8C:1F:64:45:9	GreenTally LLC	MA-S		2025-07-25	IEEE
@@ -48886,49 +48892,50 @@ B4:AB:F3:5	Shenzhen Quanzhixin Information Technology Co.,Ltd	MA-M		2025-12-19	I
 8C:1F:64:4B:2	GV Technology Co.,Ltd.	MA-S		2025-08-06	IEEE
 8C:1F:64:D7:1	Computech International	MA-S		2025-08-01	IEEE
 8C:1F:64:FA:0	Pneumax Spa	MA-S		2025-08-08	IEEE
-8C:1F:64:9A:3	Fortus	MA-S		2025-08-13	IEEE
-8C:1F:64:69:0	Potter Electric Signal Co. LLC	MA-S		2025-08-21	IEEE
 8C:1F:64:75:0	Coral Infratel Pvt Ltd	MA-S		2025-08-18	IEEE
+8C:1F:64:9A:3	Fortus	MA-S		2025-08-13	IEEE
 8C:1F:64:A2:F	AMC Europe Kft.	MA-S		2025-08-18	IEEE
 8C:1F:64:69:D	Bots Unlimited LLC	MA-S		2025-08-22	IEEE
+8C:1F:64:69:0	Potter Electric Signal Co. LLC	MA-S		2025-08-21	IEEE
 8C:1F:64:EC:2	HARBIN DIGITAL ECONOMY DEVELOPMENT CO.,LTD	MA-S		2025-08-27	IEEE
 8C:1F:64:54:6	DEUTA Werke GmbH	MA-S		2025-09-05	IEEE
 8C:1F:64:07:8	Salience Labs	MA-S		2025-09-05	IEEE
 8C:1F:64:84:3	Image Soft Oy	MA-S		2025-09-03	IEEE
-8C:1F:64:94:4	BRS Sistemas Eletrônicos	MA-S		2025-09-17	IEEE
 8C:1F:64:B7:E	Maven Pet Inc	MA-S		2025-09-17	IEEE
-8C:1F:64:75:E	YONNET BILISIM YAZ. EGT. VE DAN. HIZ. TIC. A.S.	MA-S		2025-09-26	IEEE
+8C:1F:64:94:4	BRS Sistemas Eletrônicos	MA-S		2025-09-17	IEEE
 8C:1F:64:FA:9	FaceLabs.AI DBA PropTech.AI	MA-S		2025-09-22	IEEE
 8C:1F:64:EC:0	VOOST analytics	MA-S		2025-09-22	IEEE
+8C:1F:64:75:E	YONNET BILISIM YAZ. EGT. VE DAN. HIZ. TIC. A.S.	MA-S		2025-09-26	IEEE
 8C:1F:64:6A:7	MobileMustHave	MA-S		2025-10-01	IEEE
 8C:1F:64:CE:9	Landis+Gyr Equipamentos de Medição Ltda	MA-S		2025-10-06	IEEE
+8C:1F:64:65:2	TOKYO INTERPHONE CO.,LTD.	MA-S		2025-10-06	IEEE
 8C:1F:64:44:8	Förster-Technik GmbH	MA-S		2025-10-13	IEEE
 8C:1F:64:28:5	Smart Tech Inc	MA-S		2025-10-13	IEEE
-8C:1F:64:65:2	TOKYO INTERPHONE CO.,LTD.	MA-S		2025-10-06	IEEE
-8C:1F:64:65:A	YUYAMA MFG Co.,Ltd	MA-S		2025-10-21	IEEE
-8C:1F:64:62:F	Pro Design Electronic GmbH	MA-S		2025-10-21	IEEE
 8C:1F:64:78:4	MAYSUN CORPORATION	MA-S		2025-10-21	IEEE
+8C:1F:64:62:F	Pro Design Electronic GmbH	MA-S		2025-10-21	IEEE
+8C:1F:64:65:A	YUYAMA MFG Co.,Ltd	MA-S		2025-10-21	IEEE
 8C:1F:64:BA:4	Buckeye Mountain	MA-S		2025-10-30	IEEE
 8C:1F:64:64:D	NEWONE CO.,LTD.	MA-S		2025-11-12	IEEE
 8C:1F:64:02:D	Shenzhen Tezesk Energy Technology Co.,LTD	MA-S		2025-11-20	IEEE
 8C:1F:64:44:7	MARVAUS TECHNOLOGIES PRIVATE LIMITED	MA-S		2025-11-20	IEEE
 8C:1F:64:F3:7	Polarity Inc	MA-S		2025-11-20	IEEE
-8C:1F:64:ED:C	Infosoft Digital Design and Services P L	MA-S		2025-11-25	IEEE
 8C:1F:64:17:8	Attack do Brasil Ind Com Apar de Som LTDA	MA-S		2025-11-22	IEEE
+8C:1F:64:15:6	Grinn Sp. z o.o.	MA-S		2025-12-02	IEEE
+8C:1F:64:ED:C	Infosoft Digital Design and Services P L	MA-S		2025-11-25	IEEE
 8C:1F:64:39:F	Guangzhou Beizeng Information Technology Co.,Ltd	MA-S		2025-11-25	IEEE
 8C:1F:64:09:A	SHINETECH ELECTRONICS CO., LTD.	MA-S		2025-12-01	IEEE
-8C:1F:64:15:6	Grinn Sp. z o.o.	MA-S		2025-12-02	IEEE
-8C:1F:64:D1:4	ANADOLU TRAFİK KONTROL SİS.TAŞ.SAN.VE TİC. LTD.ŞTİ	MA-S		2025-12-04	IEEE
 8C:1F:64:1A:C	Unitron Systems b.v.	MA-S		2025-12-02	IEEE
+8C:1F:64:D1:4	ANADOLU TRAFİK KONTROL SİS.TAŞ.SAN.VE TİC. LTD.ŞTİ	MA-S		2025-12-04	IEEE
 8C:1F:64:B5:0	Kinemetrics, Inc.	MA-S		2025-12-04	IEEE
-8C:1F:64:31:D	Tech Mobility Aps	MA-S		2025-12-09	IEEE
-8C:1F:64:D2:2	Nine Fives LLC	MA-S		2025-12-10	IEEE
 8C:1F:64:1E:E	Kneron (Taiwan) Co., Ltd.	MA-S		2025-12-12	IEEE
-8C:1F:64:7A:9	FemtoTools AG	MA-S		2025-12-12	IEEE
-8C:1F:64:45:8	AooGee Controls Co., LTD.	MA-S		2025-12-15	IEEE
 8C:1F:64:60:6	NodOn SAS	MA-S		2025-12-11	IEEE
+8C:1F:64:D2:2	Nine Fives LLC	MA-S		2025-12-10	IEEE
+8C:1F:64:7A:9	FemtoTools AG	MA-S		2025-12-12	IEEE
+8C:1F:64:31:D	Tech Mobility Aps	MA-S		2025-12-09	IEEE
+8C:1F:64:45:8	AooGee Controls Co., LTD.	MA-S		2025-12-15	IEEE
 8C:1F:64:49:A	Sigmann Elektronik GmbH	MA-S		2025-12-16	IEEE
 8C:1F:64:52:8	Luxshare Electronic Technology (KunShan) Ltd	MA-S		2025-12-22	IEEE
+8C:1F:64:C8:4	Luceor	MA-S		2025-12-26	IEEE
 8C:1F:64:82:B	Flow Power	MA-S		2023-07-14	IEEE
 8C:1F:64:5A:7	RCH SPA	MA-S		2023-07-06	IEEE
 8C:1F:64:04:9	NUANCES ORG	MA-S		2023-07-08	IEEE
@@ -50230,8 +50237,8 @@ B4:AB:F3:5	Shenzhen Quanzhixin Information Technology Co.,Ltd	MA-M		2025-12-19	I
 8C:1F:64:3E:D	The Exploration Company	MA-S		2025-05-08	IEEE
 8C:1F:64:AB:3	VELVU TECHNOLOGIES PRIVATE LIMITED	MA-S		2025-05-06	IEEE
 8C:1F:64:4D:F	EMRI	MA-S		2025-05-21	IEEE
-8C:1F:64:87:0	Chengdu Xiuwei TechnologyDevelopment Co., Ltd	MA-S		2025-05-24	IEEE
 8C:1F:64:B1:F	wincker international enterprise co., ltd	MA-S		2025-05-22	IEEE
+8C:1F:64:87:0	Chengdu Xiuwei TechnologyDevelopment Co., Ltd	MA-S		2025-05-24	IEEE
 8C:1F:64:FF:5	IQ Tools LLC	MA-S		2025-05-24	IEEE
 8C:1F:64:2E:4	Vision Systems Safety Tech	MA-S		2025-06-05	IEEE
 8C:1F:64:85:F	NEC Asia Pacific Pte Ltd	MA-S		2025-06-05	IEEE
@@ -50247,17 +50254,17 @@ B4:AB:F3:5	Shenzhen Quanzhixin Information Technology Co.,Ltd	MA-M		2025-12-19	I
 70:B3:D5:C2:1	Aplex Technology Inc.	MA-S		2015-04-26	IEEE
 70:B3:D5:B3:3	Aplex Technology Inc.	MA-S		2014-04-13	IEEE
 70:B3:D5:10:6	Aplex Technology Inc.	MA-S		2016-05-15	IEEE
-8C:1F:64:42:D	Jemac Sweden AB	MA-S		2025-07-15	IEEE
 8C:1F:64:53:3	Boeing India Private Limited	MA-S		2025-07-11	IEEE
+8C:1F:64:42:D	Jemac Sweden AB	MA-S		2025-07-15	IEEE
 70:B3:D5:3D:9	Aplex Technology Inc.	MA-S		2014-08-10	IEEE
 70:B3:D5:E7:C	Aplex Technology Inc.	MA-S		2014-11-16	IEEE
 70:B3:D5:52:8	Aplex Technology Inc.	MA-S		2016-02-21	IEEE
 70:B3:D5:66:6	Aplex Technology Inc.	MA-S		2016-07-31	IEEE
 8C:1F:64:A4:5	U -MEI-DAH INT'L ENTERPRISE CO.,LTD.	MA-S		2025-07-17	IEEE
 8C:1F:64:C3:1	Ambarella Inc.	MA-S		2025-07-28	IEEE
+8C:1F:64:A9:D	Aegex Technologies LLC Magyarországi Fióktelepe	MA-S		2025-08-01	IEEE
 8C:1F:64:6A:6	Q (Cue), Inc.	MA-S		2025-08-01	IEEE
 8C:1F:64:1D:5	Beijing Diwei Shuangxing Communication Technology Co., Ltd.	MA-S		2025-08-01	IEEE
-8C:1F:64:A9:D	Aegex Technologies LLC Magyarországi Fióktelepe	MA-S		2025-08-01	IEEE
 8C:1F:64:4F:2	Automation Displays Inc.	MA-S		2025-08-12	IEEE
 8C:1F:64:71:9	delResearch, LLC	MA-S		2025-08-15	IEEE
 8C:1F:64:91:6	Sept-S	MA-S		2025-08-20	IEEE
@@ -50267,31 +50274,32 @@ B4:AB:F3:5	Shenzhen Quanzhixin Information Technology Co.,Ltd	MA-M		2025-12-19	I
 8C:1F:64:BF:7	Intellicon Private Limited	MA-S		2025-09-03	IEEE
 8C:1F:64:29:A	Power Electronics Espana, S.L.	MA-S		2025-09-08	IEEE
 8C:1F:64:9A:7	Nihon Bouhan Camera Inc	MA-S		2025-09-05	IEEE
+8C:1F:64:0D:0	Lumiplan-Duhamel	MA-S		2025-09-13	IEEE
 8C:1F:64:B8:0	Private	MA-S		2025-09-08	IEEE
 8C:1F:64:30:5	VivoKey Technologies Inc.	MA-S		2025-09-17	IEEE
-8C:1F:64:0D:0	Lumiplan-Duhamel	MA-S		2025-09-13	IEEE
 8C:1F:64:34:8	Breas Medical AB	MA-S		2025-09-23	IEEE
 8C:1F:64:49:1	Phospec Industries Inc.	MA-S		2025-09-26	IEEE
-8C:1F:64:29:C	Thales Nederland BV	MA-S		2025-10-03	IEEE
 00:1B:C5:0C:6	CyanConnode	MA-S		2013-11-10	IEEE
+8C:1F:64:29:C	Thales Nederland BV	MA-S		2025-10-03	IEEE
 8C:1F:64:0B:5	SMC Gateway	MA-S		2025-10-18	IEEE
 8C:1F:64:9C:5	Pacton Technologies Pty Ltd	MA-S		2025-10-30	IEEE
 8C:1F:64:3F:6	ANTARA TECHNOLOGIES	MA-S		2025-10-31	IEEE
 8C:1F:64:B4:4	Samkyung MS	MA-S		2025-11-13	IEEE
 8C:1F:64:F9:9	Sysinno Technology Inc.	MA-S		2025-11-13	IEEE
-8C:1F:64:84:0	InfoMac Sp. z o.o. Sp.k.	MA-S		2025-11-24	IEEE
-8C:1F:64:B3:1	RSC	MA-S		2025-11-25	IEEE
 8C:1F:64:1A:E	Bounce Imaging	MA-S		2025-11-18	IEEE
+8C:1F:64:84:0	InfoMac Sp. z o.o. Sp.k.	MA-S		2025-11-24	IEEE
 8C:1F:64:1E:A	Asteelflash Design Solutions Hamburg GmbH	MA-S		2025-11-26	IEEE
-8C:1F:64:C3:4	Chengdu Xinyuandi Technology Co., Ltd.	MA-S		2025-11-28	IEEE
+8C:1F:64:B3:1	RSC	MA-S		2025-11-25	IEEE
 70:B3:D5:0C:D	AML Oceanographic	MA-S		2015-01-18	IEEE
-8C:1F:64:A0:C	Produkcija studio C.P.G d.o.o.	MA-S		2025-12-03	IEEE
+8C:1F:64:C3:4	Chengdu Xinyuandi Technology Co., Ltd.	MA-S		2025-11-28	IEEE
 8C:1F:64:83:5	ADETEC SAS	MA-S		2025-12-02	IEEE
 8C:1F:64:86:1	AvioNova (Chengdu) Technology Company Limited	MA-S		2025-12-09	IEEE
+8C:1F:64:A0:C	Produkcija studio C.P.G d.o.o.	MA-S		2025-12-03	IEEE
 8C:1F:64:A0:9	Raycon	MA-S		2025-12-17	IEEE
 8C:1F:64:E9:D	Zhuhai Lonl electric Co., Ltd.	MA-S		2025-12-22	IEEE
 8C:1F:64:7F:E	Shenzhen Konvison Technology Co.,Ltd.	MA-S		2025-12-22	IEEE
 8C:1F:64:EB:4	1Finity Inc.	MA-S		2025-12-24	IEEE
+8C:1F:64:BD:0	Mesa Labs, Inc.	MA-S		2025-12-26	IEEE
 8C:1F:64:D6:3	Mobileye	MA-S		2023-07-20	IEEE
 8C:1F:64:3C:8	BTG Instruments AB	MA-S		2023-07-06	IEEE
 70:B3:D5:90:E	Maytronics Ltd.	MA-S		2018-01-14	IEEE
@@ -51574,26 +51582,26 @@ B4:AB:F3:5	Shenzhen Quanzhixin Information Technology Co.,Ltd	MA-M		2025-12-19	I
 8C:1F:64:1D:4	Integer.pl S.A.	MA-S		2025-05-10	IEEE
 8C:1F:64:57:E	Guoqing (shangdong) Information Technology Co.,Ltd	MA-S		2025-05-22	IEEE
 8C:1F:64:C7:5	Abbott Diagnostics Technologies AS	MA-S		2025-05-23	IEEE
-8C:1F:64:41:5	OnAsset Intelligence	MA-S		2025-05-22	IEEE
+8C:1F:64:68:E	Oriental Electronics, Inc.	MA-S		2025-05-29	IEEE
 8C:1F:64:C1:9	OOO Mig Trading	MA-S		2025-05-24	IEEE
 8C:1F:64:7C:4	MB connect line GmbH	MA-S		2025-05-29	IEEE
-8C:1F:64:68:E	Oriental Electronics, Inc.	MA-S		2025-05-29	IEEE
-8C:1F:64:C2:2	Pulcro.io LLC	MA-S		2025-05-29	IEEE
+8C:1F:64:41:5	OnAsset Intelligence	MA-S		2025-05-22	IEEE
 8C:1F:64:0C:E	Digitella Inc.	MA-S		2025-06-05	IEEE
+8C:1F:64:C2:2	Pulcro.io LLC	MA-S		2025-05-29	IEEE
 8C:1F:64:6C:A	Melissa Climate Jsc	MA-S		2025-06-14	IEEE
-8C:1F:64:B2:D	wonder meditec	MA-S		2025-06-19	IEEE
 8C:1F:64:8F:0	IGL	MA-S		2025-06-20	IEEE
-8C:1F:64:F4:A	In-lite Design BV	MA-S		2025-06-26	IEEE
+8C:1F:64:B2:D	wonder meditec	MA-S		2025-06-19	IEEE
 70:B3:D5:1A:F	Teenage Engineering AB	MA-S		2014-10-19	IEEE
 8C:1F:64:14:B	Potter Electric Signal Co. LLC	MA-S		2022-06-16	IEEE
 8C:1F:64:7A:5	Potter Electric Signal Co. LLC	MA-S		2024-07-10	IEEE
 8C:1F:64:D6:4	Potter Electric Signal Co. LLC	MA-S		2025-01-03	IEEE
+8C:1F:64:F4:A	In-lite Design BV	MA-S		2025-06-26	IEEE
 8C:1F:64:27:5	IDA North America Inc.	MA-S		2025-07-03	IEEE
 70:B3:D5:8E:4	Aplex Technology Inc.	MA-S		2016-03-20	IEEE
-8C:1F:64:05:7	Shenzhen Broadradio RFID Technology Co., Ltd	MA-S		2025-07-14	IEEE
 70:B3:D5:FF:3	Aplex Technology Inc.	MA-S		2014-06-22	IEEE
-8C:1F:64:57:5	Yu Heng Electric CO. TD	MA-S		2021-05-16	IEEE
 70:B3:D5:65:C	Aplex Technology Inc.	MA-S		2015-02-22	IEEE
+8C:1F:64:05:7	Shenzhen Broadradio RFID Technology Co., Ltd	MA-S		2025-07-14	IEEE
+8C:1F:64:57:5	Yu Heng Electric CO. TD	MA-S		2021-05-16	IEEE
 8C:1F:64:CD:A	SPX Flow Technology BV	MA-S		2025-07-18	IEEE
 70:B3:D5:45:6	Technological Application And Production One Member Liability Company (Tecapro Company)	MA-S		2019-03-27	IEEE
 8C:1F:64:48:C	Electronic Equipment Company Pvt. Ltd.	MA-S		2025-08-05	IEEE
@@ -51619,27 +51627,27 @@ B4:AB:F3:5	Shenzhen Quanzhixin Information Technology Co.,Ltd	MA-M		2025-12-19	I
 8C:1F:64:29:0	UBIQ TECHNOLOGIES INTERNATIONAL LTD	MA-S		2025-10-25	IEEE
 8C:1F:64:0C:1	Opal Camera Inc.	MA-S		2025-10-24	IEEE
 70:B3:D5:E2:D	BAE Systems	MA-S		2019-02-01	IEEE
-8C:1F:64:4B:3	XYZ Digital Private Limited	MA-S		2025-10-28	IEEE
 8C:1F:64:E3:7	RADA Electronics Industries Ltd.	MA-S		2025-10-29	IEEE
+8C:1F:64:4B:3	XYZ Digital Private Limited	MA-S		2025-10-28	IEEE
 8C:1F:64:75:B	Meiji Electric Industry	MA-S		2025-10-31	IEEE
 8C:1F:64:D4:8	Private	MA-S		2025-11-04	IEEE
-8C:1F:64:7C:D	Fugro Technology B.V.	MA-S		2025-03-27	IEEE
 8C:1F:64:A7:4	Hiwin Mikrosystem Corp.	MA-S		2025-11-04	IEEE
-8C:1F:64:DD:D	Irmos Technologies AG	MA-S		2025-11-06	IEEE
 8C:1F:64:81:E	37130	MA-S		2025-11-04	IEEE
-8C:1F:64:60:F	SAEL SRL	MA-S		2025-11-18	IEEE
+8C:1F:64:7C:D	Fugro Technology B.V.	MA-S		2025-03-27	IEEE
+8C:1F:64:DD:D	Irmos Technologies AG	MA-S		2025-11-06	IEEE
 8C:1F:64:3D:6	Kyowakiden Industry Co.,Ltd.	MA-S		2025-11-13	IEEE
 8C:1F:64:98:3	Baker Hughes EMEA	MA-S		2025-11-13	IEEE
+8C:1F:64:60:F	SAEL SRL	MA-S		2025-11-18	IEEE
 8C:1F:64:0F:D	CEI Ptd Ltd	MA-S		2025-11-17	IEEE
 8C:1F:64:45:5	Weigl GmbH & Co KG	MA-S		2025-11-25	IEEE
 70:B3:D5:01:D	Weigl GmbH & Co KG	MA-S		2014-04-20	IEEE
-8C:1F:64:CC:8	Sicon srl	MA-S		2025-12-03	IEEE
 8C:1F:64:A1:D	MYIR Electronics Limited	MA-S		2025-12-02	IEEE
+8C:1F:64:CC:8	Sicon srl	MA-S		2025-12-03	IEEE
 8C:1F:64:98:8	Nortek(QingDao) Measuring Equipment Co., Ltd	MA-S		2025-12-04	IEEE
 8C:1F:64:4F:5	BSTsecurity	MA-S		2025-12-09	IEEE
+8C:1F:64:49:0	SAMSON CO.,LTD.	MA-S		2025-12-15	IEEE
 8C:1F:64:C2:6	IRONWOOD ELECTRONICS	MA-S		2025-12-12	IEEE
 8C:1F:64:A7:2	First Design System Inc.	MA-S		2025-12-17	IEEE
-8C:1F:64:49:0	SAMSON CO.,LTD.	MA-S		2025-12-15	IEEE
 8C:1F:64:1B:A	Innovative Signal Analysis	MA-S		2025-12-19	IEEE
 8C:1F:64:64:F	INVIXIUM ACCESS INC	MA-S		2025-12-22	IEEE
 40:D8:55:0D:7	Avant Technologies	IAB		2013-04-15	IEEE
@@ -53403,10 +53411,10 @@ B4:AB:F3:5	Shenzhen Quanzhixin Information Technology Co.,Ltd	MA-M		2025-12-19	I
 00:50:C2:30:E	Leviton Manufacturing Co., Inc	IAB		2008-07-30	IEEE
 00:50:C2:81:6	Q-Free America, Inc.	IAB		2008-07-30	IEEE
 00:50:C2:21:2	4Links Limited	IAB		2008-07-30	IEEE
+00:50:C2:DA:B	Aplex Technology Inc.	IAB		2011-01-23	IEEE
 40:D8:55:00:C	Aplex Technology Inc.	IAB		2012-09-23	IEEE
 00:50:C2:E6:A	Aplex Technology Inc.	IAB		2011-08-07	IEEE
 00:50:C2:E0:0	Aplex Technology Inc.	IAB		2011-04-17	IEEE
-00:50:C2:DA:B	Aplex Technology Inc.	IAB		2011-01-23	IEEE
 00:50:C2:7F:9	Karl DUNGS GmbH & Co. KG	IAB		2008-07-30	IEEE
 00:50:C2:3D:C	3D perception AS	IAB		2008-07-30	IEEE
 00:50:C2:BE:5	RF Code	IAB		2010-01-24	IEEE
@@ -54364,8 +54372,8 @@ B4:AB:F3:5	Shenzhen Quanzhixin Information Technology Co.,Ltd	MA-M		2025-12-19	I
 00:50:C2:7C:A	CEDAR Audio Ltd	IAB		2008-07-30	IEEE
 00:50:C2:6C:4	REXXON GmbH	IAB		2008-07-30	IEEE
 40:D8:55:11:0	Aplex Technology Inc.	IAB		2013-06-02	IEEE
-00:50:C2:B4:9	Aplex Technology Inc.	IAB		2009-09-20	IEEE
 40:D8:55:18:A	Aplex Technology Inc.	IAB		2013-10-06	IEEE
+00:50:C2:B4:9	Aplex Technology Inc.	IAB		2009-09-20	IEEE
 00:50:C2:16:E	Groupe Carrus	IAB		2008-07-30	IEEE
 00:50:C2:B5:B	Timberline Manufacturing	IAB		2009-10-11	IEEE
 40:D8:55:19:4	RF Code	IAB		2013-10-13	IEEE
@@ -55239,8 +55247,8 @@ B4:AB:F3:5	Shenzhen Quanzhixin Information Technology Co.,Ltd	MA-M		2025-12-19	I
 40:D8:55:1C:B	MG s.r.l.	IAB		2013-12-08	IEEE
 00:50:C2:DB:A	Motor Protection Electronics	IAB		2011-02-06	IEEE
 40:D8:55:0B:C	Aplex Technology Inc.	IAB		2013-03-17	IEEE
-00:50:C2:F0:8	Aplex Technology Inc.	IAB		2011-12-25	IEEE
 40:D8:55:06:0	Aplex Technology Inc.	IAB		2012-12-05	IEEE
+00:50:C2:F0:8	Aplex Technology Inc.	IAB		2011-12-25	IEEE
 40:D8:55:0E:F	GeneSys Elektronik GmbH	IAB		2013-05-20	IEEE
 00:50:C2:18:7	CyanConnode	IAB		2008-07-30	IEEE
 00:50:C2:1A:6	RF Code	IAB		2008-07-30	IEEE
