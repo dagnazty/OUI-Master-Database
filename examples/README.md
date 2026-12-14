@@ -1,11 +1,13 @@
 # Registry formats
 
-[Open the web app](https://dagnazty.dev/oui/) · [Download the data](https://dagnazty.dev/oui/#downloads) · [API documentation](../README.md#static-api)
+[Web app](https://dagnazty.dev/oui/) · [Downloads](https://dagnazty.dev/oui/#downloads) · [API guide](../README.md#static-api)
 
-The first-byte API is retained for older clients. Read [its index](../api/index.json) for the actual file names and uncompressed sizes. The historic examples in this directory assume 24-bit keys and may not fit large partitions in memory. They do not implement the v3 website’s prefix handling.
+The [v4 manifest](../api/v4/index.json) describes the full catalog, its field order, compressed file lengths and SHA-256 digests. Pin one revision and verify hashes before loading the data. Each catalog row is a positional array. Read its keys from `fields`. In the compact catalog `organization_name` corresponds to `organization` in the structured exports. `first_seen` corresponds to `registered_date`.
 
-For smaller downloads, the [version 3 manifest](../api/v3/pages.json) describes each JSON file with a size ceiling of 49,152 bytes before parsing. JSON objects are keyed by uppercase hex prefix without separators. Each value holds the registered name, registry and country in that order. A missing country is null.
+The [details file](../api/v4/details.json.gz) maps each uppercase prefix to a registered address, an array of dated source events and a map of source names. Each event contains a date, one of `add`, `change` and `delete`, and the reported name. A removal date marks the observation in Mac-Tracker. A spelling change alone cannot establish a legal change of ownership.
 
-The [release manifest](../api/v3/index.json) records the date, snapshot hashes, previous revisions, counts and catalog field order. Use one release consistently. Verify its file hashes before replacing a local copy.
+The [v3 pages](../api/v3/pages.json) exclude deregistered entries. Each JSON partition is at most 49,152 bytes before parsing. Keys are uppercase hexadecimal prefixes without separators. Values hold the registered name, registry and country in that order. A missing country is null.
 
-Source names describe public organization registrations. Device type, model, owner and current location cannot be established from this dataset.
+The [first-byte index](../api/index.json) remains available for older clients. Its files vary in size. The historic examples in this directory assume 24-bit keys. For complete coverage preserve 6, 7 and 9 hex digits.
+
+A product category describes an organization’s portfolio. A registration alone cannot establish a specific model, owner or location.
