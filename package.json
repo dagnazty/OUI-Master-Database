@@ -1,24 +1,16 @@
 {
   "name": "oui-master-database",
-  "version": "2.0.0",
-  "description": "The most comprehensive MAC address manufacturer lookup database - 86,098+ vendors with device type classification, country codes, and registration dates from IEEE, Nmap, Wireshark, and HDM Mac-Tracker",
-  "main": "merge-oui-databases.js",
+  "version": "3.2.0",
+  "private": true,
+  "description": "Versioned IEEE registration data, public exports and offline reference catalog",
+  "repository": "github:dagnazty/OUI-Master-Database",
+  "homepage": "https://dagnazty.dev/oui/",
+  "bugs": "https://github.com/dagnazty/OUI-Master-Database/issues",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node merge-oui-databases.js test",
+    "fetch": "node merge-oui-databases.js fetch",
+    "build": "node merge-oui-databases.js",
+    "refresh": "npm test && npm run fetch && npm run build"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Ringmast4r/OUI-Master-Database.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/Ringmast4r/OUI-Master-Database/issues"
-  },
-  "homepage": "https://github.com/Ringmast4r/OUI-Master-Database#readme",
-  "dependencies": {
-    "better-sqlite3": "^12.5.0"
-  }
+  "engines": {"node": ">=20"}
 }
