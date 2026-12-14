@@ -1,34 +1,11 @@
-OUI Database Merge Statistics
-==============================
-
-IEEE Registries Processed:
-  MA-L (Large/OUI):   38,635 entries
-  MA-M (Medium):      6,190 entries
-  MA-S (Small):       6,829 entries
-  IAB (Individual):   4,575 entries
-  CID (Company ID):   209 entries
-  ─────────────────────────────────
-  IEEE Total:         56,438 entries
-
-Community Sources:
-  Wireshark:          55,963 entries
-  Nmap:               49,058 entries
-
-Historical Data:
-  Mac-Tracker:        56,551 registration dates
-
-Results:
-  Unique OUIs:        86,106 entries
-  Merged Entries:     75,353 (same OUI from multiple sources)
-
-Output Files:
-  master_oui.txt      2.43 MB  (simple grep/awk format)
-  master_oui.csv      9.05 MB  (full data with addresses)
-  master_oui.tsv      5.47 MB  (Excel/Sheets import)
-  master_oui.json     25.53 MB  (pretty-printed)
-  master_oui.min.json 19.52 MB  (compact for scripts)
-  master_oui.xml      18.68 MB  (enterprise/Java)
-  master_oui.db       18.07 MB  (SQLite ready-to-query)
-  import-to-d1.sql    11.30 MB  (SQL import script)
-
-Generated: 2025-12-28T11:41:18.597Z
+OUI Master Database • 2026-12-14
+Unique prefixes: 59,561
+IEEE address blocks: 59,325
+Company IDs: 232
+Community records: 4
+Distinct named organizations (case insensitive): 34,108
+Previous snapshot: 2025-12-28
+Added: 3,122   Removed: 0   Changed: 440
+Repeated source rows combined: 111,126
+Conflicting IEEE prefixes: 2
+Missing country: 657   Missing first observation: 4
