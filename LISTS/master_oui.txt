@@ -1,4 +1,4 @@
-# OUI Master Database 2026-12-14
+# OUI Atlas 2026-12-14 (retired assignments excluded)
 # Prefix (6, 7 or 9 hex digits)	Organization
 000000	XEROX CORPORATION
 000001	XEROX CORPORATION

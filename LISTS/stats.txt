@@ -1,9 +1,15 @@
-OUI Master Database • 2026-12-14
-Unique prefixes: 59,561
+OUI Atlas • 2026-12-14
+Unique prefixes: 59,655
+Currently listed by IEEE: 59,557
+Deregistered: 94
+Organization groups: 32,556
+With industry and product context: 31,772
+Unknown category: 27,883
+Active and community records: 59,561
 IEEE address blocks: 59,325
 Company IDs: 232
 Community records: 4
-Distinct named organizations (case insensitive): 34,108
+Distinct current name spellings (case insensitive): 34,108
 Previous snapshot: 2025-12-28
 Added: 3,122   Removed: 0   Changed: 440
 Repeated source rows combined: 111,126
