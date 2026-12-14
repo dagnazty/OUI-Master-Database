@@ -5,6 +5,11 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 from xml.etree import ElementTree as ET
 
+if __package__:
+    from . import atlas
+else:
+    import atlas
+
 ROOT = Path(__file__).resolve().parents[1]
 REG = {
     "mal": ("MA-L", 6, 38000),
@@ -37,7 +42,10 @@ FILES.update(
     nmap="nmap_prefixes.txt",
     history="mac_tracker_history.json",
 )
-FIELDS = "oui manufacturer registry short_name device_type registered_date address country sources prefix_bits aliases".split()
+FIELDS = (
+    "oui manufacturer registry short_name device_type registered_date address country sources prefix_bits aliases".split()
+    + atlas.FIELDS
+)
 CODES = set(
     (
         "AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW"
@@ -109,7 +117,11 @@ def packed(path, obj):
         fileobj=f, filename="", mode="wb", mtime=0, compresslevel=6
     ) as stream:
         stream.write(dump(obj).encode())
-    return dict(path="api/v3/" + path.name, bytes=path.stat().st_size, sha256=sha(path))
+    return dict(
+        path="api/" + path.parent.name + "/" + path.name,
+        bytes=path.stat().st_size,
+        sha256=sha(path),
+    )
 
 
 def unpack(path):
@@ -284,11 +296,16 @@ def download():
 
 
 def materialize(r):
-    row = dict(r, sources="+".join(r["sources"]), aliases=dump(r["aliases"]))
+    row = dict(
+        r,
+        sources="+".join(r["sources"]),
+        aliases=dump(r["aliases"]),
+        registrant_history=dump(r["registrant_history"]),
+    )
     return tuple(row[k] for k in FIELDS)
 
 
-def exports(out, rows, day):
+def exports(out, rows, day, active):
     out.mkdir(parents=True, exist_ok=True)
     for ext, delim in [("csv", ","), ("tsv", "\t")]:
         with (out / ("master_oui." + ext)).open("w", encoding="utf8", newline="") as f:
@@ -304,9 +321,9 @@ def exports(out, rows, day):
     )
     with (out / "master_oui.txt").open("w", encoding="utf8", newline="\n") as f:
         f.write(
-            f"# OUI Master Database {day}\n# Prefix (6, 7 or 9 hex digits)\tOrganization\n"
+            f"# OUI Atlas {day} (retired assignments excluded)\n# Prefix (6, 7 or 9 hex digits)\tOrganization\n"
         )
-        for k, r in rows.items():
+        for k, r in active.items():
             f.write(k + "\t" + r["manufacturer"] + "\n")
     with (out / "master_oui.xml").open("w", encoding="utf8", newline="\n") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<oui_database>\n')
@@ -335,6 +352,9 @@ def exports(out, rows, day):
             "registered_date",
             "country",
             "short_name",
+            "organization",
+            "status",
+            "industry",
         )
     )
     db = sqlite3.connect(out / "master_oui.db")
@@ -346,6 +366,14 @@ def exports(out, rows, day):
         )
     db.executescript(indexes)
     db.close()
+    atlas.directory_export(out, rows)
+    with (out / "master_oui.ndjson").open("w", encoding="utf8", newline="\n") as stream:
+        for r in rows.values():
+            stream.write(dump(r) + "\n")
+    with (out / "master_oui.csv.gz").open("wb") as raw, gzip.GzipFile(
+        filename="", fileobj=raw, mode="wb", mtime=0, compresslevel=6
+    ) as gz:
+        gz.write((out / "master_oui.csv").read_bytes())
 
     def quote(v):
         if v is None:
@@ -360,11 +388,17 @@ def exports(out, rows, day):
             + ddl
         )
         block = []
+        size = 0
         for r in rows.values():
-            block.append("(" + ",".join(map(quote, materialize(r))) + ")")
-            if len(block) == 60:
+            literal = "(" + ",".join(map(quote, materialize(r))) + ")"
+            length = len(literal.encode()) + 2
+            check(length < 90000, "Oversized SQL row")
+            if size + length > 90000 or len(block) >= 60:
                 f.write("INSERT INTO oui_registry VALUES\n" + ",\n".join(block) + ";\n")
                 block = []
+                size = 0
+            block.append(literal)
+            size += length
         if block:
             f.write("INSERT INTO oui_registry VALUES\n" + ",\n".join(block) + ";\n")
         f.write(indexes)
@@ -488,7 +522,7 @@ def compare(old, new):
     return changes
 
 
-def validate(stage, rows):
+def validate(stage, rows, active):
     out = stage / "LISTS"
     keys = [r["oui"] for r in rows.values()]
     data = {r["oui"]: {k: v for k, v in r.items() if k != "oui"} for r in rows.values()}
@@ -509,7 +543,7 @@ def validate(stage, rows):
                 )
             check(next(reader, None) == None, "Trailing rows")
     txt = (out / "master_oui.txt").read_text(encoding="utf8").splitlines()[2:]
-    check(txt == [k + "\t" + r["manufacturer"] for k, r in rows.items()], "Lossy TXT")
+    check(txt == [k + "\t" + r["manufacturer"] for k, r in active.items()], "Lossy TXT")
     it = iter(rows.values())
     for _, el in ET.iterparse(out / "master_oui.xml", events=("end",)):
         if el.tag == "entry":
@@ -540,8 +574,34 @@ def validate(stage, rows):
             if p.name == "index.json":
                 continue
             allkeys.extend(key_of(k) for k in json.loads(p.read_bytes()))
-        check(sorted(allkeys) == list(rows), "API mismatch " + str(base))
-    print("All eight exports, both API versions and SQL round trips passed.")
+        check(sorted(allkeys) == list(active), "API mismatch " + str(base))
+    check(
+        gzip.decompress((out / "master_oui.csv.gz").read_bytes())
+        == (out / "master_oui.csv").read_bytes(),
+        "CSV gzip mismatch",
+    )
+    with (out / "master_oui.ndjson").open(encoding="utf8") as f:
+        check(
+            all(
+                json.loads(line) == r for line, r in zip(f, rows.values(), strict=True)
+            ),
+            "NDJSON mismatch",
+        )
+    with (out / "deregistered.csv").open(encoding="utf8") as f:
+        retired = {key_of(r["oui"]): r["deregistered_date"] for r in csv.DictReader(f)}
+        check(
+            retired
+            == {k: r["deregistered_date"] for k, r in rows.items() if k not in active},
+            "Retired records mismatch",
+        )
+    with (out / "organizations.csv").open(encoding="utf8") as f:
+        check(
+            {r["organization"] for r in csv.DictReader(f)} == set(atlas.grouped(rows)),
+            "Organization mismatch",
+        )
+    print(
+        "Ten exports, both active APIs, historic registrations and organization directory passed."
+    )
 
 
 def build():
@@ -563,7 +623,8 @@ def build():
             )
         check(day >= last["date"], "Older than the latest release")
         if (
-            last["sources"] == health
+            (ROOT / "api/v4/index.json").exists()
+            and last["sources"] == health
             and last["date"] == day
             and not os.getenv("REBUILD")
         ):
@@ -578,7 +639,9 @@ def build():
         out = stage / "LISTS"
         api = stage / "api"
         v3 = api / "v3"
-        exports(out, rows, day)
+        allrows, directory = atlas.prepare(rows, history, entry, issues)
+        enriched = atlas.report(allrows, directory)
+        exports(out, allrows, day, rows)
         sizes, shards = make_api(api, rows)
         olddir = ROOT / "api/v3"
         if last:
@@ -670,6 +733,7 @@ def build():
                     }
                 ),
                 v3="v3/index.json",
+                v4="v4/index.json",
             ),
         )
         save(
@@ -678,15 +742,66 @@ def build():
                 date=day, fields=["manufacturer", "registry", "country"], pages=shards
             ),
         )
-        validate(stage, rows)
-        save(out / "quality.json", dict(date=day, sources=health, **stats))
+        validate(stage, allrows, rows)
+        v4 = api / "v4"
+        v4.mkdir(exist_ok=True)
+        v4latest = ROOT / "api/v4/index.json"
+        previous4 = old
+        archive4 = archive
+        if v4latest.exists():
+            last4 = json.loads(v4latest.read_bytes())
+            archive4 = list(last4["archive"])
+            if last4["date"] != day:
+                previous4 = unpack(v4latest.parent / "catalog.json.gz")
+                archive4.insert(
+                    0,
+                    dict(
+                        date=last4["date"],
+                        ref=commit,
+                        total=last4["total"],
+                        catalog=last4["catalog"],
+                    ),
+                )
+            else:
+                previous4 = unpack(v4latest.parent / "previous.json.gz")
+        check(
+            len(allrows) == len(rows) + enriched["statuses"]["deregistered"],
+            "Status count mismatch",
+        )
+        full = atlas.extend_catalog(compact(allrows), allrows)
+        bundle = dict(
+            catalog=packed(v4 / "catalog.json.gz", full),
+            previous=packed(v4 / "previous.json.gz", previous4),
+            details=packed(
+                v4 / "details.json.gz",
+                {
+                    k: [r["address"], history.get(k, []), variants.get(k, {})]
+                    for k, r in allrows.items()
+                },
+            ),
+        )
+        check(
+            unpack(v4 / "catalog.json.gz") == full
+            and len(unpack(v4 / "details.json.gz")) == len(full),
+            "Atlas snapshot drift",
+        )
+        save(
+            out / "quality.json",
+            dict(date=day, sources=health, **stats, atlas=enriched),
+        )
         save(out / "changes.json", dict(date=day, previous=archive[0]["date"], **diff))
-        summary = f"""OUI Master Database • {day}
-Unique prefixes: {len(rows):,}
+        summary = f"""OUI Atlas • {day}
+Unique prefixes: {len(allrows):,}
+Currently listed by IEEE: {enriched['statuses']['current']:,}
+Deregistered: {enriched['statuses']['deregistered']:,}
+Organization groups: {enriched['namedOrganizations']:,}
+With industry and product context: {enriched['classified']:,}
+Unknown category: {enriched['confidence']['unknown']:,}
+Active and community records: {len(rows):,}
 IEEE address blocks: {len(rows)-extra-registry['CID']:,}
 Company IDs: {registry['CID']:,}
 Community records: {extra}
-Distinct named organizations (case insensitive): {stats['organizations']:,}
+Distinct current name spellings (case insensitive): {stats['organizations']:,}
 Previous snapshot: {archive[0]['date']}
 Added: {counts['added']:,}   Removed: {counts['removed']:,}   Changed: {counts['changed']:,}
 Repeated source rows combined: {stats['merged']:,}
@@ -743,6 +858,27 @@ Missing country: {stats['missingCountry']:,}   Missing first observation: {stats
             ),
         )
         check(unpack(v3 / "catalog.json.gz") == current, "Catalog verification failed")
+        manifest = json.loads((v3 / "index.json").read_bytes())
+        manifest.update(
+            schema=4,
+            total=len(allrows),
+            active=len(rows),
+            atlas=enriched,
+            archive=archive4,
+            **bundle,
+        )
+        manifest["fields"] += [
+            "organization_name",
+            "status",
+            "deregistered_date",
+            "industry",
+            "product_category",
+            "classification_confidence",
+            "classification_source",
+            "name_source",
+        ]
+        manifest["fields"][1] = "registrant_raw"
+        save(v4 / "index.json", manifest)
         for name in ("api", "LISTS"):
             target = ROOT / name
             # Replace only generated assets. Publish a single Git revision after both directories pass.

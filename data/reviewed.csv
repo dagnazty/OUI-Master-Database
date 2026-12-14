@@ -1,0 +1,50 @@
+organization,industry,product_category,confidence,source,reviewed
+Espressif,Semiconductors,Microcontrollers and wireless modules,high,https://www.espressif.com/en/products/socs,2026-12-14
+Intel,Semiconductors,Processors and computing components,high,https://www.intel.com/content/www/us/en/products/overview.html,2026-12-14
+Texas Instruments,Semiconductors,Microcontrollers and processors,high,https://www.ti.com/product-category/microcontrollers-processors/overview.html,2026-12-14
+Annapurna labs,Semiconductors,Custom cloud silicon,high,https://aws.amazon.com/solutions/case-studies/annapurna-labs-fsx/,2026-12-14
+Silicon Labs,Semiconductors,Wireless systems on chip,high,https://www.silabs.com/wireless-soc,2026-12-14
+NXP Semiconductors,Semiconductors,Embedded processors and controllers,high,https://www.nxp.com/,2026-12-14
+EM Microelectronic,Semiconductors,Chips and modules,high,https://www.emmicroelectronic.com/,2026-12-14
+Broadcom,Semiconductors,Connectivity chips,medium,https://www.broadcom.com/,2026-12-14
+AltoBeam,Semiconductors,Wireless chips,medium,https://www.altobeam.com/,2026-12-14
+Bouffalo Lab,Semiconductors,Microcontrollers and wireless chips,medium,https://www.bouffalolab.com/,2026-12-14
+Apple,Consumer electronics,"Computers, phones and wearables",high,https://www.apple.com/store,2026-12-14
+Google,Consumer electronics,"Phones, home electronics and wearables",high,https://store.google.com/,2026-12-14
+Amazon,Consumer electronics,Consumer devices and accessories,high,https://www.aboutamazon.com/what-we-do/devices-services,2026-12-14
+Samsung Electronics,Consumer electronics,"Mobile, television and home appliances",high,https://www.samsung.com/us/,2026-12-14
+LG Electronics,Consumer electronics,TVs and home appliances,high,https://www.lg.com/us,2026-12-14
+Xiaomi,Consumer electronics,Mobile and home electronics,medium,https://www.mi.com/global/,2026-12-14
+OPPO,Consumer electronics,Phones and accessories,medium,https://www.oppo.com/en/,2026-12-14
+vivo,Consumer electronics,Phones and accessories,medium,https://www.vivo.com/en,2026-12-14
+Lenovo / Motorola Mobility,Consumer electronics,Mobile devices,medium,https://www.motorola.com/us/en/smartphones,2026-12-14
+Raspberry Pi,Computing,Single-board computers and modules,high,https://www.raspberrypi.com/products/,2026-12-14
+Dell,Computing,Computers and monitors,high,https://www.dell.com/en-us,2026-12-14
+Microsoft,Computing,Computers and tablets,high,https://www.microsoft.com/en-us/surface,2026-12-14
+HP Inc.,Computing,Computers and printers,high,https://www.hp.com/us-en/home.html,2026-12-14
+Phytec Messtechnik GmbH,Computing,Embedded computer modules,medium,https://www.phytec.de/,2026-12-14
+Nintendo,Gaming,Game consoles and accessories,high,https://www.nintendo.com/us/gaming-systems/,2026-12-14
+ZTE,Telecommunications,Communications equipment,medium,https://www.zte.com.cn/global/,2026-12-14
+Huawei,Telecommunications,Communications and consumer electronics,medium,https://consumer.huawei.com/en/,2026-12-14
+Ciena Corporation,Telecommunications,Optical networking equipment,medium,https://www.ciena.com/products,2026-12-14
+Ericsson,Telecommunications,Telecom equipment,medium,https://www.ericsson.com/en/portfolio/networks,2026-12-14
+Cisco,Networking,Networking equipment,high,https://www.cisco.com/site/us/en/products/index.html,2026-12-14
+Juniper Networks,Networking,Networking equipment,high,https://www.juniper.net/us/en/products/routers.html,2026-12-14
+Mellanox Technologies,Networking,Network interconnects,high,https://www.nvidia.com/en-us/networking/,2026-12-14
+Ruijie Networks,Networking,Networking equipment,medium,https://www.ruijie.com/,2026-12-14
+Edgecore Networks,Networking,Network infrastructure,medium,https://www.edge-core.com/,2026-12-14
+TP-Link,Networking,Networking and smart home products,medium,https://www.tp-link.com/us/,2026-12-14
+Foxconn (Hon Hai),Electronic components,Electronics manufacturing,medium,https://www.foxconn.com/en-us/,2026-12-14
+Samsung Electro-Mechanics,Electronic components,Electronic components,medium,https://www.samsungsem.com/global/index.do,2026-12-14
+LG Innotek,Electronic components,Electronic components and modules,medium,https://www.lginnotek.com/,2026-12-14
+Murata,Electronic components,Components and modules,medium,https://www.murata.com/en-us/products,2026-12-14
+Quectel,Electronic components,IoT modules,high,https://www.quectel.com/,2026-12-14
+AzureWave,Electronic components,Wireless modules,medium,https://www.azurewave.com/,2026-12-14
+AMPAK,Electronic components,Wireless modules,medium,https://www.ampak.com.tw/,2026-12-14
+Liteon,Electronic components,Electronic components,medium,https://www.liteon.com/en/,2026-12-14
+Fn-Link,Electronic components,Wireless modules,medium,https://www.fn-link.com/,2026-12-14
+Compal,Electronic components,Electronics manufacturing,medium,https://www.compal.com/,2026-12-14
+Flex (Flextronics),Electronic components,Electronics manufacturing,medium,https://flex.com/,2026-12-14
+Aplex Technology Inc.,Industrial technology,Industrial computing,medium,https://www.aplex.com/,2026-12-14
+Honeywell,Industrial technology,Industrial automation,medium,https://www.honeywell.com/us/en,2026-12-14
+Tuya,Connected products,IoT platform and connected devices,medium,https://www.tuya.com/,2026-12-14

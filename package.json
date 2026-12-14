@@ -1,8 +1,8 @@
 {
   "name": "oui-master-database",
-  "version": "3.2.0",
+  "version": "4.0.0",
   "private": true,
-  "description": "Versioned IEEE registration data, public exports and offline reference catalog",
+  "description": "OUI Atlas · Public IEEE registrations, organization profiles, historical records and offline search",
   "repository": "github:dagnazty/OUI-Master-Database",
   "homepage": "https://dagnazty.dev/oui/",
   "bugs": "https://github.com/dagnazty/OUI-Master-Database/issues",

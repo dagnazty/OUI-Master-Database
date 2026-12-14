@@ -6,7 +6,9 @@ on:
   push:
     branches: [master]
     paths:
-      - 'scripts/registry.py'
+      - 'scripts/**'
+      - 'data/**'
+      - 'package.json'
       - '.github/workflows/update-database.yml'
       - 'tests/**'
 permissions:
@@ -35,6 +37,7 @@ jobs:
           REBUILD: ${{ github.event_name == 'push' && 'yes' || '' }}
         run: |
           python3 scripts/registry.py build
+          python3 scripts/notes.py
           python3 -m unittest discover -s tests -v
           (cd LISTS && sha256sum --check SHA256SUMS)
           cat LISTS/stats.txt >> "$GITHUB_STEP_SUMMARY"
@@ -42,7 +45,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -A LISTS api sources
+          git add -A LISTS api sources RELEASE.md docs/snapshot.svg
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -50,3 +53,22 @@ jobs:
             git push origin HEAD:master
           fi
           gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Attach the checked snapshot to its release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version="v$(python3 -c "import json;print(json.load(open('package.json'))['version'])")"
+          day=$(python3 -c "import json;print(json.load(open('api/v4/index.json'))['date'])")
+          tag="$version"
+          if gh release view "$version" --json tagName >/dev/null 2>&1; then
+            published=$(gh release view "$version" --json publishedAt --jq .publishedAt)
+            if [[ "${published:0:10}" == "$day" ]]; then exit 0; fi
+            tag="registry-$day"
+            if gh release view "$tag" --json tagName >/dev/null 2>&1; then exit 0; fi
+          fi
+          gh release create "$tag" --target "$(git rev-parse HEAD)" \
+            --title "OUI Atlas · $tag" --notes-file RELEASE.md \
+            "LISTS/registry-$day.zip" LISTS/SHA256SUMS LISTS/master_oui.csv.gz \
+            LISTS/master_oui.db LISTS/organizations.csv LISTS/deregistered.csv \
+            LISTS/changes.json LISTS/quality.json
