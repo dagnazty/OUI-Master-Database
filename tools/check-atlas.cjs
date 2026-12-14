@@ -19,13 +19,11 @@ async function check() {
     const errors = []
     page.on('pageerror', (err) => errors.push(err.message))
     const ready = async (selector, part) => {
-      const element = page.locator(selector).first()
+      const matches = page.locator(selector)
+      const element = part
+        ? matches.filter({ hasText: part }).first()
+        : matches.first()
       await element.waitFor()
-      if (part)
-        assert.ok(
-          (await element.innerText()).toLowerCase().includes(part.toLowerCase()),
-          part + ' missing in ' + selector,
-        )
       await page.evaluate(() => document.fonts.ready.then(() => true))
       assert.ok(
         await page.evaluate(
@@ -44,7 +42,9 @@ async function check() {
     await ready('#directory-search')
     await page.locator('#directory-search input').fill('Espressif')
     await page.locator('#directory-search button').click()
+    await page.waitForURL(/#directory\?q=Espressif/)
     await page.locator('.org-grid a[href="#org?q=Espressif"]').click()
+    await ready('.info-card')
     await ready('h2', 'Espressif')
     await ready('.info-card', 'Microcontrollers')
     await snap('profile')
