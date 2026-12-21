@@ -1,17 +1,17 @@
-## OUI Atlas · 2026-12-14
+## OUI Atlas · 2026-12-21
 
 [Search the registry](https://dagnazty.dev/oui/) · [Organizations](https://dagnazty.dev/oui/#directory) · [Compare snapshots](https://dagnazty.dev/oui/#changes)
 
 | Registry | Records |
 | --- | ---: |
-| Current IEEE entries, including company IDs | 59,557 |
+| Current IEEE entries, including company IDs | 59,671 |
 | Deregistered | 94 |
 | Legacy | 4 |
-| **Total** | **59,655** |
+| **Total** | **59,769** |
 
-The comparison with 2025-12-28 includes 3,122 additions, 440 changes and 0 removals across the current and legacy catalogs. The historical archive is counted separately.
+The comparison with 2026-12-14 includes 114 additions, 3 changes and 0 removals across the current and legacy catalogs. The historical archive is counted separately.
 
-31,772 entries include organization-level product context. 27,883 remain unclassified.
+31,820 entries include organization-level product context. 27,949 remain unclassified.
 
 ### Using this release
 
