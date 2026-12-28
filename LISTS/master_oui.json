@@ -315544,6 +315544,32 @@
     "classification_source": "Ringmast4r / curated / 0.9",
     "name_source": "Ringmast4r · exact"
   },
+  "00:37:CC": {
+    "manufacturer": "AltoBeam Inc.",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "AltoBeam",
+    "registrant_raw": "AltoBeam Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "AltoBeam Inc."
+    ],
+    "industry": "Semiconductors",
+    "product_category": "Wireless chips",
+    "classification_confidence": "medium",
+    "classification_source": "https://www.altobeam.com/",
+    "name_source": "Ringmast4r · exact"
+  },
   "00:38:DF": {
     "manufacturer": "Cisco Systems, Inc",
     "registry": "MA-L",
@@ -471747,6 +471773,32 @@
     "classification_source": null,
     "name_source": "Ringmast4r · exact"
   },
+  "00:93:A2": {
+    "manufacturer": "Maritime Infrastructure Partners",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-23",
+    "address": "59 Maple Street Sugar Grove IL US 60554",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Maritime Infrastructure Partners",
+    "registrant_raw": "Maritime Infrastructure Partners",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Maritime Infrastructure Partners"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
+  },
   "00:94:A1": {
     "manufacturer": "F5 Inc.",
     "registry": "MA-L",
@@ -492191,6 +492243,32 @@
     "product_category": "Unknown",
     "classification_confidence": "unknown",
     "classification_source": null,
+    "name_source": "Ringmast4r · exact"
+  },
+  "00:CD:E5": {
+    "manufacturer": "Juniper Networks",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "1133 Innovation Way Sunnyvale CA US 94089",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Juniper Networks",
+    "registrant_raw": "Juniper Networks",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Juniper Networks"
+    ],
+    "industry": "Networking",
+    "product_category": "Networking equipment",
+    "classification_confidence": "high",
+    "classification_source": "https://www.juniper.net/us/en/products/routers.html",
     "name_source": "Ringmast4r · exact"
   },
   "00:CD:FE": {
@@ -520195,13 +520273,14 @@
   "04:90:14": {
     "manufacturer": "TR Electronic GmbH",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "TRElectronic",
     "device_type": null,
     "registered_date": "2026-12-16",
     "address": "Eglishalde 6 Trossingen DE 78647",
     "country": "DE",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -534845,13 +534924,14 @@
   "08:1A:D7": {
     "manufacturer": "Sichuan Heentai Semiconductor Co.,Ltd.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "SichuanHeent",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "Empeter Intelligent Manufacturing Industrial Park, Chuanshan District, Suining City, Sichuan Province,China Suning Sichuan CN 629000",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -556576,6 +556656,32 @@
     "classification_source": "Ringmast4r / curated / 0.95",
     "name_source": "Ringmast4r · exact"
   },
+  "0C:77:18": {
+    "manufacturer": "AltoBeam Inc.",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "AltoBeam",
+    "registrant_raw": "AltoBeam Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "AltoBeam Inc."
+    ],
+    "industry": "Semiconductors",
+    "product_category": "Wireless chips",
+    "classification_confidence": "medium",
+    "classification_source": "https://www.altobeam.com/",
+    "name_source": "Ringmast4r · exact"
+  },
   "0C:77:1A": {
     "manufacturer": "Apple, Inc.",
     "registry": "MA-L",
@@ -570487,13 +570593,14 @@
   "10:30:A8": {
     "manufacturer": "Zhanglian Technology (Shenzhen) Co., Ltd.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "ZhanglianTec",
     "device_type": null,
     "registered_date": "2026-12-16",
     "address": "6/F, Building A, Zhonghuifu R&D Industrial Park, No.1 Langjing Road, Longhua District, Shenzhen, Guangdong, China Shenzhen Guangdong CN 518000",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -577727,6 +577834,32 @@
     "classification_source": "https://consumer.huawei.com/en/",
     "name_source": "Ringmast4r · exact"
   },
+  "10:AC:A5": {
+    "manufacturer": "Jiangxi Risound Electronics Co.,LTD",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "No 271,innovation Avenue, Jinggangshan economic and Technological Development Zone Ji'an Jiangxi CN 343100",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Jiangxi Risound Electronics Co.,LTD",
+    "registrant_raw": "Jiangxi Risound Electronics Co.,LTD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Jiangxi Risound Electronics Co.,LTD"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Ringmast4r · exact"
+  },
   "10:AE:60": {
     "manufacturer": "Amazon Technologies Inc.",
     "registry": "MA-L",
@@ -584298,6 +584431,32 @@
     "classification_confidence": "unknown",
     "classification_source": null,
     "name_source": "Ringmast4r · exact"
+  },
+  "14:1D:51": {
+    "manufacturer": "OLANIX Inc.",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-25",
+    "address": "7F, No. 25, Sec. 1, Dunhua S. Rd., Songshan Dist. Taipei TW 105408",
+    "country": "TW",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "OLANIX Inc.",
+    "registrant_raw": "OLANIX Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "OLANIX Inc."
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
   },
   "14:1F:78": {
     "manufacturer": "Samsung Electronics Co.,Ltd",
@@ -601787,6 +601946,32 @@
     "classification_source": "https://www.ti.com/product-category/microcontrollers-processors/overview.html",
     "name_source": "Ringmast4r · exact"
   },
+  "18:63:52": {
+    "manufacturer": "Arista Networks",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-25",
+    "address": "5453 Great America Parkway Santa Clara CA US 95054",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Arista Networks",
+    "registrant_raw": "Arista Networks",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Arista Networks"
+    ],
+    "industry": "Networking",
+    "product_category": "Switch",
+    "classification_confidence": "medium",
+    "classification_source": "Ringmast4r / curated / 0.85",
+    "name_source": "Ringmast4r · exact"
+  },
   "18:64:72": {
     "manufacturer": "Hewlett Packard Enterprise",
     "registry": "MA-L",
@@ -611970,13 +612155,14 @@
   "18:F0:D9": {
     "manufacturer": "MITSUMI ELECTRIC CO.,LTD.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "MitsumiElect",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "2-11-2, Tsurumaki Tama-shi Tokyo JP 206-8567",
     "country": "JP",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -635685,6 +635871,32 @@
     "classification_source": "https://www.lginnotek.com/",
     "name_source": "Ringmast4r · exact"
   },
+  "20:3F:11": {
+    "manufacturer": "eero inc.",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "660 3rd Street San Francisco CA US 94107",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "eero",
+    "registrant_raw": "eero inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "eero inc."
+    ],
+    "industry": "Networking",
+    "product_category": "Mesh node",
+    "classification_confidence": "high",
+    "classification_source": "Ringmast4r / curated / 0.95",
+    "name_source": "Ringmast4r · exact"
+  },
   "20:40:05": {
     "manufacturer": "feno GmbH",
     "registry": "MA-L",
@@ -642024,13 +642236,14 @@
   "20:B4:04": {
     "manufacturer": "UNIONMAN TECHNOLOGY CO.,LTD",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "UnionmanTech",
     "device_type": null,
     "registered_date": "2026-12-18",
     "address": "No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway Huizhou Guangdong CN 516025",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -662987,6 +663200,32 @@
     "classification_source": "https://consumer.huawei.com/en/",
     "name_source": "Ringmast4r · exact"
   },
+  "28:1E:6F": {
+    "manufacturer": "EM Microelectronic",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074",
+    "country": "CH",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "EM Microelectronic",
+    "registrant_raw": "EM Microelectronic",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "EM Microelectronic"
+    ],
+    "industry": "Semiconductors",
+    "product_category": "Chips and modules",
+    "classification_confidence": "high",
+    "classification_source": "https://www.emmicroelectronic.com/",
+    "name_source": "Ringmast4r · exact"
+  },
   "28:1F:81": {
     "manufacturer": "SOXAI Inc.",
     "registry": "MA-L",
@@ -663102,16 +663341,43 @@
     "classification_source": null,
     "name_source": "Ringmast4r · exact"
   },
+  "28:23:99": {
+    "manufacturer": "Zyxel Communications Corporation",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-25",
+    "address": "No. 6 Innovation Road II, Science Park Hsichu Taiwan TW 300",
+    "country": "TW",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Zyxel",
+    "registrant_raw": "Zyxel Communications Corporation",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Zyxel Communications Corporation"
+    ],
+    "industry": "Networking",
+    "product_category": "Isp gateway",
+    "classification_confidence": "medium",
+    "classification_source": "Ringmast4r / curated / 0.85",
+    "name_source": "Ringmast4r · exact"
+  },
   "28:23:E2": {
     "manufacturer": "Feitian Technologies Co., Ltd",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "FeitianTechn",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "Floor 17, Tower B, Huizhi Mansion, No.9 Xueqing Rd, Haidian District Beijing CN 100085",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -664609,6 +664875,32 @@
     "classification_confidence": "high",
     "classification_source": "Ringmast4r / research-2026-09-13-wave3 / 0.9",
     "name_source": "Ringmast4r · exact"
+  },
+  "28:36:02": {
+    "manufacturer": "Terasys Co., Ltd.",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-24",
+    "address": "Room 520, 521, G-Tower, 755 Taejang-ro Gimpo-si Gyeonggi-do KR 10090",
+    "country": "KR",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Terasys Co., Ltd.",
+    "registrant_raw": "Terasys Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Terasys Co., Ltd."
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
   },
   "28:36:13": {
     "manufacturer": "IEEE Registration Authority",
@@ -668476,13 +668768,14 @@
   "28:76:F6": {
     "manufacturer": "Neuron Industries",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "NeuronIndust",
     "device_type": null,
     "registered_date": "2026-12-17",
     "address": "1301 N Broadway STE 61929 Los Angeles CA US 90012",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -668974,13 +669267,14 @@
   "28:82:6A": {
     "manufacturer": "Espressif Systems (Singapore) Pte. Ltd",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "EspressifPte",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore SG 138577",
     "country": "SG",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -684054,6 +684348,32 @@
     "classification_source": "https://www.cisco.com/site/us/en/products/index.html",
     "name_source": "Ringmast4r · exact"
   },
+  "2C:4F:8B": {
+    "manufacturer": "GN A/S",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-21",
+    "address": "Lautrupbjerg 7 Ballerup DK 2750",
+    "country": "DK",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "GN A/S",
+    "registrant_raw": "GN A/S",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "GN A/S"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
+  },
   "2C:50:89": {
     "manufacturer": "Shenzhen Kaixuan Visual Technology Co.,Limited",
     "registry": "MA-L",
@@ -689267,7 +689587,7 @@
     "name_source": "Ringmast4r · exact"
   },
   "2C:A0:2F": {
-    "manufacturer": "Veroguard Systems Pty Ltd",
+    "manufacturer": "Keyek, Incorporated",
     "registry": "MA-L",
     "short_name": "Veroguard",
     "device_type": null,
@@ -689281,20 +689601,22 @@
     ],
     "prefix_bits": 24,
     "aliases": [
+      "Veroguard Systems Pty Ltd",
       "Veroguard Systems"
     ],
-    "organization": "Veroguard Systems Pty Ltd",
-    "registrant_raw": "Veroguard Systems Pty Ltd",
+    "organization": "Keyek, Incorporated",
+    "registrant_raw": "Keyek, Incorporated",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": [
-      "Veroguard Systems Pty Ltd"
+      "Veroguard Systems Pty Ltd",
+      "Keyek, Incorporated"
     ],
     "industry": "Unknown",
     "product_category": "Unknown",
     "classification_confidence": "unknown",
     "classification_source": null,
-    "name_source": "Ringmast4r · exact"
+    "name_source": "Registry"
   },
   "2C:A0:42": {
     "manufacturer": "Huawei Device Co., Ltd.",
@@ -692771,13 +693093,14 @@
   "2C:D2:6A": {
     "manufacturer": "Rittal North America, LLC",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "RittalNorthA",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "425 N. Martingale Rd. Schaumburg IL US 60193",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -694759,13 +695082,14 @@
   "2C:FB:D2": {
     "manufacturer": "HUAWEI TECHNOLOGIES CO.,LTD",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiTechno",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan CN 523808",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -696922,13 +697246,14 @@
   "30:13:29": {
     "manufacturer": "Shenzhen Bilian Electronic Co.,Ltd",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "BilianElectr",
     "device_type": null,
     "registered_date": "2026-12-16",
     "address": "Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District Shenzhen City Guangdong Province CN 518000",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -715509,6 +715834,32 @@
     "product_category": "Video doorbell",
     "classification_confidence": "high",
     "classification_source": "Ringmast4r / curated / 0.9",
+    "name_source": "Ringmast4r · exact"
+  },
+  "34:40:86": {
+    "manufacturer": "Silicon Laboratories",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "400 West Cesar Chavez Austin TX US 78701",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Silicon Labs",
+    "registrant_raw": "Silicon Laboratories",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Silicon Laboratories"
+    ],
+    "industry": "Semiconductors",
+    "product_category": "Wireless systems on chip",
+    "classification_confidence": "high",
+    "classification_source": "https://www.silabs.com/wireless-soc",
     "name_source": "Ringmast4r · exact"
   },
   "34:40:B5": {
@@ -735311,13 +735662,14 @@
   "38:66:76": {
     "manufacturer": "E-FLOPS LLC",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "EFlops",
     "device_type": null,
     "registered_date": "2026-12-16",
     "address": "ter. Highway Baltia, 26th km, house 5, building 3, unit II, office 501 Krasnogorsk Moscow region RU 143421",
     "country": "RU",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -740783,6 +741135,32 @@
     "classification_confidence": "unknown",
     "classification_source": null,
     "name_source": "Ringmast4r · exact"
+  },
+  "38:B1:B6": {
+    "manufacturer": "Shanghai Yuxun Network Technology Co., Ltd.",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "Room 510, 5F, Building 7, No.200 Tianlin Rd, Xuhui District, Shanghai, CHINA Shanghai CN 200233",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Shanghai Yuxun Network Technology Co., Ltd.",
+    "registrant_raw": "Shanghai Yuxun Network Technology Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Shanghai Yuxun Network Technology Co., Ltd."
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
   },
   "38:B1:DB": {
     "manufacturer": "Hon Hai Precision Ind. Co.,Ltd.",
@@ -750356,13 +750734,14 @@
   "3C:37:0C": {
     "manufacturer": "Cisco Systems, Inc",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "Cisco",
     "device_type": null,
     "registered_date": "2026-12-17",
     "address": "80 West Tasman Drive San Jose CA US 94568",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -773880,13 +774259,14 @@
   "40:C0:3A": {
     "manufacturer": "TP-Link Systems Inc.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "TPLink",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "10 Mauchly Irvine CA US 92618",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -793262,6 +793642,32 @@
     "classification_source": null,
     "name_source": "Ringmast4r · exact"
   },
+  "44:22:AA": {
+    "manufacturer": "Nokia",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "600 March Road Kanata Ontario CA K2K 2E6",
+    "country": "CA",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Nokia",
+    "registrant_raw": "Nokia",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Nokia"
+    ],
+    "industry": "Networking",
+    "product_category": "Router",
+    "classification_confidence": "medium",
+    "classification_source": "Ringmast4r / research-2026-09-13-agents / 0.85",
+    "name_source": "Ringmast4r · exact"
+  },
   "44:22:BE": {
     "manufacturer": "rescuetrack GmbH",
     "registry": "MA-L",
@@ -793776,13 +794182,14 @@
   "44:2C:AE": {
     "manufacturer": "Mellanox Technologies, Inc.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "MellanoxTech",
     "device_type": null,
     "registered_date": "2026-12-17",
     "address": "350 Oakmead Parkway, Suite 100 Sunnyvale CA US 94085",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -798161,13 +798568,14 @@
   "44:75:4C:0": {
     "manufacturer": "Guangzhou Felicity Solar Technology Co., Ltd",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "GuangzhouFel",
     "device_type": null,
     "registered_date": "2026-12-14",
     "address": "(Airport Baiyun)No.2, 4, 6, 8, 10, and 12 Donghua Huaye Road, Renhe Town, Baiyun District, Guangzhou, Guangdong, P. R. China guangzhou guangdong CN 510000",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -798187,13 +798595,14 @@
   "44:75:4C:1": {
     "manufacturer": "Fasetto, Inc",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "Fasetto",
     "device_type": null,
     "registered_date": "2026-12-16",
     "address": "8175 E Evans Rd, #14365 Scottsdale AZ US 85267",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -798213,13 +798622,14 @@
   "44:75:4C:2": {
     "manufacturer": "Zenali Innovative Technologies Private Limted",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "ZenaliInnova",
     "device_type": null,
     "registered_date": "2026-12-16",
     "address": "BHIVE Platinum Old Airport Road Campus Indiranagar, HAL Old Airport Rd HAL 2nd Stage, Stage 2, Kodihalli Bangalore Karnataka IN 560008",
     "country": "IN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -798239,13 +798649,14 @@
   "44:75:4C:3": {
     "manufacturer": "Triorail Bahnfunk GmbH",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "TriorailBahn",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "Luitpoldstr. 2a Pfaffenhofen an der Ilm DE 85276",
     "country": "DE",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -798265,13 +798676,14 @@
   "44:75:4C:4": {
     "manufacturer": "CICOR ROMANIA SRL",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "CicorRomania",
     "device_type": null,
     "registered_date": "2026-12-18",
     "address": "Street 3 Zona Industriala Arad Vest, No. 14 Arad Arad RO 310491",
     "country": "RO",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -798291,13 +798703,14 @@
   "44:75:4C:5": {
     "manufacturer": "Nuance Hearing Ltd.",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "NuanceHearin",
     "device_type": null,
     "registered_date": "2026-12-14",
     "address": "Raoul Wallenberg 24, Building A1, Floor 3 Tel Aviv IL 6971920",
     "country": "IL",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -798317,13 +798730,14 @@
   "44:75:4C:6": {
     "manufacturer": "Brown Bear Technologies, LLC.",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "BrownBearTec",
     "device_type": null,
     "registered_date": "2026-12-14",
     "address": "N14W24200 Tower Pl #205 Waukesha WI US 53188",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -798343,13 +798757,14 @@
   "44:75:4C:7": {
     "manufacturer": "Shenzhen Simap Electronic Technology Co., Ltd.",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "SimapElectro",
     "device_type": null,
     "registered_date": "2026-12-18",
     "address": "Pinghu Street, Longgang Dsitrict, Shenzhen Shenzhen Guangdong CN 518111",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -798369,13 +798784,14 @@
   "44:75:4C:8": {
     "manufacturer": "Shenzhen RimeLynx Technology Co., Ltd.",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "RimeLynxTech",
     "device_type": null,
     "registered_date": "2026-12-14",
     "address": "Room 805-C51, Qianhai Xiangbin Building, No. 18 Free Trade West Street, Nanshan Subdistrict, Qianhai Shenzhen-Hong Kong Cooperation Zone Shenzhen Guangdong CN 518054",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -798395,13 +798811,14 @@
   "44:75:4C:9": {
     "manufacturer": "Shenzhen Xiaohu Xingtong Technology Co., Ltd.",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "XiaohuXingto",
     "device_type": null,
     "registered_date": "2026-12-18",
     "address": "Room 1209, Building 2B, Yichuang International Center, No. 8 Golf Avenue, Guangpei Community, Guanlan Subdistrict, Longhua District Shenzhen Guangdong CN 518110",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -798421,13 +798838,14 @@
   "44:75:4C:A": {
     "manufacturer": "SMOAD Networks Private Limited",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "SMOADNetwork",
     "device_type": null,
     "registered_date": "2026-12-14",
     "address": "8th Floor, Gee Gee Emerald Tower Sterling Rd, Seetha Nagar, Nungambakkam Chennai Tamil Nadu IN 600034",
     "country": "IN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -798447,13 +798865,14 @@
   "44:75:4C:B": {
     "manufacturer": "BAIRY KOREA Co.,Ltd.",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "BAIRYKOREA",
     "device_type": null,
     "registered_date": "2026-12-14",
     "address": "#601-603, 130 Digital-ro, Geumcheon-gu Seoul Seoul KR 08589",
     "country": "KR",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -798473,13 +798892,14 @@
   "44:75:4C:C": {
     "manufacturer": "Witine Limited",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "Witine",
     "device_type": null,
     "registered_date": "2026-12-14",
     "address": "Council Offices, London Road Saffron Walden GB CB11 4ER",
     "country": "GB",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -798499,13 +798919,14 @@
   "44:75:4C:D": {
     "manufacturer": "Nanjing Jingyi Power New Energy Co.,Ltd",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "NanjingJingy",
     "device_type": null,
     "registered_date": "2026-12-14",
     "address": "Industrial Concentration Zone，Dongping Town ,Lishui District,Nanjing City Lishui CN 211212",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -798525,13 +798946,14 @@
   "44:75:4C:E": {
     "manufacturer": "Oy Halton Group Ltd.",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "OyHaltonGrou",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "Haltonintie 1-3 Kausala FI 47400",
     "country": "FI",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -806259,13 +806681,14 @@
   "44:FD:C8": {
     "manufacturer": "Armstrong International, Inc.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "ArmstrongInt",
     "device_type": null,
     "registered_date": "2026-12-18",
     "address": "816 Maple Street Three Rivers MI US 49093",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -807876,13 +808299,14 @@
   "48:0C:B8": {
     "manufacturer": "Phyn LLC",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "Phyn",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "21250 Hawthorne Boulevard Suite 500 Torrance CA US 90501",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -811747,13 +812171,14 @@
   "48:5C:54": {
     "manufacturer": "zte corporation",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "zte",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen guangdong CN 518057",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -812444,13 +812869,14 @@
   "48:5F:85": {
     "manufacturer": "Juniper Networks",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "JuniperNetwo",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "1133 Innovation Way Sunnyvale CA US 94089",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -822030,13 +822456,14 @@
   "48:FA:E8": {
     "manufacturer": "Honor Device Co., Ltd.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HonorDevice",
     "device_type": null,
     "registered_date": "2026-12-14",
     "address": "Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District Shenzhen Guangdong CN 518040",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -823461,13 +823888,14 @@
   "4C:0B:F5": {
     "manufacturer": "Fantasia Trading LLC",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "FantasiaTrad",
     "device_type": null,
     "registered_date": "2026-12-18",
     "address": "5350 Ontario Mills Pkwy, Suite 100 Ontario CA US 91764",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -827416,6 +827844,32 @@
     "product_category": "Computers, phones and wearables",
     "classification_confidence": "high",
     "classification_source": "https://www.apple.com/store",
+    "name_source": "Ringmast4r · exact"
+  },
+  "4C:58:03": {
+    "manufacturer": "NXP Semiconductors Taiwan Ltd.",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan Nanzi Dist. Kaohsiung TW 811643",
+    "country": "TW",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "NXP Semiconductors",
+    "registrant_raw": "NXP Semiconductors Taiwan Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "NXP Semiconductors Taiwan Ltd."
+    ],
+    "industry": "Semiconductors",
+    "product_category": "Embedded processors and controllers",
+    "classification_confidence": "high",
+    "classification_source": "https://www.nxp.com/",
     "name_source": "Ringmast4r · exact"
   },
   "4C:5A:40": {
@@ -831539,13 +831993,14 @@
   "4C:86:CB": {
     "manufacturer": "AzureWave Technology Inc.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "AzureWaveTec",
     "device_type": null,
     "registered_date": "2026-12-16",
     "address": "8F., No. 94, Baozhong Rd. New Taipei City Taiwan TW 231",
     "country": "TW",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -841477,13 +841932,14 @@
   "50:14:BD": {
     "manufacturer": "HUAWEI TECHNOLOGIES CO.,LTD",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiTechno",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan CN 523808",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -851836,13 +852292,14 @@
   "50:A7:5B": {
     "manufacturer": "HUAWEI TECHNOLOGIES CO.,LTD",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiTechno",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan CN 523808",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -855238,6 +855695,32 @@
     "classification_source": "Ringmast4r / research-2026-09-13-wave3 / 0.85",
     "name_source": "Ringmast4r · exact"
   },
+  "50:EB:40": {
+    "manufacturer": "AMD",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-23",
+    "address": "2485 Augustine Dr. Santa Clara CA US 95054",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "AMD",
+    "registrant_raw": "AMD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "AMD"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Ringmast4r · exact"
+  },
   "50:EB:71": {
     "manufacturer": "Intel Corporate",
     "registry": "MA-L",
@@ -858520,13 +859003,14 @@
   "54:0A:0F": {
     "manufacturer": "IoTronix Technologies Sdn. Bhd.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "IoTronixTech",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "No. 85A, Lintang Bayan Lepas 11, Bayan Lepas Industri Park, Phase IV. Bayan Lepas Penang MY 11900",
     "country": "MY",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -865774,6 +866258,32 @@
     "classification_confidence": "medium",
     "classification_source": "https://www.ampak.com.tw/",
     "name_source": "Ringmast4r · exact"
+  },
+  "54:97:29": {
+    "manufacturer": "MOZ-SOURCE,SA",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-25",
+    "address": "Mao Tse Tung Av. Nr 253 Maputo, 1100, Mozambique Maputo MZ 1100",
+    "country": "MZ",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "MOZ-SOURCE,SA",
+    "registrant_raw": "MOZ-SOURCE,SA",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "MOZ-SOURCE,SA"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
   },
   "54:99:63": {
     "manufacturer": "Apple, Inc.",
@@ -878137,6 +878647,32 @@
     "classification_source": "https://www.apple.com/store",
     "name_source": "Ringmast4r · exact"
   },
+  "58:6B:45": {
+    "manufacturer": "Silicon Laboratories",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "400 West Cesar Chavez Austin TX US 78701",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Silicon Labs",
+    "registrant_raw": "Silicon Laboratories",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Silicon Laboratories"
+    ],
+    "industry": "Semiconductors",
+    "product_category": "Wireless systems on chip",
+    "classification_confidence": "high",
+    "classification_source": "https://www.silabs.com/wireless-soc",
+    "name_source": "Ringmast4r · exact"
+  },
   "58:6C:25": {
     "manufacturer": "Intel Corporate",
     "registry": "MA-L",
@@ -886417,8 +886953,8 @@
     ],
     "prefix_bits": 24,
     "aliases": [
-      "BLU Products Inc.",
-      "BLU Products"
+      "BLU Products",
+      "BLU Products Inc."
     ],
     "organization": "BLU Products",
     "registrant_raw": "BLU Products Inc",
@@ -893653,13 +894189,14 @@
   "5C:63:6C": {
     "manufacturer": "Cisco Systems, Inc",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "Cisco",
     "device_type": null,
     "registered_date": "2026-12-17",
     "address": "80 West Tasman Drive San Jose CA US 94568",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -913046,13 +913583,14 @@
   "60:91:47": {
     "manufacturer": "HUAWEI TECHNOLOGIES CO.,LTD",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiTechno",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan CN 523808",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -921350,6 +921888,32 @@
     "classification_source": "Ringmast4r / curated / 0.9",
     "name_source": "Ringmast4r · exact"
   },
+  "64:12:AA": {
+    "manufacturer": "Fiberhome Telecommunication Technologies Co.,LTD",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "No.5 DongXin Road Wuhan Hubei CN 430074",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Fiberhome Telecommunication Technologies Co.,LTD",
+    "registrant_raw": "Fiberhome Telecommunication Technologies Co.,LTD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Fiberhome Telecommunication Technologies Co.,LTD"
+    ],
+    "industry": "Telecommunications",
+    "product_category": "Fiber ont",
+    "classification_confidence": "high",
+    "classification_source": "Ringmast4r / research-2026-09-13-wave3 / 0.95",
+    "name_source": "Ringmast4r · exact"
+  },
   "64:13:31": {
     "manufacturer": "Bosch Car Multimedia (Wuhu) Co. Ltd.",
     "registry": "MA-L",
@@ -921886,13 +922450,14 @@
   "64:1C:8D": {
     "manufacturer": "zte corporation",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "zte",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen guangdong CN 518057",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -930747,13 +931312,14 @@
   "64:B8:A5": {
     "manufacturer": "Nanjing RISC-V Institute Co., Ltd.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "NanjingRISCV",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "Room 303, Building C, 18 Ningshuang Road Nanjing Jiangsu CN 210000",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -934114,13 +934680,14 @@
   "64:F0:08": {
     "manufacturer": "SKYLINK NEXT GLOBAL PRIVATE LIMITED",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "SkylinkNextG",
     "device_type": null,
     "registered_date": "2026-12-16",
     "address": "3,RAJDANGA CHAKRABORTY PARA,1ST FLOOR ,NEAR ACROPLIS MALL , KOLKATA - 700107 KOLKATA WEST BENGAL IN 700107",
     "country": "IN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -945447,13 +946014,14 @@
   "68:BA:E6": {
     "manufacturer": "TP-Link Systems Inc.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "TPLink",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "10 Mauchly Irvine CA US 92618",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -963252,13 +963820,14 @@
   "6C:DD:07": {
     "manufacturer": "Sichuan AI-Link Technology Co., Ltd.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "SichuanAILin",
     "device_type": null,
     "registered_date": "2026-12-16",
     "address": "Anzhou, Industrial Park Mianyang Sichuan CN 622650",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -975581,6 +976150,32 @@
     "classification_confidence": "unknown",
     "classification_source": null,
     "name_source": "Ringmast4r · exact"
+  },
+  "70:95:A7": {
+    "manufacturer": "Zhanwang",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-24",
+    "address": "Citywlin Industrial Park, Lane 56, Boyu Road, Pudong New Area Shanghai Shanghai CN 201204",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Zhanwang",
+    "registrant_raw": "Zhanwang",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Zhanwang"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
   },
   "70:96:20": {
     "manufacturer": "Hewlett Packard Enterprise",
@@ -1098174,6 +1098769,32 @@
     "classification_source": "Ringmast4r / research-2026-09-13-wave3 / 0.95",
     "name_source": "Ringmast4r · exact"
   },
+  "70:EE:86": {
+    "manufacturer": "eero inc.",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "660 3rd Street San Francisco CA US 94107",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "eero",
+    "registrant_raw": "eero inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "eero inc."
+    ],
+    "industry": "Networking",
+    "product_category": "Mesh node",
+    "classification_confidence": "high",
+    "classification_source": "Ringmast4r / curated / 0.95",
+    "name_source": "Ringmast4r · exact"
+  },
   "70:EE:A3": {
     "manufacturer": "Eoptolink Technology Inc. Ltd,",
     "registry": "MA-L",
@@ -1099473,13 +1100094,14 @@
   "70:FF:A2": {
     "manufacturer": "LLC \"RZA ENERGY\"",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "LlcRzaEnergy",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "Ukraine, Kyiv, blvd. Vaclav Havela, building 4, building 45, room 601. Kyiv UA 03124",
     "country": "UA",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1106003,6 +1106625,84 @@
     "classification_source": "Ringmast4r / research-2026-09-13-agents / 0.85",
     "name_source": "Ringmast4r · exact"
   },
+  "74:54:6A": {
+    "manufacturer": "IEEE Registration Authority",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-25",
+    "address": "445 Hoes Lane Piscataway NJ US 08554",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "IEEE Registration Authority",
+    "registrant_raw": "IEEE Registration Authority",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "IEEE Registration Authority"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
+  },
+  "74:54:6A:5": {
+    "manufacturer": "Logic S.r.l.",
+    "registry": "MA-M",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-25",
+    "address": "Via del Tovo 5/3 Travacò Siccomario Pavia IT 27020",
+    "country": "IT",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 28,
+    "aliases": [],
+    "organization": "Logic S.r.l.",
+    "registrant_raw": "Logic S.r.l.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Logic S.r.l."
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
+  },
+  "74:54:6A:C": {
+    "manufacturer": "Bonsai Enterprises Private Limited",
+    "registry": "MA-M",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-25",
+    "address": "4th Floor, FBD One corporate tower, 402, near Badarpur Border Faridabad Haryana IN 121003",
+    "country": "IN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 28,
+    "aliases": [],
+    "organization": "Bonsai Enterprises Private Limited",
+    "registrant_raw": "Bonsai Enterprises Private Limited",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Bonsai Enterprises Private Limited"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
+  },
   "74:54:6B": {
     "manufacturer": "hangzhou zhiyi communication co., ltd",
     "registry": "MA-L",
@@ -1111686,13 +1112386,14 @@
   "74:A5:E3": {
     "manufacturer": "HUAWEI TECHNOLOGIES CO.,LTD",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiTechno",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan CN 523808",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1121107,13 +1121808,14 @@
   "78:33:51": {
     "manufacturer": "SICHUAN CHANGHONG ELECTRIC CO LTD",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "SichuanChang",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "35,East Mianxing Road,high-tech park Mianyang SICHUAN CN 621000",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1126074,6 +1126776,32 @@
     "classification_source": null,
     "name_source": "Ringmast4r · exact"
   },
+  "78:73:6B": {
+    "manufacturer": "NXP Semiconductors Taiwan Ltd.",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan Nanzi Dist. Kaohsiung TW 811643",
+    "country": "TW",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "NXP Semiconductors",
+    "registrant_raw": "NXP Semiconductors Taiwan Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "NXP Semiconductors Taiwan Ltd."
+    ],
+    "industry": "Semiconductors",
+    "product_category": "Embedded processors and controllers",
+    "classification_confidence": "high",
+    "classification_source": "https://www.nxp.com/",
+    "name_source": "Ringmast4r · exact"
+  },
   "78:74:62": {
     "manufacturer": "Intel Corporate",
     "registry": "MA-L",
@@ -1127574,13 +1128302,14 @@
   "78:8B:54": {
     "manufacturer": "Telink Micro LLC",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "TelinkMicro",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "2975 Scott Blvd #120 Santa Clara CA US 95054",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1169702,13 +1170431,14 @@
   "80:FD:EB": {
     "manufacturer": "Shanghai Freedom-chips Microelectronics Co.,Ltd",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "Freedomchips",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "Room 501, F5, Building 3, No.50 Maoyuan Rd, Fengxian District Shanghai Shanghai CN 201400",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1182814,13 +1183544,14 @@
   "84:DB:64": {
     "manufacturer": "HUAWEI TECHNOLOGIES CO.,LTD",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiTechno",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan CN 523808",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1192754,6 +1193485,32 @@
     "classification_source": null,
     "name_source": "Ringmast4r · exact"
   },
+  "88:71:70": {
+    "manufacturer": "Arista Networks",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-25",
+    "address": "5453 Great America Parkway Santa Clara CA US 95054",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Arista Networks",
+    "registrant_raw": "Arista Networks",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Arista Networks"
+    ],
+    "industry": "Networking",
+    "product_category": "Switch",
+    "classification_confidence": "medium",
+    "classification_source": "Ringmast4r / curated / 0.85",
+    "name_source": "Ringmast4r · exact"
+  },
   "88:71:B1": {
     "manufacturer": "Commscope",
     "registry": "MA-L",
@@ -1193905,13 +1194662,14 @@
   "88:8D:9B": {
     "manufacturer": "Celestica Platform and Cloud Solution Malaysia Sdn Bhd",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "CelesticaPla",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim Kulim MY 09090",
     "country": "MY",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1194736,13 +1195494,14 @@
   "88:9B:74": {
     "manufacturer": "zte corporation",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "zte",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen guangdong CN 518057",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1201521,6 +1202280,32 @@
     "classification_source": null,
     "name_source": "Ringmast4r · exact"
   },
+  "8A:DC:7A": {
+    "manufacturer": "NIPPON SEIKI CO.,LTD.",
+    "registry": "CID",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-25",
+    "address": "2-2-34 Higashi-Zaoh Nagaoka-shi, Niigata JP 9400029",
+    "country": "JP",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "NIPPON SEIKI CO., LTD.",
+    "registrant_raw": "NIPPON SEIKI CO.,LTD.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "NIPPON SEIKI CO.,LTD."
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Ringmast4r · typography"
+  },
   "8A:FB:16": {
     "manufacturer": "TeraByte, Inc.",
     "registry": "CID",
@@ -1204732,13 +1205517,14 @@
   "8C:1F:64:00:4": {
     "manufacturer": "TimeMachines Inc.",
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "TimeMachines",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "300 S 68th Street Place, Suite 100 Lincoln NE US 68510",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 36,
     "aliases": [],
@@ -1204897,6 +1205683,32 @@
     "classification_source": "Ringmast4r / research-2026-11-23-us-20y / 0.88",
     "name_source": "Ringmast4r · exact"
   },
+  "8C:1F:64:00:B": {
+    "manufacturer": "Optaric Inc",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-24",
+    "address": "2404 E Mill Plain Blvd., Suite A Vancouver WA US 98661",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 36,
+    "aliases": [],
+    "organization": "Optaric Inc",
+    "registrant_raw": "Optaric Inc",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Optaric Inc"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
+  },
   "8C:1F:64:00:C": {
     "manufacturer": "Guan Show Technologe Co., Ltd.",
     "registry": "MA-S",
@@ -1204981,6 +1205793,32 @@
     "classification_confidence": "unknown",
     "classification_source": null,
     "name_source": "Ringmast4r · exact"
+  },
+  "8C:1F:64:00:F": {
+    "manufacturer": "Trust Marketing",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "38,College Road Chennai Tamilnadu IN 600006",
+    "country": "IN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 36,
+    "aliases": [],
+    "organization": "Trust Marketing",
+    "registrant_raw": "Trust Marketing",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Trust Marketing"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
   },
   "8C:1F:64:01:1": {
     "manufacturer": "DEUTA-WERKE GmbH",
@@ -1206589,13 +1207427,14 @@
   "8C:1F:64:05:A": {
     "manufacturer": "YUYAMA MFG Co.,Ltd",
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "YUYAMAMFG",
     "device_type": null,
     "registered_date": "2026-12-14",
     "address": "1-4-30 MEISHINGUCHI,TOYONAKA OSAKA JP 561-0841",
     "country": "JP",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 36,
     "aliases": [],
@@ -1210202,13 +1211041,14 @@
   "8C:1F:64:0F:C": {
     "manufacturer": "Hyperion Hybrid Imaging Systems GmbH",
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "HyperionHybr",
     "device_type": null,
     "registered_date": "2026-12-18",
     "address": "Forckenbeckstr. 66 Aachen DE 52074",
     "country": "DE",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 36,
     "aliases": [],
@@ -1212323,6 +1213163,32 @@
     "classification_confidence": "medium",
     "classification_source": "Ringmast4r / research-2026-09-13-wave3 / 0.85",
     "name_source": "Ringmast4r · exact"
+  },
+  "8C:1F:64:15:F": {
+    "manufacturer": "COBB Tuning Products, LLC",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-24",
+    "address": "2311 W Rundberg Ln. Suite 500 Austin TX US 78758",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 36,
+    "aliases": [],
+    "organization": "COBB Tuning Products, LLC",
+    "registrant_raw": "COBB Tuning Products, LLC",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "COBB Tuning Products, LLC"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
   },
   "8C:1F:64:16:2": {
     "manufacturer": "Texas Space Communications, Inc",
@@ -1216416,6 +1217282,32 @@
     "classification_confidence": "unknown",
     "classification_source": null,
     "name_source": "Ringmast4r · exact"
+  },
+  "8C:1F:64:22:F": {
+    "manufacturer": "Beijing Boolean Intelligence Technology Co., Ltd",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "Room 1610, Tower D, Tianjie Building, No. 9 Guanghua Road, Chaoyang District Beijing CN 100020",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 36,
+    "aliases": [],
+    "organization": "Beijing Boolean Intelligence Technology Co., Ltd",
+    "registrant_raw": "Beijing Boolean Intelligence Technology Co., Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Beijing Boolean Intelligence Technology Co., Ltd"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
   },
   "8C:1F:64:23:1": {
     "manufacturer": "Shenzhen zhushida Technology lnformation Co.,Ltd",
@@ -1226258,13 +1227150,14 @@
   "8C:1F:64:3E:F": {
     "manufacturer": "Quick Algorithm Analytics S.r.l.",
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "QuickAlgorit",
     "device_type": null,
     "registered_date": "2026-12-14",
     "address": "Via Arcivescovo Calabiana 6 Milano Milano IT 20139",
     "country": "IT",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 36,
     "aliases": [],
@@ -1228880,6 +1229773,32 @@
     "classification_source": null,
     "name_source": "Ringmast4r · exact"
   },
+  "8C:1F:64:46:C": {
+    "manufacturer": "Motsumi IOT",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-25",
+    "address": "18A Eland Street Koedoespoort Pretoria Gauteng ZA 0186",
+    "country": "ZA",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 36,
+    "aliases": [],
+    "organization": "Motsumi IOT",
+    "registrant_raw": "Motsumi IOT",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Motsumi IOT"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
+  },
   "8C:1F:64:46:D": {
     "manufacturer": "MB connect line GmbH",
     "registry": "MA-S",
@@ -1231291,13 +1232210,14 @@
   "8C:1F:64:4D:E": {
     "manufacturer": "Modulair design BV",
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "Modulairdesi",
     "device_type": null,
     "registered_date": "2026-12-18",
     "address": "Kleine Tocht 32 Zaandam NL 1507CA",
     "country": "NL",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 36,
     "aliases": [],
@@ -1232931,7 +1233851,7 @@
   "8C:1F:64:52:7": {
     "manufacturer": "Performance Drone Works",
     "registry": "MA-S",
-    "short_name": "Pdw",
+    "short_name": "PerformanceD",
     "device_type": null,
     "registered_date": "2024-06-20",
     "address": "3414 Governors Dr. SW STE 350 PDW Huntsville AL US 35805",
@@ -1232943,7 +1233863,6 @@
     ],
     "prefix_bits": 36,
     "aliases": [
-      "Pdw",
       "PDW"
     ],
     "organization": "Performance Drone Works",
@@ -1235538,7 +1236457,7 @@
     "name_source": "Ringmast4r · exact"
   },
   "8C:1F:64:5A:5": {
-    "manufacturer": "Condor Elektronik Scharco GmbH",
+    "manufacturer": "Scharco Elektronik GmbH",
     "registry": "MA-S",
     "short_name": "CondorElektr",
     "device_type": null,
@@ -1235550,13 +1236469,16 @@
       "Wireshark"
     ],
     "prefix_bits": 36,
-    "aliases": [],
-    "organization": "Condor Elektronik Scharco GmbH",
-    "registrant_raw": "Condor Elektronik Scharco GmbH",
+    "aliases": [
+      "Condor Elektronik Scharco GmbH"
+    ],
+    "organization": "Scharco Elektronik GmbH",
+    "registrant_raw": "Scharco Elektronik GmbH",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": [
-      "Condor Elektronik Scharco GmbH"
+      "Condor Elektronik Scharco GmbH",
+      "Scharco Elektronik GmbH"
     ],
     "industry": "Unknown",
     "product_category": "Unknown",
@@ -1236215,6 +1237137,32 @@
     "deregistered_date": null,
     "registrant_history": [
       "SUS Corporation"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Ringmast4r · exact"
+  },
+  "8C:1F:64:5C:1": {
+    "manufacturer": "CreevX",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-21",
+    "address": "158A Staffordstown Rd Randalstown Antrim GB BT41 3LH",
+    "country": "GB",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 36,
+    "aliases": [],
+    "organization": "CreevX",
+    "registrant_raw": "CreevX",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "CreevX"
     ],
     "industry": "Unknown",
     "product_category": "Unknown",
@@ -1237260,13 +1238208,14 @@
   "8C:1F:64:5F:3": {
     "manufacturer": "OPGAL Systems Ltd.",
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "OPGAL",
     "device_type": null,
     "registered_date": "2026-12-14",
     "address": "HAROTEM 22 Bar Lev Industrial Park, Misgav Israel IL 2015600",
     "country": "IL",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 36,
     "aliases": [],
@@ -1238542,6 +1239491,32 @@
     "classification_confidence": "high",
     "classification_source": "Ringmast4r / research-2026-09-13-wave3 / 0.95",
     "name_source": "Ringmast4r · exact"
+  },
+  "8C:1F:64:62:A": {
+    "manufacturer": "Mistral Solutions Pvt Ltd",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "No 60, Adarsh Regent, 100Ft. Ring Road, Domlur Extension, Bengaluru – 560071. INDIA Banglore Karnataka IN 560071",
+    "country": "IN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 36,
+    "aliases": [],
+    "organization": "Mistral Solutions Pvt. Ltd",
+    "registrant_raw": "Mistral Solutions Pvt Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Mistral Solutions Pvt Ltd"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Ringmast4r · typography"
   },
   "8C:1F:64:62:C": {
     "manufacturer": "Hangzhou EasyXR Advanced Technology Co., Ltd.",
@@ -1244831,13 +1245806,14 @@
   "8C:1F:64:74:F": {
     "manufacturer": "PCS Inc.",
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "PCS",
     "device_type": null,
     "registered_date": "2026-12-20",
     "address": "4974 Provident Drive Cincinnati OH US 45246",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 36,
     "aliases": [],
@@ -1249341,6 +1250317,32 @@
     "classification_source": "Ringmast4r / research-2026-09-13-wave3 / 0.95",
     "name_source": "Ringmast4r · exact"
   },
+  "8C:1F:64:81:8": {
+    "manufacturer": "Carestream Dental LLC",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "3625 Cumberland Blvd. Ste. 700 Atlanta, GA 30339 Atlanta US 30339",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 36,
+    "aliases": [],
+    "organization": "Carestream Dental LLC",
+    "registrant_raw": "Carestream Dental LLC",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Carestream Dental LLC"
+    ],
+    "industry": "Healthcare technology",
+    "product_category": "Clinical equipment",
+    "classification_confidence": "medium",
+    "classification_source": "Ringmast4r / research-2026-09-13-agents / 0.85",
+    "name_source": "Ringmast4r · exact"
+  },
   "8C:1F:64:81:9": {
     "manufacturer": "WARECUBE, INC.",
     "registry": "MA-S",
@@ -1251206,13 +1252208,14 @@
   "8C:1F:64:86:D": {
     "manufacturer": "Potter Electric Signal Company",
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "PotterElectr",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "5757 Phantom Drive Hazelwood MO US 63042",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 36,
     "aliases": [],
@@ -1252150,13 +1253153,14 @@
   "8C:1F:64:89:D": {
     "manufacturer": "Suzhou Nihone Electronic Technology Co.,Ltd.",
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "SuzhouNihone",
     "device_type": null,
     "registered_date": "2026-12-14",
     "address": "No. 185 Xiaoxiang Road, Huqiu District, Suzhou City Suzhou City Jiangsu CN 215000",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 36,
     "aliases": [],
@@ -1255443,13 +1256447,14 @@
   "8C:1F:64:93:D": {
     "manufacturer": "Visioncore",
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "Visioncore",
     "device_type": null,
     "registered_date": "2026-12-18",
     "address": "3, Innovalley-ro, Dong-gu Daegu KR 41059",
     "country": "KR",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 36,
     "aliases": [],
@@ -1260099,6 +1261104,32 @@
     "classification_confidence": "unknown",
     "classification_source": null,
     "name_source": "Ringmast4r · exact"
+  },
+  "8C:1F:64:A1:8": {
+    "manufacturer": "SUNRICH TECHNOLOGY LIMITED",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-23",
+    "address": "11F., No. 48, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City TW 220",
+    "country": "TW",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 36,
+    "aliases": [],
+    "organization": "Sunrich Technology, Ltd",
+    "registrant_raw": "SUNRICH TECHNOLOGY LIMITED",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "SUNRICH TECHNOLOGY LIMITED"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Ringmast4r · typography"
   },
   "8C:1F:64:A1:9": {
     "manufacturer": "Power Electronics Espana, S.L.",
@@ -1270400,13 +1271431,14 @@
   "8C:1F:64:BE:C": {
     "manufacturer": "Brandeis Technologies s.r.o",
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "BrandeisTech",
     "device_type": null,
     "registered_date": "2026-12-18",
     "address": "Vyletni 2307 Brandys nad Labem CZ 25001",
     "country": "CZ",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 36,
     "aliases": [],
@@ -1272552,13 +1273584,14 @@
   "8C:1F:64:C4:B": {
     "manufacturer": "JEAN LUTZ SA",
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "JeanLutz",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "2 rue du Forbeth Jurançon Aquitaine - FR FR 64110",
     "country": "FR",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 36,
     "aliases": [],
@@ -1277856,6 +1278889,32 @@
     "classification_source": "Ringmast4r / research-2026-09-13-agents / 0.85",
     "name_source": "Ringmast4r · exact"
   },
+  "8C:1F:64:D4:3": {
+    "manufacturer": "SecuEdge network technology private limited",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "902, The light House, Vatika India Next, Sector 82A Gurugram Haryana IN 122004",
+    "country": "IN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 36,
+    "aliases": [],
+    "organization": "SecuEdge network technology private limited",
+    "registrant_raw": "SecuEdge network technology private limited",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "SecuEdge network technology private limited"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
+  },
   "8C:1F:64:D4:4": {
     "manufacturer": "Monarch Instrument",
     "registry": "MA-S",
@@ -1283099,13 +1284158,14 @@
   "8C:1F:64:E4:4": {
     "manufacturer": "BEC TECHNOLOGIES INC.TAIWAN BRANCH",
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "BecTechnolog",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "8F-1, No.192, Sec.2, Zhongxing Rd., Xindian Dist. New Taipei City TW 231",
     "country": "TW",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 36,
     "aliases": [],
@@ -1283836,6 +1284896,32 @@
     "product_category": "Unknown",
     "classification_confidence": "unknown",
     "classification_source": null,
+    "name_source": "Ringmast4r · exact"
+  },
+  "8C:1F:64:E6:A": {
+    "manufacturer": "Boutronic",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-23",
+    "address": "Edisonstraat 24 's-Gravenzande Nederland NL 2691GT",
+    "country": "NL",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 36,
+    "aliases": [],
+    "organization": "Boutronic",
+    "registrant_raw": "Boutronic",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Boutronic"
+    ],
+    "industry": "Industrial technology",
+    "product_category": "Industrial device",
+    "classification_confidence": "high",
+    "classification_source": "Ringmast4r / research-2026-09-13-wave3 / 0.9",
     "name_source": "Ringmast4r · exact"
   },
   "8C:1F:64:E6:B": {
@@ -1287225,13 +1288311,14 @@
   "8C:1F:64:F0:7": {
     "manufacturer": "Shenzhen Invincible Four Season Technology Co., Ltd",
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "InvincibleFo",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "F4, Building D, Qingchuangcheng, Pinkexiaozhen, Zhangkeng community, Minzhi Town, Longhua District Shenzhen Guangdong CN 518000",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 36,
     "aliases": [],
@@ -1289954,13 +1291041,14 @@
   "8C:1F:64:F8:5": {
     "manufacturer": "Nexwave Networks OU",
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "NexwaveNetwo",
     "device_type": null,
     "registered_date": "2026-12-18",
     "address": "Päevalille tn 6-15, Haabersti linnaosa Tallinn Harju maakond EE 13517",
     "country": "EE",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 36,
     "aliases": [],
@@ -1299605,13 +1300693,14 @@
   "8C:7E:7A": {
     "manufacturer": "Mellanox Technologies, Inc.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "MellanoxTech",
     "device_type": null,
     "registered_date": "2026-12-17",
     "address": "350 Oakmead Parkway, Suite 100 Sunnyvale CA US 94085",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1304743,13 +1305832,14 @@
   "8C:CB:49": {
     "manufacturer": "Juniper Networks",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "JuniperNetwo",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "1133 Innovation Way Sunnyvale CA US 94089",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1309224,13 +1310314,14 @@
   "90:15:83": {
     "manufacturer": "InnoCAT Ltd.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "InnoCAT",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "25 Hameyasdim Street Kfar Yehoshua IL 3658200",
     "country": "IL",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1315737,13 +1316828,14 @@
   "90:85:93": {
     "manufacturer": "Cisco Systems, Inc",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "Cisco",
     "device_type": null,
     "registered_date": "2026-12-17",
     "address": "80 West Tasman Drive San Jose CA US 94568",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1318896,7 +1319988,7 @@
     "name_source": "Ringmast4r · exact"
   },
   "90:AF:59": {
-    "manufacturer": "Choice IT Global LLC",
+    "manufacturer": "DataLight Optics",
     "registry": "MA-L",
     "short_name": "ChoiceITGlob",
     "device_type": null,
@@ -1318910,20 +1320002,22 @@
     ],
     "prefix_bits": 24,
     "aliases": [
+      "Choice IT Global LLC",
       "Choice IT Global"
     ],
-    "organization": "Choice IT Global LLC",
-    "registrant_raw": "Choice IT Global LLC",
+    "organization": "DataLight Optics",
+    "registrant_raw": "DataLight Optics",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": [
-      "Choice IT Global LLC"
+      "Choice IT Global LLC",
+      "DataLight Optics"
     ],
     "industry": "Unknown",
     "product_category": "Unknown",
     "classification_confidence": "unknown",
     "classification_source": null,
-    "name_source": "Ringmast4r · exact"
+    "name_source": "Registry"
   },
   "90:AF:D1": {
     "manufacturer": "netKTI Co., Ltd",
@@ -1331855,13 +1332949,14 @@
   "94:8A:9F": {
     "manufacturer": "Zabidou Pty Ltd",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "Zabidou",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "Level 3, 173 Pacific Highway North Sydney NSW AU 2060",
     "country": "AU",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1345217,7 +1346312,7 @@
     "name_source": "Ringmast4r · exact"
   },
   "98:42:AB": {
-    "manufacturer": "GN Hearing A/S",
+    "manufacturer": "GN A/S",
     "registry": "MA-L",
     "short_name": "GNHearing",
     "device_type": null,
@@ -1345230,19 +1346325,22 @@
       "Nmap"
     ],
     "prefix_bits": 24,
-    "aliases": [],
-    "organization": "GN Hearing",
-    "registrant_raw": "GN Hearing A/S",
+    "aliases": [
+      "GN Hearing A/S"
+    ],
+    "organization": "GN A/S",
+    "registrant_raw": "GN A/S",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": [
-      "GN Hearing A/S"
+      "GN Hearing A/S",
+      "GN A/S"
     ],
-    "industry": "Healthcare technology",
-    "product_category": "Hearing aid",
-    "classification_confidence": "high",
-    "classification_source": "Ringmast4r / curated / 0.95",
-    "name_source": "Ringmast4r · exact"
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
   },
   "98:42:F5": {
     "manufacturer": "Apple, Inc.",
@@ -1352239,13 +1353337,14 @@
   "98:B0:1F": {
     "manufacturer": "Shenzhen Jielong Storage Technology Co., Ltd",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "JielongStora",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "Room 601, Building 3, Yufengda Industrial Park, No. 1008 Guangqiao Avenue, Yulü Community, Yutang Subdistrict, Guangming District Shenzhen Guangdong CN 518000",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1368720,13 +1369819,14 @@
   "9C:CF:61": {
     "manufacturer": "HUAWEI TECHNOLOGIES CO.,LTD",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiTechno",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan CN 523808",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1392097,13 +1393197,14 @@
   "A4:36:FE": {
     "manufacturer": "HUAWEI TECHNOLOGIES CO.,LTD",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiTechno",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan CN 523808",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1397605,13 +1398706,14 @@
   "A4:6E:17": {
     "manufacturer": "Cisco Systems, Inc",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "Cisco",
     "device_type": null,
     "registered_date": "2026-12-17",
     "address": "80 West Tasman Drive San Jose CA US 94568",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1402307,6 +1403409,32 @@
     "product_category": "Access point",
     "classification_confidence": "medium",
     "classification_source": "Ringmast4r / curated / 0.85",
+    "name_source": "Ringmast4r · exact"
+  },
+  "A4:C8:92": {
+    "manufacturer": "GD Midea Air-Conditioning Equipment Co.,Ltd.",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-25",
+    "address": "Midea Global Innovation Center,Beijiao Town,Shunde Foshan Guangdong CN 528311",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Midea",
+    "registrant_raw": "GD Midea Air-Conditioning Equipment Co.,Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "GD Midea Air-Conditioning Equipment Co.,Ltd."
+    ],
+    "industry": "Consumer electronics",
+    "product_category": "Room climate",
+    "classification_confidence": "high",
+    "classification_source": "Ringmast4r / curated / 0.9",
     "name_source": "Ringmast4r · exact"
   },
   "A4:C9:39": {
@@ -1415107,7 +1416235,7 @@
     "name_source": "Ringmast4r · exact"
   },
   "A8:A9:13": {
-    "manufacturer": "GN Hearing A/S",
+    "manufacturer": "GN A/S",
     "registry": "MA-L",
     "short_name": "GNHearing",
     "device_type": null,
@@ -1415120,19 +1416248,22 @@
       "Nmap"
     ],
     "prefix_bits": 24,
-    "aliases": [],
-    "organization": "GN Hearing",
-    "registrant_raw": "GN Hearing A/S",
+    "aliases": [
+      "GN Hearing A/S"
+    ],
+    "organization": "GN A/S",
+    "registrant_raw": "GN A/S",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": [
-      "GN Hearing A/S"
+      "GN Hearing A/S",
+      "GN A/S"
     ],
-    "industry": "Healthcare technology",
-    "product_category": "Hearing aid",
-    "classification_confidence": "high",
-    "classification_source": "Ringmast4r / curated / 0.95",
-    "name_source": "Ringmast4r · exact"
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
   },
   "A8:AA:7C": {
     "manufacturer": "Huawei Device Co., Ltd.",
@@ -1418039,13 +1419170,14 @@
   "A8:ED:69": {
     "manufacturer": "Honor Device Co., Ltd.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HonorDevice",
     "device_type": null,
     "registered_date": "2026-12-14",
     "address": "Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District Shenzhen Guangdong CN 518040",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1424454,13 +1425586,14 @@
   "AC:57:A9": {
     "manufacturer": "Shenzhen Cudy Technology Co., Ltd.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "CudyTechnolo",
     "device_type": null,
     "registered_date": "2026-12-18",
     "address": "Room A606, Gaoxinqi Industrial Park, Baoan 67 Dist Baoan 67 District, Shenzhen CN 518101",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1424974,13 +1426107,14 @@
   "AC:61:1E": {
     "manufacturer": "DJI Osmo Technology Co., Ltd.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "DJIOsmoTechn",
     "device_type": null,
     "registered_date": "2026-12-16",
     "address": "Tower 1, DJI Sky City, No. 55 Xianyuan Road, Xili Community, Xili Subdistrict, Nanshan District shenzhen CN 518057",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1435507,13 +1436641,14 @@
   "B0:11:F8": {
     "manufacturer": "Mellanox Technologies, Inc.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "MellanoxTech",
     "device_type": null,
     "registered_date": "2026-12-17",
     "address": "350 Oakmead Parkway, Suite 100 Sunnyvale CA US 94085",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1442843,13 +1443978,14 @@
   "B0:9A:0E": {
     "manufacturer": "TSN Lab, Inc.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "TSNLab",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "Suite 1002, 10 Giheung-ro, Giheung-gu Yongin-si Gyeonggi-do KR 16975",
     "country": "KR",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1452050,13 +1453186,14 @@
   "B4:18:68": {
     "manufacturer": "Murata Manufacturing Co., Ltd.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "MurataManufa",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "1-10-1, Higashikotari Nagaokakyo-shi Kyoto JP 617-8555",
     "country": "JP",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1457516,6 +1458653,32 @@
     "product_category": "Mobile, television and home appliances",
     "classification_confidence": "high",
     "classification_source": "https://www.samsung.com/us/",
+    "name_source": "Ringmast4r · exact"
+  },
+  "B4:71:7E": {
+    "manufacturer": "Hangzhou Hikvision Digital Technology Co.,Ltd.",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "No.555 Qianmo Road Hangzhou Zhejiang CN 310052",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Hikvision",
+    "registrant_raw": "Hangzhou Hikvision Digital Technology Co.,Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Hangzhou Hikvision Digital Technology Co.,Ltd."
+    ],
+    "industry": "Imaging",
+    "product_category": "Ip camera",
+    "classification_confidence": "high",
+    "classification_source": "Ringmast4r / curated / 0.95",
     "name_source": "Ringmast4r · exact"
   },
   "B4:72:D4": {
@@ -1467810,13 +1468973,14 @@
   "B8:2C:33": {
     "manufacturer": "SLLINK",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "Sllink",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "12F,No287,Sec2,Kwang-Fu Rd Hsin-Chu TW 300",
     "country": "TW",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1482606,6 +1483770,32 @@
     "classification_source": null,
     "name_source": "Ringmast4r · exact"
   },
+  "BC:28:9B": {
+    "manufacturer": "Vehere Technologies",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-25",
+    "address": "1603, PS Srijan Corporate Park, Block GP, Sector V, Salt Lake, Kolkata, West Bengal 700091 Kolkata West Bengal IN 700091",
+    "country": "IN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Vehere Technologies",
+    "registrant_raw": "Vehere Technologies",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Vehere Technologies"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
+  },
   "BC:28:D6": {
     "manufacturer": "Rowley Associates Limited",
     "registry": "MA-L",
@@ -1489129,13 +1490319,14 @@
   "BC:89:B6": {
     "manufacturer": "HUAWEI TECHNOLOGIES CO.,LTD",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiTechno",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan CN 523808",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1502369,13 +1503560,14 @@
   "C0:76:B3": {
     "manufacturer": "TP-Link Systems Inc.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "TPLink",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "10 Mauchly Irvine CA US 92618",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1507557,13 +1508749,14 @@
   "C0:CE:A4": {
     "manufacturer": "BLU Products Inc",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "BLUProducts",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "8600 NW 36th Street Suite 200 Miami FL US 33166",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1513961,6 +1515154,32 @@
     "product_category": "Wireless speaker",
     "classification_confidence": "high",
     "classification_source": "Ringmast4r / curated / 0.95",
+    "name_source": "Ringmast4r · exact"
+  },
+  "C4:38:84": {
+    "manufacturer": "Nokia",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "600 March Road Kanata Ontario CA K2K 2E6",
+    "country": "CA",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Nokia",
+    "registrant_raw": "Nokia",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Nokia"
+    ],
+    "industry": "Networking",
+    "product_category": "Router",
+    "classification_confidence": "medium",
+    "classification_source": "Ringmast4r / research-2026-09-13-agents / 0.85",
     "name_source": "Ringmast4r · exact"
   },
   "C4:38:D3": {
@@ -1532917,13 +1534136,14 @@
   "C8:50:91": {
     "manufacturer": "Performance Drone Works",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "PerformanceD",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "400 Diamond Dr NW HUNTSVILLE AL US 35806",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1545998,13 +1547218,14 @@
   "CA:DB:11": {
     "manufacturer": "bluedotlink",
     "registry": "CID",
-    "short_name": null,
+    "short_name": "bluedotlink",
     "device_type": null,
     "registered_date": "2026-12-16",
     "address": "261, Techno 2-ro, Youseong-gu, Daejeon, Korea Daejeon Youseong-gu KR 344026",
     "country": "KR",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1554052,8 +1555273,8 @@
     ],
     "prefix_bits": 24,
     "aliases": [
-      "BLU Products Inc.",
-      "BLU Products"
+      "BLU Products",
+      "BLU Products Inc."
     ],
     "organization": "BLU Products",
     "registrant_raw": "BLU Products Inc",
@@ -1555330,7 +1556551,7 @@
     "name_source": "Ringmast4r · exact"
   },
   "CC:89:6C": {
-    "manufacturer": "GN Hearing A/S",
+    "manufacturer": "GN A/S",
     "registry": "MA-L",
     "short_name": "GNHearing",
     "device_type": null,
@@ -1555343,19 +1556564,22 @@
       "Nmap"
     ],
     "prefix_bits": 24,
-    "aliases": [],
-    "organization": "GN Hearing",
-    "registrant_raw": "GN Hearing A/S",
+    "aliases": [
+      "GN Hearing A/S"
+    ],
+    "organization": "GN A/S",
+    "registrant_raw": "GN A/S",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": [
-      "GN Hearing A/S"
+      "GN Hearing A/S",
+      "GN A/S"
     ],
-    "industry": "Healthcare technology",
-    "product_category": "Hearing aid",
-    "classification_confidence": "high",
-    "classification_source": "Ringmast4r / curated / 0.95",
-    "name_source": "Ringmast4r · exact"
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
   },
   "CC:89:FD": {
     "manufacturer": "Nokia Corporation",
@@ -1567970,13 +1569194,14 @@
   "D0:40:C1": {
     "manufacturer": "Mellanox Technologies, Inc.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "MellanoxTech",
     "device_type": null,
     "registered_date": "2026-12-17",
     "address": "350 Oakmead Parkway, Suite 100 Sunnyvale CA US 94085",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1580185,6 +1581410,32 @@
     "product_category": "Networking equipment",
     "classification_confidence": "high",
     "classification_source": "https://www.cisco.com/site/us/en/products/index.html",
+    "name_source": "Ringmast4r · exact"
+  },
+  "D0:DC:38": {
+    "manufacturer": "Nintendo Co.,Ltd",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-24",
+    "address": "11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU KYOTO KYOTO JP 601-8501",
+    "country": "JP",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Nintendo",
+    "registrant_raw": "Nintendo Co.,Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Nintendo Co.,Ltd"
+    ],
+    "industry": "Gaming",
+    "product_category": "Game consoles and accessories",
+    "classification_confidence": "high",
+    "classification_source": "https://www.nintendo.com/us/gaming-systems/",
     "name_source": "Ringmast4r · exact"
   },
   "D0:DD:49": {
@@ -1601998,13 +1603249,14 @@
   "D8:48:8E": {
     "manufacturer": "Hutchison International",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HutchisonInt",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "15 Luna Place, Dundee Technology Park Dundee Dundee GB DD2 1TP",
     "country": "GB",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1615443,16 +1616695,43 @@
     "classification_source": null,
     "name_source": "Registry"
   },
+  "DC:39:18:0": {
+    "manufacturer": "WUHAN ENVOVE INFORMATION TECHNOLOGY CO.,LTD",
+    "registry": "MA-M",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "Room2201,Zhaofu Building,No.717 Wuluo Road WUHAN HUBEI CN 430072",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 28,
+    "aliases": [],
+    "organization": "WUHAN ENVOVE INFORMATION TECHNOLOGY CO.,LTD",
+    "registrant_raw": "WUHAN ENVOVE INFORMATION TECHNOLOGY CO.,LTD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "WUHAN ENVOVE INFORMATION TECHNOLOGY CO.,LTD"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
+  },
   "DC:39:18:1": {
     "manufacturer": "Spectrum Camera Solutions",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "SpectrumCame",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "8935 Almeda Genoa Rd Houston TX US 77075",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -1615472,13 +1616751,14 @@
   "DC:39:18:2": {
     "manufacturer": "Chamsys Ltd",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "Chamsys",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "Unit 5Adanac Park southampton Hampshire GB SO16 0BT",
     "country": "GB",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -1615495,16 +1616775,43 @@
     "classification_source": "Ringmast4r / research-2026-09-13-agents / 0.85",
     "name_source": "Ringmast4r · exact"
   },
+  "DC:39:18:3": {
+    "manufacturer": "astTECS Communications Private Limited",
+    "registry": "MA-M",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "No# 35, Krishna Reddy Layout,Domlur Bangalore Karnataka IN 560071",
+    "country": "IN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 28,
+    "aliases": [],
+    "organization": "astTECS Communications Private Limited",
+    "registrant_raw": "astTECS Communications Private Limited",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "astTECS Communications Private Limited"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Ringmast4r · exact"
+  },
   "DC:39:18:4": {
     "manufacturer": "DEBIX TECHNOLOGY INC",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "DebixTechnol",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "8345 Gold River Ct Las Vegas , NV Las Vegas US 89113",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -1615524,13 +1616831,14 @@
   "DC:39:18:5": {
     "manufacturer": "TIKMANY TELESYSTEMS PVT LTD",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "TikmanyTeles",
     "device_type": null,
     "registered_date": "2026-12-20",
     "address": "8C ALIPORE ROAD, 3RD FLOOR KOLKATA WEST BENGAL IN 700027",
     "country": "IN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -1615547,16 +1616855,95 @@
     "classification_source": null,
     "name_source": "Registry"
   },
+  "DC:39:18:6": {
+    "manufacturer": "MicroView OPTO-Electronic Co., Ltd",
+    "registry": "MA-M",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-24",
+    "address": "2 F., No. 208, Jian 8th Rd., Zhonghe Dist., New Taipei City TW 235042",
+    "country": "TW",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 28,
+    "aliases": [],
+    "organization": "MicroView OPTO-Electronic Co., Ltd",
+    "registrant_raw": "MicroView OPTO-Electronic Co., Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "MicroView OPTO-Electronic Co., Ltd"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
+  },
+  "DC:39:18:7": {
+    "manufacturer": "CoolPoint Co., Ltd.",
+    "registry": "MA-M",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "201-34, 2nd Floor, 83, Gasan digital 1-ro, Geumcheon-gu Seoul Seoul KR 08589",
+    "country": "KR",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 28,
+    "aliases": [],
+    "organization": "CoolPoint Co., Ltd.",
+    "registrant_raw": "CoolPoint Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "CoolPoint Co., Ltd."
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
+  },
+  "DC:39:18:8": {
+    "manufacturer": "SoulWorks LLC",
+    "registry": "MA-M",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-24",
+    "address": "25 Walnut St New Orleans LA US 70118",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 28,
+    "aliases": [],
+    "organization": "SoulWorks LLC",
+    "registrant_raw": "SoulWorks LLC",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "SoulWorks LLC"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
+  },
   "DC:39:18:9": {
     "manufacturer": "Hexing Electrical Co.,Ltd.",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "HexingElectr",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "No. 1418-35 Moganshan Road (Shangcheng Industrial Park), Gongshu District, Hangzhou, Zhejiang Province Hangzhou CN 310011",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -1615573,16 +1616960,69 @@
     "classification_source": null,
     "name_source": "Registry"
   },
+  "DC:39:18:A": {
+    "manufacturer": "Versa Controls Measurement Technologies Private Limited",
+    "registry": "MA-M",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "Survey No. 143/1/D, Milkat No. 2450/1, Village Vadgaon,Tal- Maval Pune Maharashtra IN 412106",
+    "country": "IN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 28,
+    "aliases": [],
+    "organization": "Versa Controls Measurement Technologies Private Limited",
+    "registrant_raw": "Versa Controls Measurement Technologies Private Limited",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Versa Controls Measurement Technologies Private Limited"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
+  },
+  "DC:39:18:B": {
+    "manufacturer": "SHENZHEN CHUANGWEI ELECTRONIC APPLIANCE TECH CO., LTD.",
+    "registry": "MA-M",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-23",
+    "address": "6F Floor, Overseas Factory, Skyworth Technology Industrial Park, Tangtou Community, Shiyan Street, Bao'an District Shenzhen Guangdong CN 518000",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 28,
+    "aliases": [],
+    "organization": "SHENZHEN CHUANGWEI ELECTRONIC APPLIANCE TECH CO., LTD.",
+    "registrant_raw": "SHENZHEN CHUANGWEI ELECTRONIC APPLIANCE TECH CO., LTD.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "SHENZHEN CHUANGWEI ELECTRONIC APPLIANCE TECH CO., LTD."
+    ],
+    "industry": "Consumer electronics",
+    "product_category": "Smart tv",
+    "classification_confidence": "medium",
+    "classification_source": "Ringmast4r / research-2026-09-13-wave3 / 0.85",
+    "name_source": "Ringmast4r · exact"
+  },
   "DC:39:18:C": {
     "manufacturer": "Yancheng Ruisuan Electronic Technology Co.,Ltd.",
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "YanchengRuis",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "Intersection of Hengli Avenue and Qinchuan Road, Yanlong Subdistrict, Yandu District, Yancheng City (Building 14, Phase II, Intelligent Terminal Entrepreneurship Park) (D) Yancheng Jiangsu CN 224000",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 28,
     "aliases": [],
@@ -1615592,6 +1617032,58 @@
     "deregistered_date": null,
     "registrant_history": [
       "Yancheng Ruisuan Electronic Technology Co.,Ltd."
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
+  },
+  "DC:39:18:D": {
+    "manufacturer": "IOSS GmbH",
+    "registry": "MA-M",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-24",
+    "address": "Fritz-Reichle-Ring 18 Radolfzell DE 78315",
+    "country": "DE",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 28,
+    "aliases": [],
+    "organization": "IOSS GmbH",
+    "registrant_raw": "IOSS GmbH",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "IOSS GmbH"
+    ],
+    "industry": "Unknown",
+    "product_category": "Unknown",
+    "classification_confidence": "unknown",
+    "classification_source": null,
+    "name_source": "Registry"
+  },
+  "DC:39:18:E": {
+    "manufacturer": "Shanghai Quality Intelligence Technology Co., Ltd.",
+    "registry": "MA-M",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-25",
+    "address": "Room 801-804, 8F No.700 Yunjin Rd., Xuhui District, Shanghai, China Shanghai CN 200000",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 28,
+    "aliases": [],
+    "organization": "Shanghai Quality Intelligence Technology Co., Ltd.",
+    "registrant_raw": "Shanghai Quality Intelligence Technology Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Shanghai Quality Intelligence Technology Co., Ltd."
     ],
     "industry": "Unknown",
     "product_category": "Unknown",
@@ -1616687,6 +1618179,32 @@
     "product_category": "Processors and computing components",
     "classification_confidence": "high",
     "classification_source": "https://www.intel.com/content/www/us/en/products/overview.html",
+    "name_source": "Ringmast4r · exact"
+  },
+  "DC:47:C8": {
+    "manufacturer": "Fiberhome Telecommunication Technologies Co.,LTD",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "No.5 DongXin Road Wuhan Hubei CN 430074",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Fiberhome Telecommunication Technologies Co.,LTD",
+    "registrant_raw": "Fiberhome Telecommunication Technologies Co.,LTD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Fiberhome Telecommunication Technologies Co.,LTD"
+    ],
+    "industry": "Telecommunications",
+    "product_category": "Fiber ont",
+    "classification_confidence": "high",
+    "classification_source": "Ringmast4r / research-2026-09-13-wave3 / 0.95",
     "name_source": "Ringmast4r · exact"
   },
   "DC:48:B2": {
@@ -1620399,13 +1621917,14 @@
   "DC:8A:43": {
     "manufacturer": "EFM Networks",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "EFMNetworks",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "6th Floor, Benposra II B/D 15, Jukjeon-ro, Giheung-gu Yongin-si Kyunggi-do KR 16897",
     "country": "KR",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1625587,6 +1627106,32 @@
     "classification_source": null,
     "name_source": "Ringmast4r · exact"
   },
+  "DC:E5:80": {
+    "manufacturer": "Juniper Networks",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "1133 Innovation Way Sunnyvale CA US 94089",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Juniper Networks",
+    "registrant_raw": "Juniper Networks",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Juniper Networks"
+    ],
+    "industry": "Networking",
+    "product_category": "Networking equipment",
+    "classification_confidence": "high",
+    "classification_source": "https://www.juniper.net/us/en/products/routers.html",
+    "name_source": "Ringmast4r · exact"
+  },
   "DC:E5:D8": {
     "manufacturer": "zte corporation",
     "registry": "MA-L",
@@ -1625680,13 +1627225,14 @@
   "DC:E7:FC": {
     "manufacturer": "hanshow America Inc.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "hanshowAmeri",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "5801 Headquarters Dr, Suite 950 plano TX US 75024",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1632574,6 +1634120,32 @@
     "product_category": "Unknown",
     "classification_confidence": "unknown",
     "classification_source": null,
+    "name_source": "Ringmast4r · exact"
+  },
+  "E0:52:2E": {
+    "manufacturer": "EM Microelectronic",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074",
+    "country": "CH",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "EM Microelectronic",
+    "registrant_raw": "EM Microelectronic",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "EM Microelectronic"
+    ],
+    "industry": "Semiconductors",
+    "product_category": "Chips and modules",
+    "classification_confidence": "high",
+    "classification_source": "https://www.emmicroelectronic.com/",
     "name_source": "Ringmast4r · exact"
   },
   "E0:55:3D": {
@@ -1658208,13 +1659780,14 @@
   "E8:32:69": {
     "manufacturer": "CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "CloudNetwork",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China Nanning Guangxi CN 530007",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1664842,13 +1666415,14 @@
   "E8:A8:88": {
     "manufacturer": "Shenzhen Skyworth Digital Technology CO., Ltd",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "SkyworthDigi",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "4F,Block A, Skyworth?Building, Shenzhen Guangdong CN 518057",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1672067,13 +1673641,14 @@
   "EC:0B:C9": {
     "manufacturer": "Espressif Systems (Singapore) Pte. Ltd",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "EspressifPte",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore SG 138577",
     "country": "SG",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1694597,13 +1696172,14 @@
   "F0:77:B3": {
     "manufacturer": "Shenzhen Geekbuy E-commerce Co., Ltd.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "GeekbuyEcomm",
     "device_type": null,
     "registered_date": "2026-12-16",
     "address": "Warehouse 101H, No.49 South WuHe Avenue, Wuhe Community, BanTian Street, LongGang District, Shenzhen Guangdong CN 518000",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1705848,13 +1707424,14 @@
   "F4:2A:DC": {
     "manufacturer": "TP-Link Systems Inc.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "TPLink",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "10 Mauchly Irvine CA US 92618",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1707956,13 +1709533,14 @@
   "F4:4D:3D": {
     "manufacturer": "HUAWEI TECHNOLOGIES CO.,LTD",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiTechno",
     "device_type": null,
     "registered_date": "2026-12-19",
     "address": "No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan CN 523808",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1726808,6 +1728386,32 @@
     "classification_source": "https://www.mi.com/global/",
     "name_source": "Ringmast4r · exact"
   },
+  "F8:71:6A": {
+    "manufacturer": "Fiberhome Telecommunication Technologies Co.,LTD",
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-22",
+    "address": "No.5 DongXin Road Wuhan Hubei CN 430074",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ],
+    "prefix_bits": 24,
+    "aliases": [],
+    "organization": "Fiberhome Telecommunication Technologies Co.,LTD",
+    "registrant_raw": "Fiberhome Telecommunication Technologies Co.,LTD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": [
+      "Fiberhome Telecommunication Technologies Co.,LTD"
+    ],
+    "industry": "Telecommunications",
+    "product_category": "Fiber ont",
+    "classification_confidence": "high",
+    "classification_source": "Ringmast4r / research-2026-09-13-wave3 / 0.95",
+    "name_source": "Ringmast4r · exact"
+  },
   "F8:71:A6": {
     "manufacturer": "Apple, Inc.",
     "registry": "MA-L",
@@ -1728669,13 +1730273,14 @@
   "F8:84:D0": {
     "manufacturer": "Dell Inc.",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "Dell",
     "device_type": null,
     "registered_date": "2026-12-18",
     "address": "One Dell Way Round Rock TX US 78682",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],
@@ -1742093,13 +1743698,14 @@
   "FC:5A:15": {
     "manufacturer": "WNC Corporation",
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "WNC",
     "device_type": null,
     "registered_date": "2026-12-15",
     "address": "No.20,Park Avenue II,Hsinchu Science Park Hsin-Chu R.O.C. TW 308",
     "country": "TW",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ],
     "prefix_bits": 24,
     "aliases": [],

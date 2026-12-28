@@ -1,17 +1,17 @@
-OUI Atlas • 2026-12-21
-Unique prefixes: 59,769
-Currently listed by IEEE: 59,671
+OUI Atlas • 2026-12-28
+Unique prefixes: 59,826
+Currently listed by IEEE: 59,728
 Deregistered: 94
-Organization groups: 32,603
-With industry and product context: 31,820
-Unknown category: 27,949
-Active and community records: 59,675
-IEEE address blocks: 59,438
-Company IDs: 233
+Organization groups: 32,624
+With industry and product context: 31,843
+Unknown category: 27,983
+Active and community records: 59,732
+IEEE address blocks: 59,494
+Company IDs: 234
 Community records: 4
-Distinct current name spellings (case insensitive): 34,155
-Previous snapshot: 2026-12-14
-Added: 114   Removed: 0   Changed: 3
-Repeated source rows combined: 111,195
+Distinct current name spellings (case insensitive): 34,178
+Previous snapshot: 2026-12-21
+Added: 57   Removed: 0   Changed: 6
+Repeated source rows combined: 111,304
 Conflicting IEEE prefixes: 2
 Missing country: 657   Missing first observation: 4

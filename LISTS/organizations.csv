@@ -691,7 +691,7 @@ AMBER NETWORKS,"[""AMBER NETWORKS""]",1,0,Networking,Network device,medium,Ringm
 "AMBER WAVE SYSTEMS, INC.","[""AMBER WAVE SYSTEMS, INC.""]",1,0,Unknown,Unknown,unknown,
 AMC Europe Kft.,"[""AMC Europe Kft.""]",1,0,Industrial technology,Industrial device,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 AMCC,"[""AMCC""]",1,0,Unknown,Unknown,unknown,
-AMD,"[""AMD""]",3,0,Unknown,Unknown,unknown,
+AMD,"[""AMD""]",4,0,Unknown,Unknown,unknown,
 AMDAHL,"[""AMDAHL""]",1,0,Unknown,Unknown,unknown,
 "AME Optimedia Technology Co., Ltd","[""AME Optimedia Technology Co., Ltd.""]",1,0,Imaging,Webcam,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 AMEC,"[""AMEC""]",1,0,Unknown,Unknown,unknown,
@@ -1989,7 +1989,7 @@ Altierre,"[""Altierre""]",2,0,Connected products,Electronic shelf label,medium,R
 "Altinex, Inc","[""Altinex, Inc""]",1,0,Consumer electronics,Av control,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 Altis Technology,"[""Altis Technology""]",1,0,Unknown,Unknown,unknown,
 Alto Aviation,"[""Alto Aviation""]",1,0,Automotive,Avionics,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
-AltoBeam,"[""AltoBeam Inc."", ""AltoBeam(Xiamen)Technology Co., Ltd.""]",62,0,Semiconductors,Wireless chips,medium,https://www.altobeam.com/
+AltoBeam,"[""AltoBeam Inc."", ""AltoBeam(Xiamen)Technology Co., Ltd.""]",64,0,Semiconductors,Wireless chips,medium,https://www.altobeam.com/
 Altos India Ltd,"[""ALTOS INDIA LIMITED""]",1,0,Unknown,Unknown,unknown,
 "Altron, a.s.","[""Altron, a.s.""]",1,0,Unknown,Unknown,unknown,
 "Altronic, LLC","[""Altronic, Inc."", ""Altronic, LLC""]",2,0,Industrial technology,Industrial device,medium,Ringmast4r / research-2026-09-13-agents / 0.85
@@ -2386,7 +2386,7 @@ Arima Computer Corp.,"[""Arima Computer Corp.""]",1,0,Computing,Laptop,high,Ring
 "Ario Data Networks, Inc.","[""Ario Data Networks, Inc.""]",1,0,Unknown,Unknown,unknown,
 "Arira Platforms, LLC","[""Arira Platforms, LLC""]",1,0,Unknown,Unknown,unknown,
 Arista Corp,"[""Arista Corp""]",1,0,Industrial technology,Hmi,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
-Arista Networks,"[""Arista Network, Inc."", ""Arista Networks"", ""Arista Networks, Inc."", ""Mojo Networks, Inc.""]",65,0,Networking,Switch,medium,Ringmast4r / curated / 0.85
+Arista Networks,"[""Arista Network, Inc."", ""Arista Networks"", ""Arista Networks, Inc."", ""Mojo Networks, Inc.""]",67,0,Networking,Switch,medium,Ringmast4r / curated / 0.85
 Arista Systems Corporation,"[""Arista Systems Corporation""]",1,0,Unknown,Unknown,unknown,
 Aristocrat Technologies Australia Pty. Ltd.,"[""Aristocrat Technologies Australia Pty. Ltd.""]",1,0,Gaming,Gaming device,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 Ariston Thermo s.p.a.,"[""Ariston Thermo s.p.a.""]",3,0,Consumer electronics,Water system,high,Ringmast4r / research-2026-09-13-agents / 0.9
@@ -3440,6 +3440,7 @@ Beijing Beny Wave Technology Co Ltd,"[""Beijing Beny Wave Technology Co Ltd""]",
 Beijing BitIntelligence Information Technology Co. Ltd.,"[""Beijing BitIntelligence Information Technology Co. Ltd.""]",1,0,Unknown,Unknown,unknown,
 Beijing Bluehalo Internet Inc.,"[""Beijing Bluehalo Internet Inc.""]",1,0,Unknown,Unknown,unknown,
 "Beijing Bluexon Technology Co.,Ltd","[""Beijing Bluexon Technology Co.,Ltd""]",1,0,Unknown,Unknown,unknown,
+"Beijing Boolean Intelligence Technology Co., Ltd","[""Beijing Boolean Intelligence Technology Co., Ltd""]",1,0,Unknown,Unknown,unknown,
 "Beijing Boomsense Technology CO.,LTD.","[""Beijing Boomsense Technology CO.,LTD.""]",1,0,Unknown,Unknown,unknown,
 "Beijing Boyan-rd Technology Development CO.,LTD","[""Beijing Boyan-rd Technology Development CO.,LTD""]",1,0,Unknown,Unknown,unknown,
 "Beijing Broad Telecom Ltd., China","[""Beijing Broad Telecom Ltd., China""]",1,0,Unknown,Unknown,unknown,
@@ -4070,6 +4071,7 @@ Bon Electro-Telecom Inc.,"[""Bon Electro-Telecom Inc.""]",1,0,Unknown,Unknown,un
 Bon Hora GmbH,"[""Bon Hora GmbH""]",1,0,Unknown,Unknown,unknown,
 Bonfiglioli Vectron GmbH,"[""Bonfiglioli Vectron GmbH""]",1,0,Industrial technology,Industrial device,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 Bonraybio,"[""Bonraybio""]",1,0,Healthcare technology,Clinical equipment,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
+Bonsai Enterprises Private Limited,"[""Bonsai Enterprises Private Limited""]",1,0,Unknown,Unknown,unknown,
 Bookeen,"[""Bookeen""]",1,0,Computing,E reader,high,Ringmast4r / research-2026-09-13-agents / 0.9
 Bookham Inc,"[""Bookham Inc""]",1,0,Networking,Network device,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 Boon Arthur Engineering Pte Ltd,"[""Boon Arthur Engineering Pte Ltd""]",1,0,Unknown,Unknown,unknown,
@@ -4112,7 +4114,7 @@ Boundary Technologies Ltd,"[""Boundary Technologies Ltd""]",1,0,Unknown,Unknown,
 Boundless Technologies,"[""Boundless Technologies""]",1,0,Computing,Thin client,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 Bountiful WiFi,"[""Bountiful WiFi""]",1,0,Unknown,Unknown,unknown,
 Bounty Systems Pty Ltd.,"[""Bounty Systems Pty Ltd.""]",1,0,Unknown,Unknown,unknown,
-Boutronic,"[""Boutronic""]",1,0,Industrial technology,Industrial device,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
+Boutronic,"[""Boutronic""]",2,0,Industrial technology,Industrial device,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 Bowei Technology Company Limited,"[""Bowei Technology Company Limited""]",2,0,Unknown,Unknown,unknown,
 Bowers & Wilkins,"[""Bowers & Wilkins""]",1,0,Consumer electronics,Headphones,high,Ringmast4r / research-2026-09-13-agents / 0.9
 BoxCast,"[""BoxCast""]",1,0,Consumer electronics,Streaming player,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
@@ -4742,6 +4744,7 @@ CNet Technology Inc.,"[""CNET TECHNOLOGY, INC."", ""CNet Technology Inc.""]",2,0
 COACTIVE AESTHETICS,"[""COACTIVE AESTHETICS""]",1,0,Industrial technology,Building automation,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 COASTCOM,"[""COASTCOM""]",1,0,Networking,Network device,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 COBAN SRL,"[""COBAN SRL""]",2,0,Unknown,Unknown,unknown,
+"COBB Tuning Products, LLC","[""COBB Tuning Products, LLC""]",1,0,Unknown,Unknown,unknown,
 COBES GmbH,"[""COBES GmbH""]",1,0,Industrial technology,Industrial device,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 COBHAM,"[""COBHAM"", ""Cobham plc""]",2,0,Automotive,Avionics,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 COBI GmbH,"[""COBI GmbH""]",1,0,Automotive,E bike,medium,Ringmast4r / research-2026-09-13-agents / 0.85
@@ -5236,7 +5239,7 @@ Career Technologies USA,"[""Career Technologies USA""]",1,0,Unknown,Unknown,unkn
 Carefree of Colorado,"[""Carefree of Colorado""]",1,0,Unknown,Unknown,unknown,
 Carefusion,"[""Carefusion""]",1,0,Healthcare technology,Infusion pump,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 Carel s.p.a.,"[""Carel s.p.a.""]",1,0,Industrial technology,Hvac equipment,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
-Carestream Dental LLC,"[""Carestream Dental LLC""]",1,0,Healthcare technology,Clinical equipment,medium,Ringmast4r / research-2026-09-13-agents / 0.85
+Carestream Dental LLC,"[""Carestream Dental LLC""]",2,0,Healthcare technology,Clinical equipment,medium,Ringmast4r / research-2026-09-13-agents / 0.85
 "Carestream Health, Inc.","[""Carestream Health, Inc.""]",1,0,Healthcare technology,Clinical equipment,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 Carestream Healthcare International Company Limited,"[""Carestream Healthcare International Company Limited""]",1,0,Healthcare technology,Clinical equipment,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 Caretech AB,"[""Caretech AB""]",1,0,Unknown,Unknown,unknown,
@@ -5620,7 +5623,6 @@ Chitai Electronic Corp.,"[""Chitai Electronic Corp.""]",1,0,Unknown,Unknown,unkn
 "Chiyoda Electronics Co.,Ltd.","[""Chiyoda Electronics Co.,Ltd.""]",1,0,Unknown,Unknown,unknown,
 "Chiyu Technology Co.,Ltd","[""Chiyu Technology Co.,Ltd""]",1,0,Connected products,Access control,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 Chloride S.r.L,"[""Chloride S.r.L""]",1,0,Industrial technology,Ups power,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
-Choice IT Global LLC,"[""Choice IT Global LLC""]",1,0,Unknown,Unknown,unknown,
 "Chonel Industry?shanghai?Co., Ltd.","[""Chonel Industry?shanghai?Co., Ltd.""]",1,0,Unknown,Unknown,unknown,
 "ChongQing Camyu Technology Development Co.,Ltd.","[""ChongQing Camyu Technology Development Co.,Ltd.""]",1,0,Unknown,Unknown,unknown,
 "ChongQing GuanFang Technology Co.,LTD","[""ChongQing GuanFang Technology Co.,LTD""]",1,0,Unknown,Unknown,unknown,
@@ -6083,7 +6085,6 @@ Condalo GmbH,"[""Condalo GmbH""]",1,0,Industrial technology,Industrial gateway,h
 Condev Ltd.,"[""Condev Ltd.""]",1,0,Unknown,Unknown,unknown,
 Condev-Automation GmbH,"[""Condev-Automation GmbH""]",1,0,Unknown,Unknown,unknown,
 Condigi Televagt A/S,"[""Condigi Televagt A/S""]",1,0,Healthcare technology,Medical alert,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
-Condor Elektronik Scharco GmbH,"[""Condor Elektronik Scharco GmbH""]",1,0,Unknown,Unknown,unknown,
 Condre Corporation,"[""Condre Corporation""]",1,0,Unknown,Unknown,unknown,
 Conduant Corporation,"[""Conduant Corporation""]",1,0,Industrial technology,Test equipment,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 Conductix-Wampfler,"[""Conductix-Wampfler"", ""Conductix-Wampfler GmbH""]",2,0,Unknown,Unknown,unknown,
@@ -6201,6 +6202,7 @@ Convey Computer Corp.,"[""Convey Computer Corp.""]",1,0,Unknown,Unknown,unknown,
 Cool Air Incorporated,"[""Cool Air Incorporated""]",1,0,Unknown,Unknown,unknown,
 Cool Control LTD,"[""Cool Control LTD""]",1,0,Unknown,Unknown,unknown,
 CoolBitX Ltd.,"[""CoolBitX Ltd.""]",1,0,Unknown,Unknown,unknown,
+"CoolPoint Co., Ltd.","[""CoolPoint Co., Ltd.""]",1,0,Unknown,Unknown,unknown,
 CoolR Group Inc,"[""CoolR Group Inc""]",2,0,Unknown,Unknown,unknown,
 Cooler Master Technology Inc,"[""Cooler Master Technology Inc""]",1,0,Computing,Peripheral,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 "Coolit Systems, Inc.","[""Coolit Systems, Inc.""]",2,0,Unknown,Unknown,unknown,
@@ -6350,7 +6352,7 @@ Creatz inc.,"[""Creatz inc.""]",1,0,Unknown,Unknown,unknown,
 Credo,"[""Credo""]",1,0,Unknown,Unknown,unknown,
 Credo Diagnostics Biomedical Pte. Ltd. Taiwan branch(SINGAPORE),"[""Credo Diagnostics Biomedical Pte. Ltd. Taiwan branch(SINGAPORE)""]",1,0,Healthcare technology,Clinical equipment,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 "Cree, Inc.","[""Cree, Inc.""]",1,0,Industrial technology,Lighting control,medium,Ringmast4r / research-2026-11-23-us-20y / 0.88
-CreevX,"[""CreevX""]",1,0,Unknown,Unknown,unknown,
+CreevX,"[""CreevX""]",2,0,Unknown,Unknown,unknown,
 "Crenet Labs Co., Ltd.","[""Crenet Labs Co., Ltd.""]",1,0,Connected products,Intercom,high,Ringmast4r / research-2026-09-22-queue / 0.9
 "Crenus Co.,Ltd.","[""Crenus Co.,Ltd.""]",1,0,Unknown,Unknown,unknown,
 Creotech Quantum SA,"[""Creotech Quantum SA""]",2,0,Unknown,Unknown,unknown,
@@ -7209,6 +7211,7 @@ Data Voice Technologies GmbH,"[""Data Voice Technologies GmbH""]",1,0,Unknown,Un
 DataByte Storage Technology,"[""DataByte Storage Technology""]",1,0,Unknown,Unknown,unknown,
 DataCatcher,"[""DataCatcher""]",1,0,Unknown,Unknown,unknown,
 DataGravity,"[""DataGravity""]",1,0,Computing,Nas,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
+DataLight Optics,"[""DataLight Optics""]",1,0,Unknown,Unknown,unknown,
 "DataPower Technology, Inc.","[""DataPower Technology, Inc.""]",1,0,Networking,Network device,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 DataRemote Inc.,"[""DataRemote Inc.""]",2,0,Unknown,Unknown,unknown,
 DataSoft Corporation,"[""DataSoft Corporation""]",1,0,Unknown,Unknown,unknown,
@@ -8210,7 +8213,7 @@ ELVEES NeoTek OJSC,"[""ELVEES NeoTek OJSC""]",1,0,Unknown,Unknown,unknown,
 ELXSI,"[""ELXSI""]",1,0,Computing,Server,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 ELZET80 Mikrocomputer GmbH&Co. KG,"[""ELZET80 Mikrocomputer GmbH&Co. KG""]",1,0,Unknown,Unknown,unknown,
 EM Clarity Pty Ltd,"[""EM Clarity Pty Ltd""]",1,0,Connected products,Radio device,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
-EM Microelectronic,"[""EM Microelectronic""]",78,0,Semiconductors,Chips and modules,high,https://www.emmicroelectronic.com/
+EM Microelectronic,"[""EM Microelectronic""]",80,0,Semiconductors,Chips and modules,high,https://www.emmicroelectronic.com/
 EM Motorsport Ltd,"[""EM Motorsport Ltd""]",1,0,Automotive,Vehicle device,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 EM Solutions,"[""EM Solutions""]",1,0,Telecommunications,Satellite terminal,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 EM-Tech,"[""EM-Tech""]",2,0,Unknown,Unknown,unknown,
@@ -9773,7 +9776,7 @@ Fiberblaze A/S,"[""Fiberblaze A/S""]",1,0,Unknown,Unknown,unknown,
 "Fibercentury Network Technology Co.,Ltd.","[""Fibercentury Network Technology Co.,Ltd.""]",1,0,Unknown,Unknown,unknown,
 "Fibercycle Networks, Inc.","[""Fibercycle Networks, Inc.""]",1,0,Unknown,Unknown,unknown,
 Fibergate Inc.,"[""Fibergate Inc."", ""Fibergate.Inc""]",3,0,Unknown,Unknown,unknown,
-"Fiberhome Telecommunication Technologies Co.,LTD","[""Fiberhome Telecommunication Technologies Co.,LTD""]",218,0,Telecommunications,Fiber ont,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
+"Fiberhome Telecommunication Technologies Co.,LTD","[""Fiberhome Telecommunication Technologies Co.,LTD""]",221,0,Telecommunications,Fiber ont,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 Fiberpro Inc.,"[""Fiberpro Inc.""]",1,0,Unknown,Unknown,unknown,
 "Fiberroad Technology Co., Ltd.","[""Fiberroad Technology Co., Ltd.""]",1,0,Industrial technology,Industrial switch,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 Fiberstory communications Pvt Ltd,"[""Fiberstory communications Pvt Ltd""]",1,0,Unknown,Unknown,unknown,
@@ -10451,7 +10454,7 @@ GMV Aerospace and Defence SAU,"[""GMV Aerospace and Defence SAU""]",1,0,Automoti
 GMX INC/GIMIX,"[""GMX INC/GIMIX""]",1,0,Unknown,Unknown,unknown,
 GMX SAS,"[""GMX SAS""]",1,0,Unknown,Unknown,unknown,
 "GN (Jabra, ReSound, BlueParrott)","[""GN Audio A/S"", ""GN Netcom A/S"", ""GN Netcom Ltd."", ""VXi Corporation""]",18,0,Consumer electronics,Headphones,medium,Ringmast4r / curated / 0.85
-GN Hearing,"[""GN Hearing A/S""]",3,0,Healthcare technology,Hearing aid,high,Ringmast4r / curated / 0.95
+GN A/S,"[""GN A/S""]",4,0,Unknown,Unknown,unknown,
 GN ReSound A/S,"[""GN ReSound A/S""]",1,0,Healthcare technology,Hearing aid,high,Ringmast4r / research-2026-09-13-agents / 0.95
 GN&S company,"[""GN&S company""]",1,0,Unknown,Unknown,unknown,
 GNF,"[""GNF""]",1,0,Unknown,Unknown,unknown,
@@ -12206,7 +12209,7 @@ Hijikata Denki Corp.,"[""Hijikata Denki Corp.""]",1,0,Unknown,Unknown,unknown,
 Hikari Alphax Inc.,"[""Hikari Alphax Inc.""]",1,0,Unknown,Unknown,unknown,
 "Hikari Co.,Ltd.","[""Hikari Co.,Ltd.""]",1,0,Unknown,Unknown,unknown,
 "Hikari Trading Co.,Ltd.","[""Hikari Trading Co.,Ltd.""]",1,0,Unknown,Unknown,unknown,
-Hikvision,"[""Hangzhou Hikvision Digital Technology Co.,Ltd."", ""Prama Hikvision India Private Limited""]",86,0,Imaging,Ip camera,high,Ringmast4r / curated / 0.95
+Hikvision,"[""Hangzhou Hikvision Digital Technology Co.,Ltd."", ""Prama Hikvision India Private Limited""]",87,0,Imaging,Ip camera,high,Ringmast4r / curated / 0.95
 "Hilan Technology CO.,LTD","[""Hilan Technology CO.,LTD""]",1,0,Unknown,Unknown,unknown,
 Hildebrand Technology Limited,"[""Hildebrand Technology Limited""]",1,0,Connected products,Energy monitor,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 Hilger u. Kern GMBH,"[""Hilger u. Kern GMBH""]",1,0,Unknown,Unknown,unknown,
@@ -13026,6 +13029,7 @@ IONODES Inc.,"[""IONODES Inc.""]",1,0,Unknown,Unknown,unknown,
 "IONOS Co.,Ltd.","[""IONOS Co.,Ltd.""]",1,0,Unknown,Unknown,unknown,
 IOOOTA Srl,"[""IOOOTA Srl""]",1,0,Unknown,Unknown,unknown,
 IOPSYS Software Solutions,"[""IOPSYS Software Solutions""]",1,0,Unknown,Unknown,unknown,
+IOSS GmbH,"[""IOSS GmbH""]",1,0,Unknown,Unknown,unknown,
 IOT Engineering,"[""IOT Engineering""]",1,0,Unknown,Unknown,unknown,
 IOTIZE,"[""IOTIZE""]",1,0,Unknown,Unknown,unknown,
 IOTTECH Corp,"[""IOTTECH Corp""]",1,0,Unknown,Unknown,unknown,
@@ -14408,7 +14412,7 @@ Jiangsu Zhonganzhixin Communication Technology Co.,"[""Jiangsu Zhonganzhixin Com
 "Jiangxi Hongpai Technology Co., Ltd.","[""Jiangxi Hongpai Technology Co., Ltd.""]",1,0,Unknown,Unknown,unknown,
 "Jiangxi Ofilm&Jvneng IoT Tech Co., Ltd.","[""Jiangxi Ofilm&Jvneng IoT Tech Co., Ltd.""]",1,0,Unknown,Unknown,unknown,
 "Jiangxi Remote lntelligence Technology Co.,Ltd","[""Jiangxi Remote lntelligence Technology Co.,Ltd""]",3,0,Unknown,Unknown,unknown,
-"Jiangxi Risound Electronics Co.,LTD","[""Jiangxi Risound Electronics Co.,LTD""]",6,0,Unknown,Unknown,unknown,
+"Jiangxi Risound Electronics Co.,LTD","[""Jiangxi Risound Electronics Co.,LTD""]",7,0,Unknown,Unknown,unknown,
 "Jiangxi Winsky Intelligence Technology Co., Ltd","[""Jiangxi Winsky Intelligence Technology Co., Ltd""]",1,0,Unknown,Unknown,unknown,
 "Jiangxi Xingchi Electronic Technology Co.,Ltd.","[""Jiangxi Xingchi Electronic Technology Co.,Ltd.""]",1,0,Unknown,Unknown,unknown,
 "Jiangxi Xunte Intelligent Terminal Co., Ltd","[""Jiangxi Xunte Intelligent Terminal Co., Ltd""]",1,0,Unknown,Unknown,unknown,
@@ -14503,7 +14507,7 @@ Jungheinrich Norderstedt AG & Co. KG,"[""Jungheinrich Norderstedt AG & Co. KG""]
 "Juni Korea Co., Ltd","[""Juni Korea Co., Ltd""]",1,0,Unknown,Unknown,unknown,
 "Junilab, Inc.","[""Junilab, Inc.""]",1,0,Unknown,Unknown,unknown,
 Juniper Mist,"[""Mist Systems, Inc.""]",17,0,Networking,Access point,high,Ringmast4r / curated / 0.95
-Juniper Networks,"[""Juniper Networks""]",222,0,Networking,Networking equipment,high,https://www.juniper.net/us/en/products/routers.html
+Juniper Networks,"[""Juniper Networks""]",224,0,Networking,Networking equipment,high,https://www.juniper.net/us/en/products/routers.html
 Juniper Systems,"[""Juniper Systems""]",1,0,Computing,Mobile computer,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 Juphoon System Software Inc.,"[""Juphoon System Software Inc.""]",1,0,Unknown,Unknown,unknown,
 Jupiter Systems,"[""JUPITER SYSTEMS, INC."", ""Jupiter Systems""]",2,0,Consumer electronics,Audio video device,medium,Ringmast4r / research-2026-09-13-agents / 0.85
@@ -14941,6 +14945,7 @@ KeyProd,"[""KeyProd""]",1,0,Industrial technology,Industrial gateway,medium,Ring
 KeyW Corporation,"[""KeyW Corporation""]",1,0,Unknown,Unknown,unknown,
 "KeyWest Networks, Inc","[""KeyWest Networks, Inc""]",1,0,Unknown,Unknown,unknown,
 Keycom Corp.,"[""Keycom Corp.""]",1,0,Industrial technology,Test equipment,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
+"Keyek, Incorporated","[""Keyek, Incorporated""]",1,0,Unknown,Unknown,unknown,
 Keyence Corp.,"[""Keyence Corporation""]",2,0,Industrial technology,Industrial device,high,Ringmast4r / research-2026-09-13-agents / 0.9
 Keynote SIGOS GmbH,"[""Keynote SIGOS GmbH""]",1,0,Industrial technology,Test equipment,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 "Keysight Technologies, Inc.","[""Keysight Technologies Inc."", ""Keysight Technologies, Inc.""]",5,0,Industrial technology,Test equipment,high,Ringmast4r / research-2026-09-13-agents / 0.95
@@ -16030,6 +16035,7 @@ Logic IO Aps,"[""Logic IO Aps""]",1,0,Industrial technology,Industrial gateway,m
 Logic Instrument SA,"[""Logic Instrument SA""]",1,0,Computing,Mobile computer,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 Logic Product Development,"[""Logic Product Development""]",1,0,Unknown,Unknown,unknown,
 Logic S.p.A.,"[""LOGIC CORPORATION"", ""Logic S.p.A.""]",2,0,Unknown,Unknown,unknown,
+Logic S.r.l.,"[""Logic S.r.l.""]",1,0,Unknown,Unknown,unknown,
 Logic Supply,"[""Logic Supply""]",1,0,Computing,Desktop,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 Logic Way GmbH,"[""Logic Way GmbH""]",1,0,Unknown,Unknown,unknown,
 Logic3,"[""Logic3 plc""]",1,0,Gaming,Gamepad,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
@@ -16670,6 +16676,7 @@ MOSCA Elektronik und Antriebstechnik GmbH,"[""MOSCA Elektronik und Antriebstechn
 MOTOROLA COMMUNICATION ISRAEL,"[""MOTOROLA COMMUNICATION ISRAEL""]",1,0,Networking,Cellular infrastructure,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 "MOTUSTECHS(Wuhan)Co.,Ltd.","[""MOTUSTECHS(Wuhan)Co.,Ltd.""]",1,0,Unknown,Unknown,unknown,
 MOVEK,"[""MOVEK""]",1,0,Consumer electronics,Musical instrument,high,Ringmast4r / research-2026-09-22-queue / 0.92
+"MOZ-SOURCE,SA","[""MOZ-SOURCE,SA""]",1,0,Unknown,Unknown,unknown,
 "MOZI (Shenzhen) Artificial Intelligence Technology Co., Ltd.","[""MOZI (Shenzhen) Artificial Intelligence Technology Co., Ltd.""]",1,0,Unknown,Unknown,unknown,
 MP-SENSOR GmbH,"[""MP-SENSOR GmbH""]",1,0,Connected products,Wireless sensor node,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 MPB Communications Inc.,"[""MPB Communications Inc.""]",1,0,Networking,Network device,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
@@ -16923,6 +16930,7 @@ Marinesync Corp,"[""Marinesync Corp""]",1,0,Connected products,Energy monitor,me
 Marini Impianti Industriali s.r.l.,"[""Marini Impianti Industriali s.r.l.""]",1,0,Industrial technology,Industrial device,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 Marioff Corporation Oy,"[""Marioff Corporation Oy""]",1,0,Industrial technology,Industrial device,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 Maris Tech Ltd.,"[""Maris Tech Ltd.""]",1,0,Connected products,Drone device,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
+Maritime Infrastructure Partners,"[""Maritime Infrastructure Partners""]",1,0,Unknown,Unknown,unknown,
 Mark IV IDS Corp.,"[""Mark IV IDS Corp.""]",1,0,Connected products,Rfid reader,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 Mark Roberts Motion Control,"[""Mark Roberts Motion Control""]",1,0,Industrial technology,Industrial robot,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 Mark of the Unicorn,"[""Mark of the Unicorn, Inc.""]",1,0,Consumer electronics,Musical instrument,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
@@ -17340,6 +17348,7 @@ MicroPower technologies,"[""MicroPower technologies""]",1,0,Imaging,Ip camera,hi
 MicroSigns Technologies Inc,"[""MicroSigns Technologies Inc""]",1,0,Unknown,Unknown,unknown,
 MicroSys Electronics GmbH,"[""MicroSys Electronics GmbH""]",1,0,Connected products,Single board computer,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 "MicroTek Electronics, Inc.","[""MicroTek Electronics, Inc.""]",1,0,Imaging,Ip camera,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
+"MicroView OPTO-Electronic Co., Ltd","[""MicroView OPTO-Electronic Co., Ltd""]",1,0,Unknown,Unknown,unknown,
 "MicroWeb Co., Ltd.","[""MicroWeb Co., Ltd.""]",1,0,Unknown,Unknown,unknown,
 Microbit 2.0 AB,"[""Microbit 2.0 AB""]",2,0,Unknown,Unknown,unknown,
 Microchip Technology,"[""Atmel Corporation"", ""ISSC Technologies Corp."", ""Microchip Technologies Inc"", ""Microchip Technology Germany II GmbH&Co.KG"", ""Microchip Technology Inc."", ""Newport Media Inc."", ""Roving Networks""]",29,0,Unknown,Unknown,unknown,
@@ -17398,7 +17407,7 @@ Midas Engineering,"[""Midas Engineering""]",1,0,Unknown,Unknown,unknown,
 Midas Klark Teknik Ltd,"[""Midas Klark Teknik Ltd""]",1,0,Consumer electronics,Musical instrument,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 Midas lab Inc,"[""MIDAS LAB, INC.""]",1,0,Unknown,Unknown,unknown,
 Middle Atlantic Products Inc,"[""Middle Atlantic Products Inc""]",1,0,Unknown,Unknown,unknown,
-Midea,"[""GD Midea Air-Conditioning Equipment Co.,Ltd."", ""GD Midea Heating & Ventilating Equipment Co., Ltd"", ""Midea Group Co., Ltd.""]",57,0,Consumer electronics,Room climate,high,Ringmast4r / curated / 0.9
+Midea,"[""GD Midea Air-Conditioning Equipment Co.,Ltd."", ""GD Midea Heating & Ventilating Equipment Co., Ltd"", ""Midea Group Co., Ltd.""]",58,0,Consumer electronics,Room climate,high,Ringmast4r / curated / 0.9
 Midfin Systems,"[""Midfin Systems""]",1,0,Unknown,Unknown,unknown,
 "Midlands Technical Co., Ltd.","[""Midlands Technical Co., Ltd.""]",1,0,Unknown,Unknown,unknown,
 Midmark,"[""Midmark Corp""]",1,0,Healthcare technology,Clinical equipment,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
@@ -17521,7 +17530,7 @@ Missouri Department of Transportation,"[""Missouri Department of Transportation"
 Missouri FreeNet,"[""Missouri FreeNet""]",1,0,Unknown,Unknown,unknown,
 Mistlabs Limited,"[""Mistlabs Limited""]",1,0,Unknown,Unknown,unknown,
 Mistletoe Technologies,"[""Mistletoe Technologies""]",1,0,Unknown,Unknown,unknown,
-Mistral Solutions Pvt. Ltd,"[""Mistral Solutions Pvt. LTD"", ""Mistral Solutions Pvt. Ltd""]",3,0,Unknown,Unknown,unknown,
+Mistral Solutions Pvt. Ltd,"[""Mistral Solutions Pvt Ltd"", ""Mistral Solutions Pvt. LTD"", ""Mistral Solutions Pvt. Ltd""]",4,0,Unknown,Unknown,unknown,
 Mita-Teknik A/S,"[""Mita-Teknik A/S""]",2,0,Industrial technology,Energy device,medium,Ringmast4r / research-2026-09-13-agents / 0.85
 Mitac,"[""Mitac, Inc.""]",1,0,Unknown,Unknown,unknown,
 Mitac Technology Corp,"[""Mitac Technology Corp""]",1,0,Automotive,Gps navigator,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
@@ -17713,6 +17722,7 @@ Motorola Inc Business Light Radios,"[""Motorola Inc Business Light Radios""]",1,
 Motorola Korea,"[""Motorola Korea""]",1,0,Consumer electronics,Smartphone,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 Motorola Solutions,"[""MOTOROLA SOLUTIONS MALAYSIA SDN. BHD."", ""Motorola Solutions Inc."", ""WIRELESS DATA GROUP MOTOROLA""]",8,0,Connected products,Two way radio,medium,Ringmast4r / curated / 0.85
 "Motorola, Broadband Solutions Group","[""Motorola, Broadband Solutions Group""]",1,0,Telecommunications,Cable modem,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
+Motsumi IOT,"[""Motsumi IOT""]",1,0,Unknown,Unknown,unknown,
 Motus Global Inc.,"[""Motus Global Inc.""]",1,0,Consumer electronics,Sports sensor,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 Moultrie Mobile,"[""Moultrie Mobile""]",3,0,Imaging,Camera,high,Ringmast4r / research-2026-09-13-agents / 0.9
 "Mountz, Inc.","[""Mountz, Inc.""]",1,0,Industrial technology,Power tool,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
@@ -18114,7 +18124,7 @@ NIPK Electron Co.,"[""NIPK Electron Co.""]",1,0,Healthcare technology,Clinical e
 "NIPPON AVIONICS CO., LTD.","[""NIPPON AVIONICS CO., LTD.""]",1,0,Imaging,Camera,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 "NIPPON DEMPA CO.,LTD.","[""NIPPON DEMPA CO.,LTD.""]",1,0,Unknown,Unknown,unknown,
 "NIPPON ELECTRIC INSTRUMENT, INC.","[""NIPPON ELECTRIC INSTRUMENT, INC.""]",1,0,Connected products,Energy monitor,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
-"NIPPON SEIKI CO., LTD.","[""NIPPON SEIKI CO., LTD."", ""Nippon Seiki (Europe) B.V.""]",2,0,Unknown,Unknown,unknown,
+"NIPPON SEIKI CO., LTD.","[""NIPPON SEIKI CO., LTD."", ""NIPPON SEIKI CO.,LTD."", ""Nippon Seiki (Europe) B.V.""]",3,0,Unknown,Unknown,unknown,
 "NIPPON SIGNAL CO., LTD.","[""NIPPON SIGNAL CO., LTD.""]",1,0,Industrial technology,Traffic controller,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 NIPPON STEEL CORPORATION,"[""NIPPON STEEL CORPORATION""]",1,0,Unknown,Unknown,unknown,
 "NIPPON SYSTEMWARE CO.,LTD.","[""Nippon Systemware Co.,Ltd.""]",1,0,Unknown,Unknown,unknown,
@@ -18285,7 +18295,7 @@ NWL Inc.,"[""NWL Inc.""]",1,0,Industrial technology,Energy device,medium,Ringmas
 NX Technologies,"[""NX Technologies""]",1,0,Unknown,Unknown,unknown,
 NXC Systems LLC,"[""NXC Systems LLC""]",1,0,Unknown,Unknown,unknown,
 NXJ INC.,"[""NXJ INC.""]",1,0,Unknown,Unknown,unknown,
-NXP Semiconductors,"[""NXP (China) Management Ltd."", ""NXP France Semiconductors France"", ""NXP India Private Limited"", ""NXP Semiconductor (Tianjin) LTD."", ""NXP Semiconductors"", ""NXP Semiconductors Germany GmbH"", ""NXP Semiconductors Taiwan Ltd."", ""NXP USA, Inc""]",53,0,Semiconductors,Embedded processors and controllers,high,https://www.nxp.com/
+NXP Semiconductors,"[""NXP (China) Management Ltd."", ""NXP France Semiconductors France"", ""NXP India Private Limited"", ""NXP Semiconductor (Tianjin) LTD."", ""NXP Semiconductors"", ""NXP Semiconductors Germany GmbH"", ""NXP Semiconductors Taiwan Ltd."", ""NXP USA, Inc""]",55,0,Semiconductors,Embedded processors and controllers,high,https://www.nxp.com/
 "NXTV, Inc.","[""NXTV, Inc.""]",1,0,Unknown,Unknown,unknown,
 NYBSYS Inc,"[""NYBSYS Inc""]",2,0,Networking,Small cell,medium,Ringmast4r / research-2026-11-23-us-20y / 0.86
 "NYIEN-YI TECHNOLOGY(ZHUHAI)CO.,LTD.","[""NYIEN-YI TECHNOLOGY(ZHUHAI)CO.,LTD.""]",1,0,Unknown,Unknown,unknown,
@@ -18933,7 +18943,7 @@ Ningbo Sanxing Smart Electric Co.，Ltd,"[""Ningbo Sanxing Smart Electric Co.，
 "Ningbo Zhixiang Technology Co., Ltd","[""Ningbo Zhixiang Technology Co., Ltd""]",1,0,Unknown,Unknown,unknown,
 "Ningbo bird sales co.,LTD","[""Ningbo bird sales co.,LTD""]",1,0,Consumer electronics,Smartphone,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 "Ningbo joyson new energy automotive technology Co.,Ltd","[""Ningbo joyson new energy automotive technology Co.,Ltd""]",1,0,Automotive,Vehicle device,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
-Nintendo,"[""Nintendo Co., Ltd."", ""Nintendo Co.,Ltd""]",111,0,Gaming,Game consoles and accessories,high,https://www.nintendo.com/us/gaming-systems/
+Nintendo,"[""Nintendo Co., Ltd."", ""Nintendo Co.,Ltd""]",112,0,Gaming,Game consoles and accessories,high,https://www.nintendo.com/us/gaming-systems/
 Nio,"[""NIO Co., Ltd."", ""Nio""]",2,0,Automotive,Car telematics,medium,Ringmast4r / research-2026-09-13-agents / 0.85
 "Nippon Antenna Co., Ltd.","[""Nippon Antenna Co., Ltd.""]",1,0,Connected products,Radio device,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 "Nippon Conlux Co., Ltd.","[""Nippon Conlux Co., Ltd.""]",1,0,Connected products,Vending machine,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
@@ -18980,7 +18990,7 @@ NodeUDesign,"[""NodeUDesign""]",1,0,Industrial technology,Plc,medium,Ringmast4r 
 Noisewave Corporation,"[""Noisewave Corporation""]",1,0,Industrial technology,Test equipment,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 "Noitom Robotics Technology (Beijing) Co.,Ltd.","[""Noitom Robotics Technology (Beijing) Co.,Ltd.""]",1,0,Consumer electronics,Sports sensor,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 Nokeval Oy,"[""Nokeval Oy""]",1,0,Connected products,Wireless sensor node,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
-Nokia,"[""Nokia""]",160,0,Networking,Router,medium,Ringmast4r / research-2026-09-13-agents / 0.85
+Nokia,"[""Nokia""]",162,0,Networking,Router,medium,Ringmast4r / research-2026-09-13-agents / 0.85
 "Nokia (mobile phones, legacy)","[""Nokia Corporation"", ""Nokia Danmark A/S""]",162,0,Networking,Isp gateway,high,Ringmast4r / curated / 0.9
 Nokia Bell Labs,"[""Nokia Bell Labs""]",1,0,Unknown,Unknown,unknown,
 Nokia Bell NV,"[""Nokia Bell N.V.""]",1,0,Unknown,Unknown,unknown,
@@ -19227,6 +19237,7 @@ OJSC Ufimskiy Zavod Promsvyaz,"[""OJSC \""Ufimskiy Zavod \""Promsvyaz\""""]",1,0
 "OKI DENKI BOHSAI CO.,LTD.","[""OKI DENKI BOHSAI CO.,LTD.""]",1,0,Connected products,Alarm panel,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 OKUMA CORPORATION,"[""OKUMA CORPORATION""]",1,0,Industrial technology,Industrial device,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 "OL'E COMMUNICATIONS, INC.","[""OL'E COMMUNICATIONS, INC.""]",1,0,Unknown,Unknown,unknown,
+OLANIX Inc.,"[""OLANIX Inc.""]",1,0,Unknown,Unknown,unknown,
 OLEDCOMM,"[""OLEDCOMM""]",3,0,Unknown,Unknown,unknown,
 OLENCOM ELECTRONICS,"[""OLENCOM ELECTRONICS""]",1,0,Unknown,Unknown,unknown,
 OLIVETTI NORTH AMERICA,"[""OLIVETTI NORTH AMERICA""]",1,0,Unknown,Unknown,unknown,
@@ -19654,6 +19665,7 @@ Opsens Solution Inc.,"[""Opsens Solution Inc.""]",1,0,Unknown,Unknown,unknown,
 Opsys-Tech,"[""Opsys Tech Inc"", ""Opsys-Tech""]",2,0,Automotive,Vehicle device,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 OptConnect,"[""OptConnect""]",1,0,Networking,Cellular router,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 "OptXCon, Inc.","[""OptXCon, Inc.""]",1,0,Unknown,Unknown,unknown,
+Optaric Inc,"[""Optaric Inc""]",1,0,Unknown,Unknown,unknown,
 "Optcom Co., Ltd.","[""Optcom Co., Ltd.""]",1,0,Unknown,Unknown,unknown,
 "Optec Displays, Inc.","[""Optec Displays, Inc.""]",1,0,Consumer electronics,Digital signage,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 Optek Digital Technology company limited,"[""Optek Digital Technology company limited""]",1,0,Unknown,Unknown,unknown,
@@ -22947,7 +22959,7 @@ SHENZHEN BILIAN,"[""SHENZHEN BILIAN ELECTRONIC CO.，LTD"", ""Shenzhen Bilian El
 "SHENZHEN BUL-TECH CO.,LTD.","[""SHENZHEN BUL-TECH CO.,LTD.""]",2,0,Unknown,Unknown,unknown,
 "SHENZHEN CANNICE TECHNOLOGY CO.,LTD","[""SHENZHEN CANNICE TECHNOLOGY CO.,LTD""]",1,0,Unknown,Unknown,unknown,
 "SHENZHEN CARSAFE TECHNOLOGY DEVELOPMENT CO.,LTD","[""SHENZHEN CARSAFE TECHNOLOGY DEVELOPMENT CO.,LTD""]",1,0,Unknown,Unknown,unknown,
-"SHENZHEN CHUANGWEI ELECTRONIC APPLIANCE TECH CO., LTD.","[""SHENZHEN CHUANGWEI ELECTRONIC APPLIANCE TECH CO., LTD.""]",1,0,Consumer electronics,Smart tv,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
+"SHENZHEN CHUANGWEI ELECTRONIC APPLIANCE TECH CO., LTD.","[""SHENZHEN CHUANGWEI ELECTRONIC APPLIANCE TECH CO., LTD.""]",2,0,Consumer electronics,Smart tv,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 "SHENZHEN CHUANGWEI-RGB ELECTRONICS CO.,LTD","[""SHENZHEN CHUANGWEI-RGB ELECTRONICS CO.,LTD""]",21,0,Consumer electronics,Smart tv,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 SHENZHEN CLOU ELECTRONICS CO. LTD.,"[""SHENZHEN CLOU ELECTRONICS CO. LTD.""]",1,0,Connected products,Smart meter,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 "SHENZHEN COMIX HST CLOUD COMPUTING CO., LTD.","[""SHENZHEN COMIX HST CLOUD COMPUTING CO., LTD.""]",1,0,Unknown,Unknown,unknown,
@@ -23940,7 +23952,7 @@ Scenario Automation,"[""Scenario Automation""]",7,0,Unknown,Unknown,unknown,
 ScentedVents,"[""ScentedVents""]",1,0,Unknown,Unknown,unknown,
 Schaffner Deutschland GmbH,"[""Schaffner Deutschland GmbH""]",1,0,Unknown,Unknown,unknown,
 Schaffner EMV AG,"[""Schaffner EMV AG""]",1,0,Industrial technology,Test equipment,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
-Scharco Elektronik GmbH,"[""Scharco Elektronik GmbH""]",2,0,Unknown,Unknown,unknown,
+Scharco Elektronik GmbH,"[""Scharco Elektronik GmbH""]",3,0,Unknown,Unknown,unknown,
 Scharfe-Sicht GmbH,"[""Scharfe-Sicht GmbH""]",1,0,Unknown,Unknown,unknown,
 Scharff Weisberg Systems Integration Inc,"[""Scharff Weisberg Systems Integration Inc""]",1,0,Unknown,Unknown,unknown,
 Schawbel Technologies LLC,"[""Schawbel Technologies LLC""]",1,0,Unknown,Unknown,unknown,
@@ -24061,6 +24073,7 @@ Secrétariat général de la défense et de la sécurité nationale,"[""Secréta
 Sector Alarm Tech S.L.,"[""Sector Alarm Tech S.L.""]",2,0,Connected products,Alarm panel,medium,Ringmast4r / research-2026-09-13-agents / 0.85
 Sectronic,"[""Sectronic""]",1,0,Unknown,Unknown,unknown,
 Secturion Systems,"[""Secturion Systems""]",1,0,Networking,Firewall,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
+SecuEdge network technology private limited,"[""SecuEdge network technology private limited""]",1,0,Unknown,Unknown,unknown,
 SecuWorks,"[""SecuWorks""]",1,0,Unknown,Unknown,unknown,
 Secugen Corp.,"[""SecuGen Corporation""]",1,0,Connected products,Access control,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 Secui.com Corporation,"[""Secui.com Corporation""]",1,0,Networking,Firewall,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
@@ -24494,6 +24507,7 @@ Shanghai Qianjin Electronic Equipment Co. Ltd,"[""Shanghai QianJin Electronic Eq
 "Shanghai Qihui Telecom Technology Co., LTD","[""Shanghai Qihui Telecom Technology Co., LTD""]",1,0,Unknown,Unknown,unknown,
 "Shanghai Qinyue Communication Technology Co., Ltd.","[""Shanghai Qinyue Communication Technology Co., Ltd.""]",1,0,Unknown,Unknown,unknown,
 "Shanghai Qinyun Electronic Technology Co., Ltd.","[""Shanghai Qinyun Electronic Technology Co., Ltd.""]",1,0,Unknown,Unknown,unknown,
+"Shanghai Quality Intelligence Technology Co., Ltd.","[""Shanghai Quality Intelligence Technology Co., Ltd.""]",1,0,Unknown,Unknown,unknown,
 "Shanghai RW ELE&TEC CO.,LTD","[""Shanghai RW ELE&TEC CO.,LTD""]",1,0,Unknown,Unknown,unknown,
 Shanghai Railway Communication Co. Ltd.,"[""Shanghai Railway Communication Co. Ltd.""]",1,0,Automotive,Transit system,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 Shanghai Railway Communication Factory,"[""Shanghai Railway Communication Factory""]",1,0,Automotive,Transit system,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
@@ -24576,6 +24590,7 @@ Shanghai Yitu Technology Co. Ltd,"[""Shanghai Yitu Technology Co. Ltd""]",1,0,Un
 Shanghai YottaTech Co Ltd (上海尧它科技有限公司）,"[""Shanghai YottaTech Co Ltd (上海尧它科技有限公司）""]",1,0,Unknown,Unknown,unknown,
 "Shanghai YuanAn Environmental Protection Technology Co.,Ltd","[""Shanghai YuanAn Environmental Protection Technology Co.,Ltd""]",1,0,Unknown,Unknown,unknown,
 "Shanghai Yunsilicon Technology Co., Ltd.","[""Shanghai Yunsilicon Technology Co., Ltd.""]",2,0,Unknown,Unknown,unknown,
+"Shanghai Yuxun Network Technology Co., Ltd.","[""Shanghai Yuxun Network Technology Co., Ltd.""]",1,0,Unknown,Unknown,unknown,
 "Shanghai ZLAN Information Technology Co.,Ltd","[""Shanghai ZLAN Information Technology Co.,Ltd""]",1,0,Industrial technology,Industrial gateway,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 "Shanghai Zenchant Electornics Co.,LTD","[""Shanghai Zenchant Electornics Co.,LTD""]",3,0,Unknown,Unknown,unknown,
 "Shanghai Zhuoyu Communication Technology Co., Ltd","[""Shanghai Zhuoyu Communication Technology Co., Ltd""]",1,0,Unknown,Unknown,unknown,
@@ -25761,7 +25776,7 @@ Silicon Controls,"[""Silicon Controls""]",1,0,Connected products,Smart meter,med
 Silicon Dynamic Networks,"[""Silicon Dynamic Networks""]",1,0,Unknown,Unknown,unknown,
 Silicon Graphics,"[""Silicon Graphics""]",2,0,Computing,Server,high,Ringmast4r / research-2026-09-13-agents / 0.9
 Silicon Innovation Microelectronics Co. Ltd.,"[""Silicon Innovation Microelectronics Co.,Ltd.""]",1,0,Unknown,Unknown,unknown,
-Silicon Labs,"[""Bluegiga Technologies OY"", ""Ember Corporation"", ""Energy Micro AS"", ""Redpine Signals, Inc."", ""Silicon Laboratories""]",173,0,Semiconductors,Wireless systems on chip,high,https://www.silabs.com/wireless-soc
+Silicon Labs,"[""Bluegiga Technologies OY"", ""Ember Corporation"", ""Energy Micro AS"", ""Redpine Signals, Inc."", ""Silicon Laboratories""]",175,0,Semiconductors,Wireless systems on chip,high,https://www.silabs.com/wireless-soc
 Silicon Micro Sensors GmbH,"[""Silicon Micro Sensors GmbH""]",1,0,Unknown,Unknown,unknown,
 "Silicon Motion, Inc.","[""Silicon Motion, Inc.""]",1,0,Unknown,Unknown,unknown,
 Silicon Optix Canada Inc.,"[""Silicon Optix Canada Inc.""]",1,0,Unknown,Unknown,unknown,
@@ -26213,6 +26228,7 @@ SouXin Corporate,"[""SouXin Corporate""]",1,0,Unknown,Unknown,unknown,
 Soudronic AG,"[""Soudronic AG""]",1,0,Industrial technology,Industrial device,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 "Sougou Keikaku Kougyou Co.,Ltd.","[""Sougou Keikaku Kougyou Co.,Ltd.""]",1,0,Unknown,Unknown,unknown,
 Soukai Electric,"[""Soukai Electric""]",1,0,Unknown,Unknown,unknown,
+SoulWorks LLC,"[""SoulWorks LLC""]",1,0,Unknown,Unknown,unknown,
 "Sound Devices, LLC","[""Sound Devices, LLC""]",1,0,Consumer electronics,Microphone,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
 Sound Health Systems,"[""Sound Health Systems""]",2,0,Unknown,Unknown,unknown,
 Sound ID,"[""Sound ID Inc.""]",1,0,Unknown,Unknown,unknown,
@@ -26616,7 +26632,7 @@ Sunplus Technology,"[""Sunplus Technology Co., Ltd.""]",5,0,Unknown,Unknown,unkn
 Sunray Co. Ltd.,"[""Sunray Co. Ltd.""]",1,0,Unknown,Unknown,unknown,
 "Sunray Medical Apparatus Co.,Ltd.","[""Sunray Medical Apparatus Co.,Ltd.""]",1,0,Healthcare technology,Patient monitor,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 Sunrex Technology Corp,"[""Sunrex Technology Corp""]",1,0,Computing,Keyboard,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
-"Sunrich Technology, Ltd","[""Sunrich Technology Limited""]",1,0,Unknown,Unknown,unknown,
+"Sunrich Technology, Ltd","[""SUNRICH TECHNOLOGY LIMITED"", ""Sunrich Technology Limited""]",2,0,Unknown,Unknown,unknown,
 Sunrise Systems Electronics Co. Inc.,"[""Sunrise Systems Electronics Co. Inc.""]",1,0,Consumer electronics,Digital signage,high,Ringmast4r / research-2026-11-23-us-20y / 0.9
 Sunrise Technologies,"[""Sunrise Technologies""]",1,0,Industrial technology,Street lighting,high,Ringmast4r / research-2026-11-23-us-20y / 0.92
 "Sunsa, Inc","[""Sunsa, Inc""]",2,0,Connected products,Smart blinds,medium,Ringmast4r / research-2026-09-13-agents / 0.85
@@ -28052,6 +28068,7 @@ Teranex A Division of Silicon Optix,"[""Teranex A Division of Silicon Optix""]",
 "Terascala, Inc.","[""Terascala, Inc.""]",1,0,Computing,Nas,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 Terasic Technologies Inc.,"[""Terasic Technologies Inc.""]",1,0,Unknown,Unknown,unknown,
 "Teraspek Technologies Co.,Ltd","[""Teraspek Technologies Co.,Ltd""]",1,0,Unknown,Unknown,unknown,
+"Terasys Co., Ltd.","[""Terasys Co., Ltd.""]",1,0,Unknown,Unknown,unknown,
 Teratronik elektronische systeme gmbh,"[""Teratronik elektronische systeme gmbh""]",1,0,Unknown,Unknown,unknown,
 "Teraview Technology Co., Ltd.","[""Teraview Technology Co., Ltd.""]",1,0,Unknown,Unknown,unknown,
 "Terawave Communications, Inc.","[""Terawave Communications, Inc.""]",1,0,Telecommunications,Fiber ont,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
@@ -28673,6 +28690,7 @@ TrunkNet,"[""TrunkNet""]",1,0,Unknown,Unknown,unknown,
 Trusonus corp.,"[""Trusonus corp.""]",1,0,Unknown,Unknown,unknown,
 Trust Automation,"[""Trust Automation""]",1,0,Industrial technology,Industrial device,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 Trust International B.V.,"[""Trust International B.V.""]",1,0,Computing,Mouse,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
+Trust Marketing,"[""Trust Marketing""]",1,0,Unknown,Unknown,unknown,
 Trust Power Ltd.,"[""Trust Power Ltd.""]",1,0,Unknown,Unknown,unknown,
 "Trusted Technology Solutions, Inc.","[""Trusted Technology Solutions, Inc.""]",1,0,Imaging,Body camera,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 Trutzschler GmbH & Co. KG,"[""Trutzschler GmbH & Co. KG""]",1,0,Industrial technology,Industrial device,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
@@ -29485,6 +29503,7 @@ Veethree Electronics And Marine LLC,"[""Veethree Electronics And Marine LLC""]",
 Vega-Absolute,"[""Vega-Absolute""]",2,0,Connected products,Wireless sensor node,medium,Ringmast4r / research-2026-09-13-agents / 0.85
 Vegas Amusement,"[""Vegas Amusement""]",1,0,Unknown,Unknown,unknown,
 Vehant Technologies Pvt Ltd.,"[""Vehant Technologies Pvt Ltd.""]",1,0,Imaging,Alpr camera,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
+Vehere Technologies,"[""Vehere Technologies""]",1,0,Unknown,Unknown,unknown,
 Vehicle LED controller makers,"[""ShenZhen Kang Hui Technology Co.,ltd""]",1,0,Unknown,Unknown,unknown,
 Veinland GmbH,"[""Veinland GmbH""]",1,0,Automotive,Marine electronics,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 Vekto,"[""Vekto""]",1,0,Unknown,Unknown,unknown,
@@ -29557,9 +29576,9 @@ Vermes Microdispensing GmbH,"[""Vermes Microdispensing GmbH""]",1,0,Industrial t
 "Vernier Networks, Inc.","[""Vernier Networks, Inc.""]",1,0,Networking,Wlan controller,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 Vernier Software & Technology,"[""Vernier Software & Technology""]",1,0,Industrial technology,Test equipment,high,Ringmast4r / research-2026-09-13-agents / 0.9
 VeroTrak Inc.,"[""VeroTrak Inc.""]",1,0,Unknown,Unknown,unknown,
-Veroguard Systems Pty Ltd,"[""Veroguard Systems Pty Ltd""]",1,0,Unknown,Unknown,unknown,
 "Veros Systems, Inc.","[""Veros Systems, Inc.""]",1,0,Industrial technology,Industrial device,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 Vers Inc,"[""Vers Inc""]",1,0,Unknown,Unknown,unknown,
+Versa Controls Measurement Technologies Private Limited,"[""Versa Controls Measurement Technologies Private Limited""]",1,0,Unknown,Unknown,unknown,
 Versa Networks,"[""Versa Networks""]",1,0,Networking,Firewall,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 Versa Technology,"[""Versa Technology""]",1,0,Unknown,Unknown,unknown,
 VersaLogic Corp.,"[""VersaLogic Corp.""]",2,0,Connected products,Single board computer,high,Ringmast4r / research-2026-09-13-agents / 0.9
@@ -30121,6 +30140,7 @@ WT-Consulting SAS,"[""WT-Consulting SAS""]",1,0,Unknown,Unknown,unknown,
 WTE Limited,"[""WTE Limited""]",1,0,Unknown,Unknown,unknown,
 WTSS Inc,"[""WTSS Inc""]",1,0,Unknown,Unknown,unknown,
 "WUHAN EASYLINKIN TECHNOLOGY co.,LTD","[""WUHAN EASYLINKIN TECHNOLOGY co.,LTD""]",1,0,Unknown,Unknown,unknown,
+"WUHAN ENVOVE INFORMATION TECHNOLOGY CO.,LTD","[""WUHAN ENVOVE INFORMATION TECHNOLOGY CO.,LTD""]",1,0,Unknown,Unknown,unknown,
 "WUHAN GUIDE INFRARED CO.,LTD","[""WUHAN GUIDE INFRARED CO.,LTD""]",1,0,Imaging,Camera,medium,Ringmast4r / research-2026-09-13-wave3 / 0.85
 "WUHAN HIKSTORAGE TECHNOLOGY CO.,LTD","[""WUHAN HIKSTORAGE TECHNOLOGY CO.,LTD""]",1,0,Computing,Nas,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 "WUHAN JINGCHEN INTELLIGENT IDENTIFICATION TECHNOLOGY CO.,LTD","[""WUHAN JINGCHEN INTELLIGENT IDENTIFICATION TECHNOLOGY CO.,LTD""]",1,0,Computing,Label printer,high,Ringmast4r / research-2026-09-13-wave3 / 0.95
@@ -31433,6 +31453,7 @@ Zeus Systems Private Limited,"[""Zeus Systems Private Limited""]",1,0,Unknown,Un
 Zeutschel GmbH,"[""Zeutschel GmbH""]",1,0,Connected products,Office device,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 "Zhanglian Technology (Shenzhen) Co., Ltd.","[""Zhanglian Technology (Shenzhen) Co., Ltd.""]",1,0,Unknown,Unknown,unknown,
 Zhangzhou Keneng Electrical Equipment Co Ltd,"[""Zhangzhou Keneng Electrical Equipment Co Ltd""]",1,0,Unknown,Unknown,unknown,
+Zhanwang,"[""Zhanwang""]",1,0,Unknown,Unknown,unknown,
 "Zhanzuo (Beijing) Technology Co., Ltd.","[""Zhanzuo (Beijing) Technology Co., Ltd.""]",1,0,Unknown,Unknown,unknown,
 "Zhe Jiang EV-Tech Co.,Ltd","[""Zhe Jiang EV-Tech Co.,Ltd""]",2,0,Unknown,Unknown,unknown,
 "ZheJiang FangTai Electirc Co., Ltd","[""ZheJiang FangTai Electirc Co., Ltd""]",1,0,Unknown,Unknown,unknown,
@@ -31615,7 +31636,7 @@ Zynex Monitoring Solutions,"[""Zynex Monitoring Solutions""]",1,0,Healthcare tec
 Zynix Original Sdn. Bhd.,"[""Zynix Original Sdn. Bhd.""]",1,0,Unknown,Unknown,unknown,
 "Zypcom, Inc","[""Zypcom, Inc""]",1,0,Unknown,Unknown,unknown,
 Zyptonite,"[""Zyptonite""]",1,0,Unknown,Unknown,unknown,
-Zyxel,"[""Zyxel Communications Corporation""]",73,0,Networking,Isp gateway,medium,Ringmast4r / curated / 0.85
+Zyxel,"[""Zyxel Communications Corporation""]",74,0,Networking,Isp gateway,medium,Ringmast4r / curated / 0.85
 a2i marketing center,"[""a2i marketing center""]",1,0,Unknown,Unknown,unknown,
 aFUN TECHNOLOGY INC.,"[""aFUN TECHNOLOGY INC.""]",1,0,Unknown,Unknown,unknown,
 abatec group AG,"[""abatec group AG""]",1,0,Unknown,Unknown,unknown,
@@ -31654,7 +31675,7 @@ arkona technologies GmbH,"[""arkona technologies GmbH""]",1,0,Consumer electroni
 as electronics GmbH,"[""as electronics GmbH""]",1,0,Unknown,Unknown,unknown,
 ask-technologies.com,"[""ask-technologies.com""]",1,0,Unknown,Unknown,unknown,
 asmote ltd.,"[""asmote ltd.""]",1,0,Unknown,Unknown,unknown,
-astTECS Communications Private Limited,"[""astTECS Communications Private Limited""]",2,0,Unknown,Unknown,unknown,
+astTECS Communications Private Limited,"[""astTECS Communications Private Limited""]",3,0,Unknown,Unknown,unknown,
 asteel electronique atlantique,"[""asteel electronique atlantique""]",1,0,Unknown,Unknown,unknown,
 astozi consulting Tomasz Zieba,"[""astozi consulting Tomasz Zieba""]",1,0,Unknown,Unknown,unknown,
 atrium c and i,"[""atrium c and i""]",1,0,Unknown,Unknown,unknown,
@@ -31872,7 +31893,7 @@ ecom instruments GmbH,"[""ecom instruments GmbH""]",1,0,Consumer electronics,Rug
 eddylab GmbH,"[""eddylab GmbH""]",1,0,Industrial technology,Industrial device,high,Ringmast4r / research-2026-09-13-wave3 / 0.9
 edgeflow Canada Inc.,"[""edgeflow Canada Inc.""]",1,0,Unknown,Unknown,unknown,
 eeas gmbh,"[""eeas gmbh""]",1,0,Unknown,Unknown,unknown,
-eero,"[""eero inc.""]",123,0,Networking,Mesh node,high,Ringmast4r / curated / 0.95
+eero,"[""eero inc.""]",125,0,Networking,Mesh node,high,Ringmast4r / curated / 0.95
 eesy-innovation GmbH,"[""eesy-innovation GmbH""]",1,0,Unknown,Unknown,unknown,
 effectas GmbH,"[""effectas GmbH""]",1,0,Unknown,Unknown,unknown,
 eflow Inc. / Smart Device Planning and Development Division,"[""eflow Inc. / Smart Device Planning and Development Division""]",1,0,Unknown,Unknown,unknown,
